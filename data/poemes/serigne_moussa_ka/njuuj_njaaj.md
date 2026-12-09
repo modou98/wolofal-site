@@ -1,7 +1,7 @@
 Title: Njuuj Njaaj
 Excerpt: Wolofal Sëriñ Tuuba
 Theme: Sëriñ bi
-Manuscript: https://drive.google.com/file/d/1RYJB9AtGSPZaGI_WIm58DAY2ToiWUSie/view?usp=drive_link
+Manuscript: https://pub-8c50500363d84824b0f739aae7519786.r2.dev/njuuj-njaaj-ajami.pdf
 ---
 Na ngeen déglu ma dellooti fent ab daaj
 Ba saahir sa di baatin jullee gën ug maaj

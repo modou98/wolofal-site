@@ -1,7 +1,7 @@
 Title: Marsiyya Seex Ibra Faal
 Excerpt: àddina ndax day bëgg a jeex - am gaa yu baax yeey bëgg a jeex
 StanzaSize: 4
-Manuscript: https://drive.google.com/file/d/1CUiqAWwugxMg4eaJv7wsm-l6rnx6JROf/view?usp=drive_link
+Manuscript: https://pub-8c50500363d84824b0f739aae7519786.r2.dev/maarsiya-seex-ibra-transcrit.pdf
 Theme: Wolofal Mag ñi (S. Mustafaa, S. Abdu lahad…)
 ---
 Bismi-l-laahi-r-Rahmàni-r-Rahìmi

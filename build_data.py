@@ -146,7 +146,8 @@ def build():
                             else:
                                 poem_data['audio'] = {"type": "mp3", "url": val}
                         elif key == 'manuscript':
-                            poem_data['manuscript'] = val.strip().replace('//', '/')
+                            # double '/' reduit a un seul, sauf apres "http(s):" (URL absolue)
+                            poem_data['manuscript'] = re.sub(r'(?<!:)//', '/', val.strip())
                         elif key == 'theme' or key == 'themes':
                             poem_data['themes'] = [t.strip() for t in val.split('|') if t.strip()]
                         elif key == 'stanzasize':

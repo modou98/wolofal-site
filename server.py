@@ -68,7 +68,7 @@ def save_manuscripts(manuscripts):
 
 def cascade_manuscript_url_update(old_url, new_url):
     """Quand l'URL d'un manuscrit du catalogue change (ex. fichier local
-    -> lien Drive), met à jour tous les poèmes dont le champ Manuscript
+    -> lien R2), met à jour tous les poèmes dont le champ Manuscript
     pointait vers l'ancienne URL, pour ne pas avoir à les re-sélectionner
     un par un dans l'admin."""
     if not old_url or old_url == new_url:
