@@ -174,7 +174,12 @@ const app = {
         document.documentElement.setAttribute('data-theme', app.state.isDark ? 'dark' : 'light');
         localStorage.setItem('theme', app.state.isDark ? 'dark' : 'light');
         const btn = document.getElementById('themeToggle');
-        if (btn) btn.textContent = app.state.isDark ? '☀️' : '🌙';
+        if (btn) {
+            btn.textContent = app.state.isDark ? '☀️' : '🌙';
+            const label = app.state.isDark ? 'Passer en mode clair' : 'Passer en mode sombre';
+            btn.title = label;
+            btn.setAttribute('aria-label', label);
+        }
     },
 
     handleSearch: (e) => {
@@ -489,7 +494,7 @@ const app = {
                 <a class="search-poem-card" href="${app.routeToPath('reader', poem.id)}" onclick="app.navigate('reader', '${poem.id}'); return false;">
                     <div style="display: flex; flex-direction: column; gap: 0.25rem; text-align: left; width: 100%;">
                         <span class="poem-title" style="font-size: 1.3rem;">${poem.title}</span>
-                        <span class="poem-author" style="font-size: 0.9rem; color: var(--accent-color); font-weight: 500;">par ${poem.authorName}</span>
+                        <span class="poem-author" style="font-size: 0.9rem; color: var(--accent-text); font-weight: 500;">par ${poem.authorName}</span>
                         ${poem.excerpt ? `<span class="poem-excerpt">${poem.excerpt}</span>` : ''}
                         ${snippet ? `<div class="poem-snippet">${snippet}</div>` : ''}
                     </div>
@@ -982,7 +987,7 @@ const app = {
             <a class="search-poem-card" href="${app.routeToPath('reader', poem.id)}" onclick="app.navigate('reader', '${poem.id}'); return false;">
                 <div style="display: flex; flex-direction: column; gap: 0.25rem; text-align: left; width: 100%;">
                     <span class="poem-title" style="font-size: 1.3rem;">${poem.title}</span>
-                    <span class="poem-author" style="font-size: 0.9rem; color: var(--accent-color); font-weight: 500;">par ${poem.authorName}</span>
+                    <span class="poem-author" style="font-size: 0.9rem; color: var(--accent-text); font-weight: 500;">par ${poem.authorName}</span>
                     ${poem.excerpt ? `<span class="poem-excerpt">${poem.excerpt}</span>` : ''}
                 </div>
                 <span class="poem-meta" style="white-space: nowrap; margin-left: 1rem;">Lire &rarr;</span>
@@ -1649,7 +1654,7 @@ const app = {
                         </iframe>
                     </div>
                     <div style="text-align: center; margin-top: 10px;">
-                        <a href="https://www.youtube.com/playlist?list=${playlistId}" target="_blank" style="color: var(--accent-color); text-decoration: none; font-size: 0.9rem;">
+                        <a href="https://www.youtube.com/playlist?list=${playlistId}" target="_blank" style="color: var(--accent-text); text-decoration: none; font-size: 0.9rem;">
                             (Si la playlist ne démarre pas, cliquez ici pour la regarder sur YouTube)
                         </a>
                     </div>`;
@@ -1680,7 +1685,7 @@ const app = {
                         </iframe>
                     </div>
                     <div style="text-align: center; margin-top: 10px;">
-                        <a href="https://www.youtube.com/watch?v=${videoId}" target="_blank" style="color: var(--accent-color); text-decoration: none; font-size: 0.9rem;">
+                        <a href="https://www.youtube.com/watch?v=${videoId}" target="_blank" style="color: var(--accent-text); text-decoration: none; font-size: 0.9rem;">
                             (Si la vidéo ne démarre pas, cliquez ici pour la regarder sur YouTube)
                         </a>
                     </div>`;
@@ -1735,7 +1740,7 @@ const app = {
                 tabsHtml += `
                     <button class="ctrl-btn tab-btn" 
                         onclick="window.app.switchAudioTab(event, 'audio-part-${index}')"
-                        style="flex: 1; text-align: center; ${isActive ? 'border-color: var(--accent-color); color: var(--accent-color);' : ''}">
+                        style="flex: 1; text-align: center; ${isActive ? 'border-color: var(--accent-color); color: var(--accent-text);' : ''}">
                         ${label}
                     </button>
                 `;
@@ -1815,7 +1820,7 @@ const app = {
                 const title = trimmed.substring(3).trim();
                 const id = `chap-${chapterCount}`;
                 tocItems += `<li style="margin-bottom:8px;"><a href="#${id}" style="color:var(--accent-color); text-decoration:none;">${title}</a></li>`;
-                parsedContent += `<h2 id="${id}" style="margin-top: 2rem; margin-bottom: 1rem; font-size: inherit; font-weight: inherit; font-family: inherit; color: var(--accent-color); border-bottom: 1px solid var(--border-color); padding-bottom: 0.5rem;">${title}</h2>`;
+                parsedContent += `<h2 id="${id}" style="margin-top: 2rem; margin-bottom: 1rem; font-size: inherit; font-weight: inherit; font-family: inherit; color: var(--accent-text); border-bottom: 1px solid var(--border-color); padding-bottom: 0.5rem;">${title}</h2>`;
             } else if (trimmed === '') {
                 flushStanza();
             } else {
