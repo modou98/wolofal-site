@@ -5317,6 +5317,7 @@ window.authorsData = [
             },
             {
                 "id": "ndenkaanu_seex_mustafaa",
+                "added": "2026-12-10",
                 "title": "Ndenkaanu Seex Mustafaa",
                 "excerpt": "Man Soxna May Bintul Xadiimil Mustafaa - May bëgg bind la ma seexu Mustafaa",
                 "audio": {
@@ -5328,6 +5329,20 @@ window.authorsData = [
                     "Jaamu Yàlla (Adoration, zikr, julli, koor, sarax, gàmmu...)"
                 ],
                 "slug": "ndenkaanu-seex-mustafaa"
+            },
+            {
+                "id": "sant_seex_fàllu",
+                "title": "Sant Seex Fàllu",
+                "excerpt": "Te sant Seexu Fàllu Mbàkke defna - Jaloore yoo xam ni ngëneelam rëy na",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/68l5uL38at0"
+                },
+                "themes": [
+                    "Ngëram ak Sant (Gratitude et reconnaissance)",
+                    "Sëriñ bi"
+                ],
+                "slug": "sant-seex-fàllu"
             },
             {
                 "id": "sant_serigne_bi",
