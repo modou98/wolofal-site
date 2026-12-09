@@ -48,5 +48,15 @@
         "fullBio": "Sokhna Maïmounatou Mbacké Al Koubra (1908–1999), également connue sous le nom de Sokhna Maï Kabîr, est la fille aînée de Cheikh Ahmadou Bamba et de Sokhna Aminata Kanny Bousso. Née à Thiéyène Djolof pendant l'exil de son père, elle a reçu une éducation spirituelle et théologique de premier plan, mémorisant le Saint Coran auprès de Serigne Dame Abdou Rahmane Lô à Ndame.\n\nÉrudite et poétesse de haut niveau, elle a composé d'admirables poèmes de dévotion en arabe ainsi qu'en langue wolof (Wolofal). Elle est reconnue au sein de la communauté pour sa rigueur intellectuelle, sa piété exemplaire et son attachement indéfectible au Livre Saint et aux enseignements du fondateur du mouridisme.",
         "folder": "kubra",
         "slug": "kubra"
+    },
+    {
+        "id": 6,
+        "name": "Soxna May Suhraa",
+        "altName": "Sokhna Maïmouna Mbacké Souhra",
+        "slug": "soxna-may-suhraa",
+        "folder": "soxna_may_suhraa",
+        "image": "assets/may_suhra.jpeg",
+        "shortBio": "Fille de Cheikh Ahmadou Bamba, poétesse wolofal, surnommée Soxna May Suhraa (« la cadette »).",
+        "fullBio": "Soxna Maymuuna Mbàkke, connue sous le nom de Soxna May Suhraa (« la cadette », par distinction avec son aînée Soxna Maymuuna « Kubraa »), est née en 1925 à Jurbel et s'est éteinte en 1999. Elle était la fille de Cheikh Ahmadou Bamba et de Soxna Xari Silla.\n\nFormée par Sëriñ Mòodu Mustafaa et Sëriñ Fàllu, elle devint un modèle de belle conduite pour les femmes. Mariée à Sëriñ Seex Awa Bàlla, elle célébra la Nuit du Destin (Laylatul Qadr) à Daarul Mannan dès 1950 ou 1952, sur l'ordre de Sëriñ Fàllu."
     }
 ]
