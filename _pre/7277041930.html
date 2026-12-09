@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manuscrits | Wolofal yi</title>
+    <meta name="description" content="Manuscrits originaux en ajami et recueils transcrits des poètes wolofal, classés par auteur, à consulter et à télécharger en PDF.">
+    <link rel="canonical" href="https://wolofalyi.com/manuscrits">
+    <link rel="icon" type="image/png" sizes="192x192" href="/assets/icons/icon-192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="/assets/icons/icon-512.png">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://wolofalyi.com/manuscrits">
+    <meta property="og:title" content="Manuscrits | Wolofal yi">
+    <meta property="og:description" content="Manuscrits originaux en ajami et recueils transcrits des poètes wolofal, classés par auteur, à consulter et à télécharger en PDF.">
+    <meta property="og:image" content="https://wolofalyi.com/assets/moussa_ka.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Manuscrits | Wolofal yi">
+    <meta name="twitter:description" content="Manuscrits originaux en ajami et recueils transcrits des poètes wolofal, classés par auteur, à consulter et à télécharger en PDF.">
+    <meta name="twitter:image" content="https://wolofalyi.com/assets/moussa_ka.png">
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#d4af37">
+    <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Wolofal yi">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Lateef&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/style.css?v=19">
+    <script>
+    // Restaure le chemin propre demande avant redirection par 404.html (GitHub
+    // Pages n'a pas de reecriture serveur), avant que le routeur ne s'initialise.
+    (function () {
+        var redirect = sessionStorage.getItem('spa-redirect-path');
+        if (redirect) {
+            sessionStorage.removeItem('spa-redirect-path');
+            history.replaceState(null, '', redirect);
+        }
+    })();
+    </script>
+</head>
+
+<body>
+    <nav class="navbar">
+        <a class="logo" href="/" onclick="app.navigate('home'); return false;"><img src="/assets/logo_wolofal.png?v=1" alt="Wolofal yi" width="48" height="48"></a>
+        <div class="nav-links">
+            <div class="search-container">
+                <label for="searchInput" class="sr-only">Rechercher un poème ou un auteur</label>
+                <input type="text" id="searchInput" placeholder="Rechercher..." class="search-bar" oninput="app.handleSearch(event)">
+                <button id="clearSearchBtn" class="clear-search-btn" onclick="app.clearSearch()" style="display: none;">&times;</button>
+            </div>
+            <a href="/" onclick="app.navigate('home'); return false;">Accueil</a>
+            <a href="/themes" onclick="app.navigate('themes'); return false;">Thèmes</a>
+            <a href="/manuscrits" onclick="app.navigate('manuscripts'); return false;">Manuscrits</a>
+            <a href="/videos" onclick="app.navigate('videos'); return false;" class="nav-youtube-link" style="display: inline-flex; align-items: center; gap: 0.25rem;">
+                <svg class="nav-youtube-icon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" style="color: #ff0000; transition: transform 0.3s;"><path d="M23.498 6.163a3.003 3.003 0 0 0-2.11-2.11C19.518 3.545 12 3.545 12 3.545s-7.518 0-9.388.508a3.003 3.003 0 0 0-2.11 2.11C0 8.033 0 12 0 12s0 3.967.502 5.837a3.003 3.003 0 0 0 2.11 2.11c1.87.508 9.388.508 9.388.508s7.518 0 9.388-.508a3.003 3.003 0 0 0 2.11-2.11C24 15.967 24 12 24 12s0-3.967-.502-5.837zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                Vidéos
+            </a>
+            <a href="/apropos" onclick="app.navigate('about'); return false;">À propos</a>
+            <button class="theme-btn dice-btn" onclick="app.randomPoem()" title="Lire un poème au hasard" aria-label="Lire un poème au hasard">🎲</button>
+            <button id="themeToggle" class="theme-btn" onclick="app.toggleTheme()" title="Passer en mode sombre" aria-label="Passer en mode sombre">🌙</button>
+        </div>
+    </nav>
+
+    <main id="app">
+        <div data-prerendered="manuscripts"><div class="gallery-header"><h1>Les Manuscrits</h1><p>Manuscrits originaux en Ajami et recueils transcrits, classés par auteur.</p></div><div class="manuscript-author-section"><h2>Seex Sàmba Jaara Mbay</h2><div class="manuscripts-grid"><div class="manuscript-card"><span class="manuscript-type-badge manuscript-type-ajami">Ajami</span><h3>Jazbul Majzoob</h3><a href="https://pub-8c50500363d84824b0f739aae7519786.r2.dev/jazbul-majzoob-ajami.pdf" rel="noopener">Consulter le manuscrit (PDF)</a></div><div class="manuscript-card"><span class="manuscript-type-badge manuscript-type-ajami">Ajami</span><h3>Layoo naa ak réew mi</h3><a href="https://pub-8c50500363d84824b0f739aae7519786.r2.dev/layoo-naa-ak-reew-mi-ajami.pdf" rel="noopener">Consulter le manuscrit (PDF)</a></div><div class="manuscript-card"><span class="manuscript-type-badge manuscript-type-ajami">Ajami</span><h3>Hikaaya</h3><a href="https://pub-8c50500363d84824b0f739aae7519786.r2.dev/hikaaya-ajami.pdf" rel="noopener">Consulter le manuscrit (PDF)</a></div><div class="manuscript-card"><span class="manuscript-type-badge manuscript-type-ajami">Ajami</span><h3>Mooy faj samay aajo</h3><a href="https://pub-8c50500363d84824b0f739aae7519786.r2.dev/mooy-faj-samay-aajo-ajami.pdf" rel="noopener">Consulter le manuscrit (PDF)</a></div><div class="manuscript-card"><span class="manuscript-type-badge manuscript-type-ajami">Ajami</span><h3>Nuyoo Sàmba Jaara ci Sëriñ bi</h3><a href="https://pub-8c50500363d84824b0f739aae7519786.r2.dev/nuyoo-samba-jaara-ci-serin-bi-ajami.pdf" rel="noopener">Consulter le manuscrit (PDF)</a></div><div class="manuscript-card"><span class="manuscript-type-badge manuscript-type-ajami">Ajami</span><h3>Yaaram bi naam Faal</h3><a href="https://pub-8c50500363d84824b0f739aae7519786.r2.dev/yaaram-bi-naam-faal-ajami.pdf" rel="noopener">Consulter le manuscrit (PDF)</a></div></div></div><div class="manuscript-author-section"><h2>Sëriñ Moor Kayre</h2><div class="manuscripts-grid"><div class="manuscript-card"><span class="manuscript-type-badge manuscript-type-ajami">Ajami</span><h3>Serigne Mor Kayre vol1</h3><a href="https://pub-8c50500363d84824b0f739aae7519786.r2.dev/serigne-mor-kayre-vol1-ajami.pdf" rel="noopener">Consulter le manuscrit (PDF)</a></div><div class="manuscript-card"><span class="manuscript-type-badge manuscript-type-ajami">Ajami</span><h3>Sëriñ Moor Kayre Xaaj  2</h3><a href="https://pub-8c50500363d84824b0f739aae7519786.r2.dev/serin-moor-kayre-xaaj-2-ajami.pdf" rel="noopener">Consulter le manuscrit (PDF)</a></div><div class="manuscript-card"><span class="manuscript-type-badge manuscript-type-ajami">Ajami</span><h3>Wolofal Màggal gu njëkk gi</h3><a href="https://pub-8c50500363d84824b0f739aae7519786.r2.dev/wolofal-maggal-gu-njekk-gi-ajami.pdf" rel="noopener">Consulter le manuscrit (PDF)</a></div><div class="manuscript-card"><span class="manuscript-type-badge manuscript-type-ajami">Ajami</span><h3>Xarbaaxi Yonnen bi</h3><a href="https://pub-8c50500363d84824b0f739aae7519786.r2.dev/xarbaaxi-yonnen-bi-ajami.pdf" rel="noopener">Consulter le manuscrit (PDF)</a></div></div></div><div class="manuscript-author-section"><h2>Sëriñ Muusaa Ka</h2><div class="manuscripts-grid"><div class="manuscript-card"><span class="manuscript-type-badge manuscript-type-ajami">Ajami</span><h3>Maarsiya Maam Seex Anta</h3><a href="https://pub-8c50500363d84824b0f739aae7519786.r2.dev/maarsiya-maam-seex-anta-ajami.pdf" rel="noopener">Consulter le manuscrit (PDF)</a></div><div class="manuscript-card"><span class="manuscript-type-badge manuscript-type-ajami">Ajami</span><h3>Bàkk wi</h3><a href="https://pub-8c50500363d84824b0f739aae7519786.r2.dev/bakk-wi-ajami.pdf" rel="noopener">Consulter le manuscrit (PDF)</a></div><div class="manuscript-card"><span class="manuscript-type-badge manuscript-type-transcrit">Transcrit</span><h3>Jaarama Maam Jaara</h3><a href="https://pub-8c50500363d84824b0f739aae7519786.r2.dev/jaarama-maam-jaara-transcrit.pdf" rel="noopener">Consulter le manuscrit (PDF)</a></div><div class="manuscript-card"><span class="manuscript-type-badge manuscript-type-ajami">Ajami</span><h3>jazaau shakoor jeeri</h3><a href="https://pub-8c50500363d84824b0f739aae7519786.r2.dev/jazaau-shakoor-jeeri-ajami.pdf" rel="noopener">Consulter le manuscrit (PDF)</a></div><div class="manuscript-card"><span class="manuscript-type-badge manuscript-type-ajami">Ajami</span><h3>Maarsiya Seex Ndaam Abdurahmane</h3><a href="https://pub-8c50500363d84824b0f739aae7519786.r2.dev/maarsiya-seex-ndaam-abdurahmane-ajami.pdf" rel="noopener">Consulter le manuscrit (PDF)</a></div><div class="manuscript-card"><span class="manuscript-type-badge manuscript-type-transcrit">Transcrit</span><h3>Maarsiya Sëriñ Masàmba Mbàkke</h3><a href="https://pub-8c50500363d84824b0f739aae7519786.r2.dev/maarsiya-serin-masamba-mbakke-transcrit.pdf" rel="noopener">Consulter le manuscrit (PDF)</a></div><div class="manuscript-card"><span class="manuscript-type-badge manuscript-type-ajami">Ajami</span><h3>Wolofal Màggal yi</h3><a href="https://pub-8c50500363d84824b0f739aae7519786.r2.dev/wolofal-maggal-yi-ajami.pdf" rel="noopener">Consulter le manuscrit (PDF)</a></div><div class="manuscript-card"><span class="manuscript-type-badge manuscript-type-transcrit">Transcrit</span><h3>Maarsiya Seex Ibra</h3><a href="https://pub-8c50500363d84824b0f739aae7519786.r2.dev/maarsiya-seex-ibra-transcrit.pdf" rel="noopener">Consulter le manuscrit (PDF)</a></div><div class="manuscript-card"><span class="manuscript-type-badge manuscript-type-ajami">Ajami</span><h3>Njuuj Njaaj</h3><a href="https://pub-8c50500363d84824b0f739aae7519786.r2.dev/njuuj-njaaj-ajami.pdf" rel="noopener">Consulter le manuscrit (PDF)</a></div><div class="manuscript-card"><span class="manuscript-type-badge manuscript-type-ajami">Ajami</span><h3>Wolofal Maam Jaaratullaahi</h3><a href="https://pub-8c50500363d84824b0f739aae7519786.r2.dev/wolofal-maam-jaaratullaahi-ajami.pdf" rel="noopener">Consulter le manuscrit (PDF)</a></div><div class="manuscript-card"><span class="manuscript-type-badge manuscript-type-ajami">Ajami</span><h3>ku déglu di nga dégg</h3><a href="https://pub-8c50500363d84824b0f739aae7519786.r2.dev/ku-deglu-di-nga-degg-ajami.pdf" rel="noopener">Consulter le manuscrit (PDF)</a></div><div class="manuscript-card"><span class="manuscript-type-badge manuscript-type-ajami">Ajami</span><h3>Wolofal Jumaa ji</h3><a href="https://pub-8c50500363d84824b0f739aae7519786.r2.dev/wolofal-jumaa-ji-ajami.pdf" rel="noopener">Consulter le manuscrit (PDF)</a></div><div class="manuscript-card"><span class="manuscript-type-badge manuscript-type-ajami">Ajami</span><h3>Xarnu bi</h3><a href="https://pub-8c50500363d84824b0f739aae7519786.r2.dev/xarnu-bi-ajami.pdf" rel="noopener">Consulter le manuscrit (PDF)</a></div><div class="manuscript-card"><span class="manuscript-type-badge manuscript-type-ajami">Ajami</span><h3>Yaasin Jaal</h3><a href="https://pub-8c50500363d84824b0f739aae7519786.r2.dev/yaasin-jaal-ajami.pdf" rel="noopener">Consulter le manuscrit (PDF)</a></div><div class="manuscript-card"><span class="manuscript-type-badge manuscript-type-ajami">Ajami</span><h3>Faahilun</h3><a href="https://pub-8c50500363d84824b0f739aae7519786.r2.dev/faahilun-ajami.pdf" rel="noopener">Consulter le manuscrit (PDF)</a></div><div class="manuscript-card"><span class="manuscript-type-badge manuscript-type-ajami">Ajami</span><h3>Maarsiya Sëriñ Aliwu Juuf Làmbaay</h3><a href="https://pub-8c50500363d84824b0f739aae7519786.r2.dev/maarsiya-serin-aliwu-juuf-lambaay-ajami.pdf" rel="noopener">Consulter le manuscrit (PDF)</a></div><div class="manuscript-card"><span class="manuscript-type-badge manuscript-type-ajami">Ajami</span><h3>Naa jéema buurati</h3><a href="https://pub-8c50500363d84824b0f739aae7519786.r2.dev/naa-jeema-buurati-ajami.pdf" rel="noopener">Consulter le manuscrit (PDF)</a></div><div class="manuscript-card"><span class="manuscript-type-badge manuscript-type-ajami">Ajami</span><h3>Natoo di kerkeraan</h3><a href="https://pub-8c50500363d84824b0f739aae7519786.r2.dev/natoo-di-kerkeraan-ajami.pdf" rel="noopener">Consulter le manuscrit (PDF)</a></div></div></div></div>
+    </main>
+
+    <a href="https://murid-quiz.web.app/" target="_blank" rel="noopener" class="partner-banner">
+        <img class="partner-banner-icon" src="/assets/logo_murid.jpeg" alt="Murid Mind" width="56" height="56">
+        <span class="partner-banner-text">
+            <strong>Murid Mind</strong> — Testez vos connaissances sur le Mouridisme, une application ludique sur la vie et les enseignements de Cheikh Ahmadou Bamba MBACKÉ.
+        </span>
+        <span class="partner-banner-cta">Découvrir →</span>
+    </a>
+
+    <footer>
+        <p>&copy; 2026 Wolofal yi. Préservation et Diffusion du Patrimoine.</p>
+    </footer>
+
+    <script src="/content.js?v=19"></script>
+    <script src="/script.js?v=19"></script>
+</body>
+
+</html>

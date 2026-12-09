@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yar (Éducation) | Wolofal yi</title>
+    <meta name="description" content="Thème « Yar » : 9 poèmes en wolofal des grands auteurs mourides.">
+    <link rel="canonical" href="https://wolofalyi.com/themes/yar">
+    <link rel="icon" type="image/png" sizes="192x192" href="/assets/icons/icon-192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="/assets/icons/icon-512.png">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://wolofalyi.com/themes/yar">
+    <meta property="og:title" content="Yar (Éducation) | Wolofal yi">
+    <meta property="og:description" content="Thème « Yar » : 9 poèmes en wolofal des grands auteurs mourides.">
+    <meta property="og:image" content="https://wolofalyi.com/assets/moussa_ka.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Yar (Éducation) | Wolofal yi">
+    <meta name="twitter:description" content="Thème « Yar » : 9 poèmes en wolofal des grands auteurs mourides.">
+    <meta name="twitter:image" content="https://wolofalyi.com/assets/moussa_ka.png">
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#d4af37">
+    <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Wolofal yi">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Lateef&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/style.css?v=19">
+    <script>
+    // Restaure le chemin propre demande avant redirection par 404.html (GitHub
+    // Pages n'a pas de reecriture serveur), avant que le routeur ne s'initialise.
+    (function () {
+        var redirect = sessionStorage.getItem('spa-redirect-path');
+        if (redirect) {
+            sessionStorage.removeItem('spa-redirect-path');
+            history.replaceState(null, '', redirect);
+        }
+    })();
+    </script>
+<script type="application/ld+json" id="structured-data">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Yar (Éducation)", "url": "https://wolofalyi.com/themes/yar", "isPartOf": {"@type": "WebSite", "name": "Wolofal yi", "url": "https://wolofalyi.com/"}}</script>
+</head>
+
+<body>
+    <nav class="navbar">
+        <a class="logo" href="/" onclick="app.navigate('home'); return false;"><img src="/assets/logo_wolofal.png?v=1" alt="Wolofal yi" width="48" height="48"></a>
+        <div class="nav-links">
+            <div class="search-container">
+                <label for="searchInput" class="sr-only">Rechercher un poème ou un auteur</label>
+                <input type="text" id="searchInput" placeholder="Rechercher..." class="search-bar" oninput="app.handleSearch(event)">
+                <button id="clearSearchBtn" class="clear-search-btn" onclick="app.clearSearch()" style="display: none;">&times;</button>
+            </div>
+            <a href="/" onclick="app.navigate('home'); return false;">Accueil</a>
+            <a href="/themes" onclick="app.navigate('themes'); return false;">Thèmes</a>
+            <a href="/manuscrits" onclick="app.navigate('manuscripts'); return false;">Manuscrits</a>
+            <a href="/videos" onclick="app.navigate('videos'); return false;" class="nav-youtube-link" style="display: inline-flex; align-items: center; gap: 0.25rem;">
+                <svg class="nav-youtube-icon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" style="color: #ff0000; transition: transform 0.3s;"><path d="M23.498 6.163a3.003 3.003 0 0 0-2.11-2.11C19.518 3.545 12 3.545 12 3.545s-7.518 0-9.388.508a3.003 3.003 0 0 0-2.11 2.11C0 8.033 0 12 0 12s0 3.967.502 5.837a3.003 3.003 0 0 0 2.11 2.11c1.87.508 9.388.508 9.388.508s7.518 0 9.388-.508a3.003 3.003 0 0 0 2.11-2.11C24 15.967 24 12 24 12s0-3.967-.502-5.837zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                Vidéos
+            </a>
+            <a href="/apropos" onclick="app.navigate('about'); return false;">À propos</a>
+            <button class="theme-btn dice-btn" onclick="app.randomPoem()" title="Lire un poème au hasard" aria-label="Lire un poème au hasard">🎲</button>
+            <button id="themeToggle" class="theme-btn" onclick="app.toggleTheme()" title="Passer en mode sombre" aria-label="Passer en mode sombre">🌙</button>
+        </div>
+    </nav>
+
+    <main id="app">
+        <div class="author-view" data-prerendered="theme" data-theme-id="yar"><div class="gallery-header"><h1>Yar (Éducation)</h1><p>9 poèmes</p></div><div class="search-results" style="max-width: 800px; margin: 0 auto; display: flex; flex-direction: column; width: 100%;"><a class="search-poem-card" href="/serigne-mbaye-diakhate/budul-kon-ak-la-ma-d%C3%A9ggoon-j%C3%ABkk-tay-ci-lu-jub"><div style="display: flex; flex-direction: column; gap: 0.25rem; text-align: left; width: 100%;"><span class="poem-title" style="font-size: 1.3rem;">Budul kon ak la ma déggoon jëkk tay ci lu jub</span><span class="poem-author" style="font-size: 0.9rem; color: var(--accent-color); font-weight: 500;">par Sëriñ Mbay Jaxate</span><span class="poem-excerpt">Budul kon ak la ma déggoon jëkk tay ci lu jub - Ma topp saa njël yi man tay wëy di wëy ba ni mes</span></div><span class="poem-meta" style="white-space: nowrap; margin-left: 1rem;">Lire &rarr;</span></a><a class="search-poem-card" href="/serigne-mbaye-diakhate/foo-b%C3%ABgg-a-dem"><div style="display: flex; flex-direction: column; gap: 0.25rem; text-align: left; width: 100%;"><span class="poem-title" style="font-size: 1.3rem;">Foo bëgg a dem</span><span class="poem-author" style="font-size: 0.9rem; color: var(--accent-color); font-weight: 500;">par Sëriñ Mbay Jaxate</span><span class="poem-excerpt">Foo bëgg a dem na nga wut loo yóbbaloo soog a dem</span></div><span class="poem-meta" style="white-space: nowrap; margin-left: 1rem;">Lire &rarr;</span></a><a class="search-poem-card" href="/serigne-mbaye-diakhate/ku-b%C3%ABgg-a-am-g%C3%A0ncaxub-ndollen-bu-jub-bu-rafet"><div style="display: flex; flex-direction: column; gap: 0.25rem; text-align: left; width: 100%;"><span class="poem-title" style="font-size: 1.3rem;">Ku bëgg a am gàncaxub ndollen bu jub bu rafet</span><span class="poem-author" style="font-size: 0.9rem; color: var(--accent-color); font-weight: 500;">par Sëriñ Mbay Jaxate</span><span class="poem-excerpt">Ku bëgg a am gàncaxub ndollen bu jub bu rafet - Na ngay teral gaaya lay jiitoo’ka féete ca kaw</span></div><span class="poem-meta" style="white-space: nowrap; margin-left: 1rem;">Lire &rarr;</span></a><a class="search-poem-card" href="/serigne-mbaye-diakhate/ma-jug-caw-ub-yar"><div style="display: flex; flex-direction: column; gap: 0.25rem; text-align: left; width: 100%;"><span class="poem-title" style="font-size: 1.3rem;">Ma jug caw ub yar</span><span class="poem-author" style="font-size: 0.9rem; color: var(--accent-color); font-weight: 500;">par Sëriñ Mbay Jaxate</span><span class="poem-excerpt">Une réflexion centrée sur les règles de bienséance, la politesse et la nécessité de corriger les comportements pour maintenir l&#x27;harmonie au sein de la communauté.</span></div><span class="poem-meta" style="white-space: nowrap; margin-left: 1rem;">Lire &rarr;</span></a><a class="search-poem-card" href="/serigne-mbaye-diakhate/ma-jug-defal-saa-xarit-bii-nag-lu-%C3%B1%C3%A9pp-di-gis"><div style="display: flex; flex-direction: column; gap: 0.25rem; text-align: left; width: 100%;"><span class="poem-title" style="font-size: 1.3rem;">Ma jug defal saa xarit bii nag lu ñépp di gis</span><span class="poem-author" style="font-size: 0.9rem; color: var(--accent-color); font-weight: 500;">par Sëriñ Mbay Jaxate</span><span class="poem-excerpt">Ma jug defal saa xarit bii nag lu ñépp di gis - Ngir ab xarit ku ko am war koo defal lu ñu gis</span></div><span class="poem-meta" style="white-space: nowrap; margin-left: 1rem;">Lire &rarr;</span></a><a class="search-poem-card" href="/serigne-mbaye-diakhate/rikk-asan-lu-man-a-xew"><div style="display: flex; flex-direction: column; gap: 0.25rem; text-align: left; width: 100%;"><span class="poem-title" style="font-size: 1.3rem;">Rikk Asan lu man a xew</span><span class="poem-author" style="font-size: 0.9rem; color: var(--accent-color); font-weight: 500;">par Sëriñ Mbay Jaxate</span><span class="poem-excerpt">Ce poème met en avant l&#x27;importance primordiale de l&#x27;éducation spirituelle, du respect et de la discipline morale (ab yar) par rapport aux richesses matérielles.</span></div><span class="poem-meta" style="white-space: nowrap; margin-left: 1rem;">Lire &rarr;</span></a><a class="search-poem-card" href="/serigne-mbaye-diakhate/s%C3%ABri%C3%B1-bi-yaw-nanga-nu-may-ngir-y%C3%A0lla"><div style="display: flex; flex-direction: column; gap: 0.25rem; text-align: left; width: 100%;"><span class="poem-title" style="font-size: 1.3rem;">Sëriñ bi yaw nanga nu may, Ngir Yàlla</span><span class="poem-author" style="font-size: 0.9rem; color: var(--accent-color); font-weight: 500;">par Sëriñ Mbay Jaxate</span><span class="poem-excerpt">Sëriñ bi yaw na nga nu may - Ngir Yàlla ak Yonnen ba tay</span></div><span class="poem-meta" style="white-space: nowrap; margin-left: 1rem;">Lire &rarr;</span></a><a class="search-poem-card" href="/serigne-mbaye-diakhate/yaw-mii-fasoo-jot-ci-buur"><div style="display: flex; flex-direction: column; gap: 0.25rem; text-align: left; width: 100%;"><span class="poem-title" style="font-size: 1.3rem;">Yaw mii fasoo jot ci Buur</span><span class="poem-author" style="font-size: 0.9rem; color: var(--accent-color); font-weight: 500;">par Sëriñ Mbay Jaxate</span><span class="poem-excerpt">Yaw mii fasoo jot ci Buur ak xol ba Yàl na nga am - Xel ak ngor ak wollaréekub yar bu baax aku fit</span></div><span class="poem-meta" style="white-space: nowrap; margin-left: 1rem;">Lire &rarr;</span></a><a class="search-poem-card" href="/serigne-moussa-ka/ndenkaane-s%C3%ABri%C3%B1-f%C3%A0llu"><div style="display: flex; flex-direction: column; gap: 0.25rem; text-align: left; width: 100%;"><span class="poem-title" style="font-size: 1.3rem;">Ndenkaane Sëriñ Fàllu</span><span class="poem-author" style="font-size: 0.9rem; color: var(--accent-color); font-weight: 500;">par Sëriñ Muusaa Ka</span><span class="poem-excerpt">Mboolem muriy yi nekk fii ak ya fa Xaay...</span></div><span class="poem-meta" style="white-space: nowrap; margin-left: 1rem;">Lire &rarr;</span></a></div></div>
+    </main>
+
+    <a href="https://murid-quiz.web.app/" target="_blank" rel="noopener" class="partner-banner">
+        <img class="partner-banner-icon" src="/assets/logo_murid.jpeg" alt="Murid Mind" width="56" height="56">
+        <span class="partner-banner-text">
+            <strong>Murid Mind</strong> — Testez vos connaissances sur le Mouridisme, une application ludique sur la vie et les enseignements de Cheikh Ahmadou Bamba MBACKÉ.
+        </span>
+        <span class="partner-banner-cta">Découvrir →</span>
+    </a>
+
+    <footer>
+        <p>&copy; 2026 Wolofal yi. Préservation et Diffusion du Patrimoine.</p>
+    </footer>
+
+    <script src="/content.js?v=19"></script>
+    <script src="/script.js?v=19"></script>
+</body>
+
+</html>

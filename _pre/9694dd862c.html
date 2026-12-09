@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muñ (Patience face aux épreuves) | Wolofal yi</title>
+    <meta name="description" content="Thème « Muñ » : 8 poèmes en wolofal des grands auteurs mourides.">
+    <link rel="canonical" href="https://wolofalyi.com/themes/mun">
+    <link rel="icon" type="image/png" sizes="192x192" href="/assets/icons/icon-192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="/assets/icons/icon-512.png">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://wolofalyi.com/themes/mun">
+    <meta property="og:title" content="Muñ (Patience face aux épreuves) | Wolofal yi">
+    <meta property="og:description" content="Thème « Muñ » : 8 poèmes en wolofal des grands auteurs mourides.">
+    <meta property="og:image" content="https://wolofalyi.com/assets/moussa_ka.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Muñ (Patience face aux épreuves) | Wolofal yi">
+    <meta name="twitter:description" content="Thème « Muñ » : 8 poèmes en wolofal des grands auteurs mourides.">
+    <meta name="twitter:image" content="https://wolofalyi.com/assets/moussa_ka.png">
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#d4af37">
+    <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Wolofal yi">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Lateef&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/style.css?v=19">
+    <script>
+    // Restaure le chemin propre demande avant redirection par 404.html (GitHub
+    // Pages n'a pas de reecriture serveur), avant que le routeur ne s'initialise.
+    (function () {
+        var redirect = sessionStorage.getItem('spa-redirect-path');
+        if (redirect) {
+            sessionStorage.removeItem('spa-redirect-path');
+            history.replaceState(null, '', redirect);
+        }
+    })();
+    </script>
+<script type="application/ld+json" id="structured-data">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Muñ (Patience face aux épreuves)", "url": "https://wolofalyi.com/themes/mun", "isPartOf": {"@type": "WebSite", "name": "Wolofal yi", "url": "https://wolofalyi.com/"}}</script>
+</head>
+
+<body>
+    <nav class="navbar">
+        <a class="logo" href="/" onclick="app.navigate('home'); return false;"><img src="/assets/logo_wolofal.png?v=1" alt="Wolofal yi" width="48" height="48"></a>
+        <div class="nav-links">
+            <div class="search-container">
+                <label for="searchInput" class="sr-only">Rechercher un poème ou un auteur</label>
+                <input type="text" id="searchInput" placeholder="Rechercher..." class="search-bar" oninput="app.handleSearch(event)">
+                <button id="clearSearchBtn" class="clear-search-btn" onclick="app.clearSearch()" style="display: none;">&times;</button>
+            </div>
+            <a href="/" onclick="app.navigate('home'); return false;">Accueil</a>
+            <a href="/themes" onclick="app.navigate('themes'); return false;">Thèmes</a>
+            <a href="/manuscrits" onclick="app.navigate('manuscripts'); return false;">Manuscrits</a>
+            <a href="/videos" onclick="app.navigate('videos'); return false;" class="nav-youtube-link" style="display: inline-flex; align-items: center; gap: 0.25rem;">
+                <svg class="nav-youtube-icon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" style="color: #ff0000; transition: transform 0.3s;"><path d="M23.498 6.163a3.003 3.003 0 0 0-2.11-2.11C19.518 3.545 12 3.545 12 3.545s-7.518 0-9.388.508a3.003 3.003 0 0 0-2.11 2.11C0 8.033 0 12 0 12s0 3.967.502 5.837a3.003 3.003 0 0 0 2.11 2.11c1.87.508 9.388.508 9.388.508s7.518 0 9.388-.508a3.003 3.003 0 0 0 2.11-2.11C24 15.967 24 12 24 12s0-3.967-.502-5.837zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                Vidéos
+            </a>
+            <a href="/apropos" onclick="app.navigate('about'); return false;">À propos</a>
+            <button class="theme-btn dice-btn" onclick="app.randomPoem()" title="Lire un poème au hasard" aria-label="Lire un poème au hasard">🎲</button>
+            <button id="themeToggle" class="theme-btn" onclick="app.toggleTheme()" title="Passer en mode sombre" aria-label="Passer en mode sombre">🌙</button>
+        </div>
+    </nav>
+
+    <main id="app">
+        <div class="author-view" data-prerendered="theme" data-theme-id="mun"><div class="gallery-header"><h1>Muñ (Patience face aux épreuves)</h1><p>8 poèmes</p></div><div class="search-results" style="max-width: 800px; margin: 0 auto; display: flex; flex-direction: column; width: 100%;"><a class="search-poem-card" href="/serigne-mbaye-diakhate/gisuma-man-lu-jar-taxaw"><div style="display: flex; flex-direction: column; gap: 0.25rem; text-align: left; width: 100%;"><span class="poem-title" style="font-size: 1.3rem;">Gisuma man lu jar taxaw</span><span class="poem-author" style="font-size: 0.9rem; color: var(--accent-color); font-weight: 500;">par Sëriñ Mbay Jaxate</span><span class="poem-excerpt">Gisuma man lu jar taxaw ! - Séenuma yit lu jar taxaw !</span></div><span class="poem-meta" style="white-space: nowrap; margin-left: 1rem;">Lire &rarr;</span></a><a class="search-poem-card" href="/serigne-mbaye-diakhate/mu%C3%B1al-kem-li-ngay-mu%C3%B1"><div style="display: flex; flex-direction: column; gap: 0.25rem; text-align: left; width: 100%;"><span class="poem-title" style="font-size: 1.3rem;">Muñal kem li ngay muñ</span><span class="poem-author" style="font-size: 0.9rem; color: var(--accent-color); font-weight: 500;">par Sëriñ Mbay Jaxate</span><span class="poem-excerpt">Muñal kem li ngay muñ la saw yiw di doy - Li ngay sàkku cig muñ nga koy laqqe kat</span></div><span class="poem-meta" style="white-space: nowrap; margin-left: 1rem;">Lire &rarr;</span></a><a class="search-poem-card" href="/serigne-mbaye-diakhate/mu%C3%B1al-ta-def-nd%C3%A0nk"><div style="display: flex; flex-direction: column; gap: 0.25rem; text-align: left; width: 100%;"><span class="poem-title" style="font-size: 1.3rem;">Muñal ta def ndànk</span><span class="poem-author" style="font-size: 0.9rem; color: var(--accent-color); font-weight: 500;">par Sëriñ Mbay Jaxate</span><span class="poem-excerpt">Muñal te def ndànk bul yàkkamti lee nga doyal - Mësay mudul séwet ak waamee xaloo yami mbir</span></div><span class="poem-meta" style="white-space: nowrap; margin-left: 1rem;">Lire &rarr;</span></a><a class="search-poem-card" href="/serigne-mbaye-diakhate/nj%C3%A0ccaar-a-ngii-silmaxaa-ngi-g%C3%A0ddu-seeni-fetal"><div style="display: flex; flex-direction: column; gap: 0.25rem; text-align: left; width: 100%;"><span class="poem-title" style="font-size: 1.3rem;">Njàccaar a ngii silmaxaa ngi gàddu seeni fetal</span><span class="poem-author" style="font-size: 0.9rem; color: var(--accent-color); font-weight: 500;">par Sëriñ Mbay Jaxate</span><span class="poem-excerpt">Njàccaar a ngii, silmaxaa ngii, gàddu seen i fetal - Di téq akay moy akay jam, jàpp rek a ware</span></div><span class="poem-meta" style="white-space: nowrap; margin-left: 1rem;">Lire &rarr;</span></a><a class="search-poem-card" href="/serigne-mbaye-diakhate/n%C3%ABbbal-tawat-yi-ne-fi-yaw"><div style="display: flex; flex-direction: column; gap: 0.25rem; text-align: left; width: 100%;"><span class="poem-title" style="font-size: 1.3rem;">Nëbbal tawat yi ne fi yaw</span><span class="poem-author" style="font-size: 0.9rem; color: var(--accent-color); font-weight: 500;">par Sëriñ Mbay Jaxate</span><span class="poem-excerpt">Nëbbal tawat yi ne fi yaw - Te génne cant yi fi yaw</span></div><span class="poem-meta" style="white-space: nowrap; margin-left: 1rem;">Lire &rarr;</span></a><a class="search-poem-card" href="/serigne-mbaye-diakhate/sab-sang-yaw-buko-mu%C3%B1-saa"><div style="display: flex; flex-direction: column; gap: 0.25rem; text-align: left; width: 100%;"><span class="poem-title" style="font-size: 1.3rem;">Sab sang yaw buko muñ saa</span><span class="poem-author" style="font-size: 0.9rem; color: var(--accent-color); font-weight: 500;">par Sëriñ Mbay Jaxate</span><span class="poem-excerpt">Sab sang yaw buko muñ saa donte muñ na la yit - Muñ muñ lu sab sàngga bon day wañi sas ndoole</span></div><span class="poem-meta" style="white-space: nowrap; margin-left: 1rem;">Lire &rarr;</span></a><a class="search-poem-card" href="/serigne-mbaye-diakhate/s%C3%ABri%C3%B1-bi-ku-nekk-ak-nun-nag-di-mu%C3%B1-ba-xol-ba-jeex"><div style="display: flex; flex-direction: column; gap: 0.25rem; text-align: left; width: 100%;"><span class="poem-title" style="font-size: 1.3rem;">Sëriñ bi ku nekk ak nun nag di muñ ba xol ba jeex</span><span class="poem-author" style="font-size: 0.9rem; color: var(--accent-color); font-weight: 500;">par Sëriñ Mbay Jaxate</span><span class="poem-excerpt">Sëriñ bi ku nekk ak nun nag di muñ ba xol ba jeex - Mu xëy yewwi boppam, dem, musal ko ci jépp lor</span></div><span class="poem-meta" style="white-space: nowrap; margin-left: 1rem;">Lire &rarr;</span></a><a class="search-poem-card" href="/serigne-mbaye-diakhate/wut-leen-a-wut-b%C3%A0rke-tay-mu%C3%B1-w%C3%A9pp-tiis-ak-u-naaj"><div style="display: flex; flex-direction: column; gap: 0.25rem; text-align: left; width: 100%;"><span class="poem-title" style="font-size: 1.3rem;">Wut leen a wut bàrke tay muñ wépp tiis ak u naaj</span><span class="poem-author" style="font-size: 0.9rem; color: var(--accent-color); font-weight: 500;">par Sëriñ Mbay Jaxate</span><span class="poem-excerpt">Wut leen a wut bàrke tay muñ wépp tiis ak u naaj - Ab xol bu seddee boroomam fàtte tiis ak u naaj</span></div><span class="poem-meta" style="white-space: nowrap; margin-left: 1rem;">Lire &rarr;</span></a></div></div>
+    </main>
+
+    <a href="https://murid-quiz.web.app/" target="_blank" rel="noopener" class="partner-banner">
+        <img class="partner-banner-icon" src="/assets/logo_murid.jpeg" alt="Murid Mind" width="56" height="56">
+        <span class="partner-banner-text">
+            <strong>Murid Mind</strong> — Testez vos connaissances sur le Mouridisme, une application ludique sur la vie et les enseignements de Cheikh Ahmadou Bamba MBACKÉ.
+        </span>
+        <span class="partner-banner-cta">Découvrir →</span>
+    </a>
+
+    <footer>
+        <p>&copy; 2026 Wolofal yi. Préservation et Diffusion du Patrimoine.</p>
+    </footer>
+
+    <script src="/content.js?v=19"></script>
+    <script src="/script.js?v=19"></script>
+</body>
+
+</html>

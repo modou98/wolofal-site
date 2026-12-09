@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Àddina (La dunya et ses illusions) | Wolofal yi</title>
+    <meta name="description" content="Thème « Àddina » : 17 poèmes en wolofal des grands auteurs mourides.">
+    <link rel="canonical" href="https://wolofalyi.com/themes/addina">
+    <link rel="icon" type="image/png" sizes="192x192" href="/assets/icons/icon-192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="/assets/icons/icon-512.png">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://wolofalyi.com/themes/addina">
+    <meta property="og:title" content="Àddina (La dunya et ses illusions) | Wolofal yi">
+    <meta property="og:description" content="Thème « Àddina » : 17 poèmes en wolofal des grands auteurs mourides.">
+    <meta property="og:image" content="https://wolofalyi.com/assets/moussa_ka.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Àddina (La dunya et ses illusions) | Wolofal yi">
+    <meta name="twitter:description" content="Thème « Àddina » : 17 poèmes en wolofal des grands auteurs mourides.">
+    <meta name="twitter:image" content="https://wolofalyi.com/assets/moussa_ka.png">
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#d4af37">
+    <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Wolofal yi">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Lateef&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/style.css?v=19">
+    <script>
+    // Restaure le chemin propre demande avant redirection par 404.html (GitHub
+    // Pages n'a pas de reecriture serveur), avant que le routeur ne s'initialise.
+    (function () {
+        var redirect = sessionStorage.getItem('spa-redirect-path');
+        if (redirect) {
+            sessionStorage.removeItem('spa-redirect-path');
+            history.replaceState(null, '', redirect);
+        }
+    })();
+    </script>
+<script type="application/ld+json" id="structured-data">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Àddina (La dunya et ses illusions)", "url": "https://wolofalyi.com/themes/addina", "isPartOf": {"@type": "WebSite", "name": "Wolofal yi", "url": "https://wolofalyi.com/"}}</script>
+</head>
+
+<body>
+    <nav class="navbar">
+        <a class="logo" href="/" onclick="app.navigate('home'); return false;"><img src="/assets/logo_wolofal.png?v=1" alt="Wolofal yi" width="48" height="48"></a>
+        <div class="nav-links">
+            <div class="search-container">
+                <label for="searchInput" class="sr-only">Rechercher un poème ou un auteur</label>
+                <input type="text" id="searchInput" placeholder="Rechercher..." class="search-bar" oninput="app.handleSearch(event)">
+                <button id="clearSearchBtn" class="clear-search-btn" onclick="app.clearSearch()" style="display: none;">&times;</button>
+            </div>
+            <a href="/" onclick="app.navigate('home'); return false;">Accueil</a>
+            <a href="/themes" onclick="app.navigate('themes'); return false;">Thèmes</a>
+            <a href="/manuscrits" onclick="app.navigate('manuscripts'); return false;">Manuscrits</a>
+            <a href="/videos" onclick="app.navigate('videos'); return false;" class="nav-youtube-link" style="display: inline-flex; align-items: center; gap: 0.25rem;">
+                <svg class="nav-youtube-icon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" style="color: #ff0000; transition: transform 0.3s;"><path d="M23.498 6.163a3.003 3.003 0 0 0-2.11-2.11C19.518 3.545 12 3.545 12 3.545s-7.518 0-9.388.508a3.003 3.003 0 0 0-2.11 2.11C0 8.033 0 12 0 12s0 3.967.502 5.837a3.003 3.003 0 0 0 2.11 2.11c1.87.508 9.388.508 9.388.508s7.518 0 9.388-.508a3.003 3.003 0 0 0 2.11-2.11C24 15.967 24 12 24 12s0-3.967-.502-5.837zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                Vidéos
+            </a>
+            <a href="/apropos" onclick="app.navigate('about'); return false;">À propos</a>
+            <button class="theme-btn dice-btn" onclick="app.randomPoem()" title="Lire un poème au hasard" aria-label="Lire un poème au hasard">🎲</button>
+            <button id="themeToggle" class="theme-btn" onclick="app.toggleTheme()" title="Passer en mode sombre" aria-label="Passer en mode sombre">🌙</button>
+        </div>
+    </nav>
+
+    <main id="app">
+        <div class="author-view" data-prerendered="theme" data-theme-id="addina"><div class="gallery-header"><h1>Àddina (La dunya et ses illusions)</h1><p>17 poèmes</p></div><div class="search-results" style="max-width: 800px; margin: 0 auto; display: flex; flex-direction: column; width: 100%;"><a class="search-poem-card" href="/serigne-mbaye-diakhate/bakan-bi-neena-ma-bis"><div style="display: flex; flex-direction: column; gap: 0.25rem; text-align: left; width: 100%;"><span class="poem-title" style="font-size: 1.3rem;">Bakan bi neena ma bis</span><span class="poem-author" style="font-size: 0.9rem; color: var(--accent-color); font-weight: 500;">par Sëriñ Mbay Jaxate</span><span class="poem-excerpt">Bakan bi neena ma bis « Moo tee nga tukki te woo - Nit ñépp, kon da nga am aw nit te doyle alal »</span></div><span class="poem-meta" style="white-space: nowrap; margin-left: 1rem;">Lire &rarr;</span></a><a class="search-poem-card" href="/serigne-mbaye-diakhate/bis-boo-x%C3%AByee-lekk-ba-suur"><div style="display: flex; flex-direction: column; gap: 0.25rem; text-align: left; width: 100%;"><span class="poem-title" style="font-size: 1.3rem;">Bis boo xëyee lekk ba suur</span><span class="poem-author" style="font-size: 0.9rem; color: var(--accent-color); font-weight: 500;">par Sëriñ Mbay Jaxate</span><span class="poem-excerpt">Bis boo xëyee lekk ba suur - Ba noppi sàng nag sa biir</span></div><span class="poem-meta" style="white-space: nowrap; margin-left: 1rem;">Lire &rarr;</span></a><a class="search-poem-card" href="/serigne-mbaye-diakhate/bu-%C3%B1%C3%A9pp-dee-daw-di-j%C3%ABm-ciy-teen-ak-ay-wuti-ndox"><div style="display: flex; flex-direction: column; gap: 0.25rem; text-align: left; width: 100%;"><span class="poem-title" style="font-size: 1.3rem;">Bu ñépp dee daw di jëm ciy teen ak ay wuti ndox</span><span class="poem-author" style="font-size: 0.9rem; color: var(--accent-color); font-weight: 500;">par Sëriñ Mbay Jaxate</span><span class="poem-excerpt">Bu ñépp dee daw di jëm ciy teen ak ay wuti ndox - Fëxal te wuti baag ak goj bu wèr sooga dem</span></div><span class="poem-meta" style="white-space: nowrap; margin-left: 1rem;">Lire &rarr;</span></a><a class="search-poem-card" href="/serigne-mbaye-diakhate/da-noo-d%C3%A0q-mbooloo-akub-jur-ba-jot"><div style="display: flex; flex-direction: column; gap: 0.25rem; text-align: left; width: 100%;"><span class="poem-title" style="font-size: 1.3rem;">Da noo dàq mbooloo akub jur ba jot</span><span class="poem-author" style="font-size: 0.9rem; color: var(--accent-color); font-weight: 500;">par Sëriñ Mbay Jaxate</span><span class="poem-excerpt">Da noo dàq mbooloo akub jur ba jot - Te ag baax a ngii bëgg a raw, céy jala !</span></div><span class="poem-meta" style="white-space: nowrap; margin-left: 1rem;">Lire &rarr;</span></a><a class="search-poem-card" href="/serigne-mbaye-diakhate/fasoo-na-maa-fase-dunyaa"><div style="display: flex; flex-direction: column; gap: 0.25rem; text-align: left; width: 100%;"><span class="poem-title" style="font-size: 1.3rem;">Fasoo na maa fase dunyaa</span><span class="poem-author" style="font-size: 0.9rem; color: var(--accent-color); font-weight: 500;">par Sëriñ Mbay Jaxate</span><span class="poem-excerpt">Fasoo na maa fase dunyaa</span></div><span class="poem-meta" style="white-space: nowrap; margin-left: 1rem;">Lire &rarr;</span></a><a class="search-poem-card" href="/serigne-mbaye-diakhate/gaa-yile-man-j%C3%A9bbalu-naa"><div style="display: flex; flex-direction: column; gap: 0.25rem; text-align: left; width: 100%;"><span class="poem-title" style="font-size: 1.3rem;">Gaa yile man jébbalu naa</span><span class="poem-author" style="font-size: 0.9rem; color: var(--accent-color); font-weight: 500;">par Sëriñ Mbay Jaxate</span><span class="poem-excerpt">Gaa yile man jébbalu naa</span></div><span class="poem-meta" style="white-space: nowrap; margin-left: 1rem;">Lire &rarr;</span></a><a class="search-poem-card" href="/serigne-mbaye-diakhate/gaayaa-ngi-taax-ak-a-j%C3%ABl-soxnaaka-j%C3%ABndi-wota"><div style="display: flex; flex-direction: column; gap: 0.25rem; text-align: left; width: 100%;"><span class="poem-title" style="font-size: 1.3rem;">Gaayaa ngi taax ak a jël soxnaa’ka jëndi wota</span><span class="poem-author" style="font-size: 0.9rem; color: var(--accent-color); font-weight: 500;">par Sëriñ Mbay Jaxate</span><span class="poem-excerpt">Gaayaa ngi taax ak a jël soxnaa’ka jëndi wota - Xéewal gi tax na ñu far dof kenn xaml lu ko të</span></div><span class="poem-meta" style="white-space: nowrap; margin-left: 1rem;">Lire &rarr;</span></a><a class="search-poem-card" href="/serigne-mbaye-diakhate/j%C3%A0ppal-%C3%B1i-dee-defi-nawlee-ki-xarit-aki-kem"><div style="display: flex; flex-direction: column; gap: 0.25rem; text-align: left; width: 100%;"><span class="poem-title" style="font-size: 1.3rem;">Jàppal ñi dee defi nawlee ki xarit aki kem</span><span class="poem-author" style="font-size: 0.9rem; color: var(--accent-color); font-weight: 500;">par Sëriñ Mbay Jaxate</span><span class="poem-excerpt">Jàppal ñi dee defi nawleeki xarit aki kem - Ta boole ñiy dundu def niy want rekk ta jëf</span></div><span class="poem-meta" style="white-space: nowrap; margin-left: 1rem;">Lire &rarr;</span></a><a class="search-poem-card" href="/serigne-mbaye-diakhate/murit-saxaar-a-ngi-ni-seetal-mbiram-ta-xalam"><div style="display: flex; flex-direction: column; gap: 0.25rem; text-align: left; width: 100%;"><span class="poem-title" style="font-size: 1.3rem;">Murit saxaar a ngi ni seetal mbiram ta xalam</span><span class="poem-author" style="font-size: 0.9rem; color: var(--accent-color); font-weight: 500;">par Sëriñ Mbay Jaxate</span><span class="poem-excerpt">Murit saxaar a ngi ni seetal mbiram ta xalam - Nit yaa ngi daw di ca jëm ak seen i yëf di gëram</span></div><span class="poem-meta" style="white-space: nowrap; margin-left: 1rem;">Lire &rarr;</span></a><a class="search-poem-card" href="/serigne-mbaye-diakhate/naa-j%CF%8Cg-ta-waare"><div style="display: flex; flex-direction: column; gap: 0.25rem; text-align: left; width: 100%;"><span class="poem-title" style="font-size: 1.3rem;">Naa jόg ta waare</span><span class="poem-author" style="font-size: 0.9rem; color: var(--accent-color); font-weight: 500;">par Sëriñ Mbay Jaxate</span><span class="poem-excerpt">Naa jόg ta waare</span></div><span class="poem-meta" style="white-space: nowrap; margin-left: 1rem;">Lire &rarr;</span></a><a class="search-poem-card" href="/serigne-mbaye-diakhate/sa-xol-bi-g%C3%A9nn%C3%A9-ci-soxnaaki-murid-aki-k%C3%ABr"><div style="display: flex; flex-direction: column; gap: 0.25rem; text-align: left; width: 100%;"><span class="poem-title" style="font-size: 1.3rem;">Sa xol bi génné ci soxnaaki murid aki kër</span><span class="poem-author" style="font-size: 0.9rem; color: var(--accent-color); font-weight: 500;">par Sëriñ Mbay Jaxate</span><span class="poem-excerpt">Sa xol bi génne ci soxnaaki murid aki kër - Ak doom akii alal ak mbooleem lu koy tilimal</span></div><span class="poem-meta" style="white-space: nowrap; margin-left: 1rem;">Lire &rarr;</span></a><a class="search-poem-card" href="/serigne-mbaye-diakhate/s%C3%B3obul-ngirum-%C3%A0jjanay-waaxooka-lagg-aka-daw"><div style="display: flex; flex-direction: column; gap: 0.25rem; text-align: left; width: 100%;"><span class="poem-title" style="font-size: 1.3rem;">Sóobul ngirum Àjjanay waaxooka lagg aka daw</span><span class="poem-author" style="font-size: 0.9rem; color: var(--accent-color); font-weight: 500;">par Sëriñ Mbay Jaxate</span><span class="poem-excerpt">Sóobul ngirum Àjjanay waaxooka lagg aka daw - Ba tàbbi firdawsi biir ak biti door a taxaw</span></div><span class="poem-meta" style="white-space: nowrap; margin-left: 1rem;">Lire &rarr;</span></a><a class="search-poem-card" href="/serigne-mbaye-diakhate/yaw-mii-di-s%C3%A0kku-ng%C3%ABram-luy-w%C3%A9y-di-w%C3%A9y-laxasul"><div style="display: flex; flex-direction: column; gap: 0.25rem; text-align: left; width: 100%;"><span class="poem-title" style="font-size: 1.3rem;">Yaw mii di sàkku ngëram luy wéy di wéy laxasul</span><span class="poem-author" style="font-size: 0.9rem; color: var(--accent-color); font-weight: 500;">par Sëriñ Mbay Jaxate</span><span class="poem-excerpt">Yaw mii di sàkku ngëram luy wéy di wéy laxasul - Ta sànni àdduna mii daa sànk waaju xamul</span></div><span class="poem-meta" style="white-space: nowrap; margin-left: 1rem;">Lire &rarr;</span></a><a class="search-poem-card" href="/serigne-mbaye-diakhate/%C3%A0ddina-b%C3%ABgg-na-laa-fab-waaye-yaw-nanga-ba%C3%B1"><div style="display: flex; flex-direction: column; gap: 0.25rem; text-align: left; width: 100%;"><span class="poem-title" style="font-size: 1.3rem;">Àddina bëgg na laa fab waaye yaw nanga bañ</span><span class="poem-author" style="font-size: 0.9rem; color: var(--accent-color); font-weight: 500;">par Sëriñ Mbay Jaxate</span><span class="poem-excerpt">Àddina bëgg na laa fab waaye yaw nanga bañ</span></div><span class="poem-meta" style="white-space: nowrap; margin-left: 1rem;">Lire &rarr;</span></a><a class="search-poem-card" href="/serigne-mbaye-diakhate/%C3%A0ddina-loo-ci-gis-it-day-w%C3%A9y-nde-l%C3%ABf-du-fi-sax"><div style="display: flex; flex-direction: column; gap: 0.25rem; text-align: left; width: 100%;"><span class="poem-title" style="font-size: 1.3rem;">Àddina loo ci gis it day wéy nde lëf du fi sax</span><span class="poem-author" style="font-size: 0.9rem; color: var(--accent-color); font-weight: 500;">par Sëriñ Mbay Jaxate</span><span class="poem-excerpt">Àddina loo ci gis it day wéy nde lëf du fi sax - Mootax lu neex ak lu neexul lépp sàmm ca ngor</span></div><span class="poem-meta" style="white-space: nowrap; margin-left: 1rem;">Lire &rarr;</span></a><a class="search-poem-card" href="/serigne-mbaye-diakhate/%C3%A0ddina-moo-m%C3%ABn-a-nax-ndaw-nax-na-jopp-ku-xam"><div style="display: flex; flex-direction: column; gap: 0.25rem; text-align: left; width: 100%;"><span class="poem-title" style="font-size: 1.3rem;">Àddina moo mën a nax ndaw nax na jopp ku xam</span><span class="poem-author" style="font-size: 0.9rem; color: var(--accent-color); font-weight: 500;">par Sëriñ Mbay Jaxate</span><span class="poem-excerpt">Àddina moo mën a nax ndaw nax na jopp ku xam</span></div><span class="poem-meta" style="white-space: nowrap; margin-left: 1rem;">Lire &rarr;</span></a><a class="search-poem-card" href="/serigne-mbaye-diakhate/%C3%A0ddina-yaw-waxal-ak-say-far-yu-bon-yi-la-nob"><div style="display: flex; flex-direction: column; gap: 0.25rem; text-align: left; width: 100%;"><span class="poem-title" style="font-size: 1.3rem;">Àddina yaw waxal ak say far yu bon yi la nob</span><span class="poem-author" style="font-size: 0.9rem; color: var(--accent-color); font-weight: 500;">par Sëriñ Mbay Jaxate</span><span class="poem-excerpt">Àddina yaw waxal ak say far yu bon yi la nob - Yëgal ne man mile firdawsee di ndaw si ma nob</span></div><span class="poem-meta" style="white-space: nowrap; margin-left: 1rem;">Lire &rarr;</span></a></div></div>
+    </main>
+
+    <a href="https://murid-quiz.web.app/" target="_blank" rel="noopener" class="partner-banner">
+        <img class="partner-banner-icon" src="/assets/logo_murid.jpeg" alt="Murid Mind" width="56" height="56">
+        <span class="partner-banner-text">
+            <strong>Murid Mind</strong> — Testez vos connaissances sur le Mouridisme, une application ludique sur la vie et les enseignements de Cheikh Ahmadou Bamba MBACKÉ.
+        </span>
+        <span class="partner-banner-cta">Découvrir →</span>
+    </a>
+
+    <footer>
+        <p>&copy; 2026 Wolofal yi. Préservation et Diffusion du Patrimoine.</p>
+    </footer>
+
+    <script src="/content.js?v=19"></script>
+    <script src="/script.js?v=19"></script>
+</body>
+
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diggante jëf ak wax (Les actes et les paroles) | Wolofal yi</title>
+    <meta name="description" content="Thème « Diggante jëf ak wax » : 8 poèmes en wolofal des grands auteurs mourides.">
+    <link rel="canonical" href="https://wolofalyi.com/themes/diggante_jef_ak_wax">
+    <link rel="icon" type="image/png" sizes="192x192" href="/assets/icons/icon-192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="/assets/icons/icon-512.png">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://wolofalyi.com/themes/diggante_jef_ak_wax">
+    <meta property="og:title" content="Diggante jëf ak wax (Les actes et les paroles) | Wolofal yi">
+    <meta property="og:description" content="Thème « Diggante jëf ak wax » : 8 poèmes en wolofal des grands auteurs mourides.">
+    <meta property="og:image" content="https://wolofalyi.com/assets/moussa_ka.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Diggante jëf ak wax (Les actes et les paroles) | Wolofal yi">
+    <meta name="twitter:description" content="Thème « Diggante jëf ak wax » : 8 poèmes en wolofal des grands auteurs mourides.">
+    <meta name="twitter:image" content="https://wolofalyi.com/assets/moussa_ka.png">
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#d4af37">
+    <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Wolofal yi">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Lateef&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/style.css?v=19">
+    <script>
+    // Restaure le chemin propre demande avant redirection par 404.html (GitHub
+    // Pages n'a pas de reecriture serveur), avant que le routeur ne s'initialise.
+    (function () {
+        var redirect = sessionStorage.getItem('spa-redirect-path');
+        if (redirect) {
+            sessionStorage.removeItem('spa-redirect-path');
+            history.replaceState(null, '', redirect);
+        }
+    })();
+    </script>
+<script type="application/ld+json" id="structured-data">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Diggante jëf ak wax (Les actes et les paroles)", "url": "https://wolofalyi.com/themes/diggante_jef_ak_wax", "isPartOf": {"@type": "WebSite", "name": "Wolofal yi", "url": "https://wolofalyi.com/"}}</script>
+</head>
+
+<body>
+    <nav class="navbar">
+        <a class="logo" href="/" onclick="app.navigate('home'); return false;"><img src="/assets/logo_wolofal.png?v=1" alt="Wolofal yi" width="48" height="48"></a>
+        <div class="nav-links">
+            <div class="search-container">
+                <label for="searchInput" class="sr-only">Rechercher un poème ou un auteur</label>
+                <input type="text" id="searchInput" placeholder="Rechercher..." class="search-bar" oninput="app.handleSearch(event)">
+                <button id="clearSearchBtn" class="clear-search-btn" onclick="app.clearSearch()" style="display: none;">&times;</button>
+            </div>
+            <a href="/" onclick="app.navigate('home'); return false;">Accueil</a>
+            <a href="/themes" onclick="app.navigate('themes'); return false;">Thèmes</a>
+            <a href="/manuscrits" onclick="app.navigate('manuscripts'); return false;">Manuscrits</a>
+            <a href="/videos" onclick="app.navigate('videos'); return false;" class="nav-youtube-link" style="display: inline-flex; align-items: center; gap: 0.25rem;">
+                <svg class="nav-youtube-icon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" style="color: #ff0000; transition: transform 0.3s;"><path d="M23.498 6.163a3.003 3.003 0 0 0-2.11-2.11C19.518 3.545 12 3.545 12 3.545s-7.518 0-9.388.508a3.003 3.003 0 0 0-2.11 2.11C0 8.033 0 12 0 12s0 3.967.502 5.837a3.003 3.003 0 0 0 2.11 2.11c1.87.508 9.388.508 9.388.508s7.518 0 9.388-.508a3.003 3.003 0 0 0 2.11-2.11C24 15.967 24 12 24 12s0-3.967-.502-5.837zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                Vidéos
+            </a>
+            <a href="/apropos" onclick="app.navigate('about'); return false;">À propos</a>
+            <button class="theme-btn dice-btn" onclick="app.randomPoem()" title="Lire un poème au hasard" aria-label="Lire un poème au hasard">🎲</button>
+            <button id="themeToggle" class="theme-btn" onclick="app.toggleTheme()" title="Passer en mode sombre" aria-label="Passer en mode sombre">🌙</button>
+        </div>
+    </nav>
+
+    <main id="app">
+        <div class="author-view" data-prerendered="theme" data-theme-id="diggante_jef_ak_wax"><div class="gallery-header"><h1>Diggante jëf ak wax (Les actes et les paroles)</h1><p>8 poèmes</p></div><div class="search-results" style="max-width: 800px; margin: 0 auto; display: flex; flex-direction: column; width: 100%;"><a class="search-poem-card" href="/serigne-mbaye-diakhate/a%C3%B1-yaa-ngi-sas-yaa-ngi-kuy-wut-a%C3%B1-ta-waccu-sasam"><div style="display: flex; flex-direction: column; gap: 0.25rem; text-align: left; width: 100%;"><span class="poem-title" style="font-size: 1.3rem;">Añ yaa ngi sas yaa ngi kuy wut añ ta waccu sasam</span><span class="poem-author" style="font-size: 0.9rem; color: var(--accent-color); font-weight: 500;">par Sëriñ Mbay Jaxate</span><span class="poem-excerpt">Añ yaa ngi sas yaa ngi kuy wut añ ta waccu sasam - Du tax mu am ko, ku bëgg ub añ na song sasam</span></div><span class="poem-meta" style="white-space: nowrap; margin-left: 1rem;">Lire &rarr;</span></a><a class="search-poem-card" href="/serigne-mbaye-diakhate/bu-c%C3%A9r-y%C3%A9pp-g%C3%A0ntoo-def-as-l%C3%ABf-jafe"><div style="display: flex; flex-direction: column; gap: 0.25rem; text-align: left; width: 100%;"><span class="poem-title" style="font-size: 1.3rem;">Bu cér yépp gàntoo def as lëf jafe</span><span class="poem-author" style="font-size: 0.9rem; color: var(--accent-color); font-weight: 500;">par Sëriñ Mbay Jaxate</span><span class="poem-excerpt">Bu cér yépp gàntoo def as lëf jafe</span></div><span class="poem-meta" style="white-space: nowrap; margin-left: 1rem;">Lire &rarr;</span></a><a class="search-poem-card" href="/serigne-mbaye-diakhate/j%C3%A0ppal-sa-dund-bi-dundal-l%C3%A9pp-ak-j%C3%ABf-i-yiw"><div style="display: flex; flex-direction: column; gap: 0.25rem; text-align: left; width: 100%;"><span class="poem-title" style="font-size: 1.3rem;">Jàppal sa dund bi dundal lépp ak jëf i yiw</span><span class="poem-author" style="font-size: 0.9rem; color: var(--accent-color); font-weight: 500;">par Sëriñ Mbay Jaxate</span><span class="poem-excerpt">Jàppal sa dund bi dundal lépp ak jëf i yiw - Ta waxtu woo deful uw yiw, ray nga waxtu wa yaw</span></div><span class="poem-meta" style="white-space: nowrap; margin-left: 1rem;">Lire &rarr;</span></a><a class="search-poem-card" href="/serigne-mbaye-diakhate/nit-%C3%B1i-nga-gis-jaru-%C3%B1oo-waxal-jaru-%C3%B1oo-defal"><div style="display: flex; flex-direction: column; gap: 0.25rem; text-align: left; width: 100%;"><span class="poem-title" style="font-size: 1.3rem;">Nit ñi nga gis jaru ñoo waxal jaru ñoo defal</span><span class="poem-author" style="font-size: 0.9rem; color: var(--accent-color); font-weight: 500;">par Sëriñ Mbay Jaxate</span><span class="poem-excerpt">Nit ñii nga gis, jaru ñoo waxal, jaru ñoo defal - Loo man di def, yaw dee ko def ngir Yàlla daal</span></div><span class="poem-meta" style="white-space: nowrap; margin-left: 1rem;">Lire &rarr;</span></a><a class="search-poem-card" href="/serigne-mbaye-diakhate/s%C3%ABri%C3%B1-bi-bokkoo-ci-say-wax-j%C3%ABf-la-moo-g%C3%ABn-i-wax"><div style="display: flex; flex-direction: column; gap: 0.25rem; text-align: left; width: 100%;"><span class="poem-title" style="font-size: 1.3rem;">Sëriñ bi bokkoo ci say wax jëf la moo gën i wax</span><span class="poem-author" style="font-size: 0.9rem; color: var(--accent-color); font-weight: 500;">par Sëriñ Mbay Jaxate</span><span class="poem-excerpt">Sëriñ bi bokkoo ci say wax jëf la moo gën i wax - Ta jépp wax joo waxul ay wax la maa lako wax</span></div><span class="poem-meta" style="white-space: nowrap; margin-left: 1rem;">Lire &rarr;</span></a><a class="search-poem-card" href="/serigne-mbaye-diakhate/xarit-feddalil-g%C3%ABm-feddalig-laxasaayati"><div style="display: flex; flex-direction: column; gap: 0.25rem; text-align: left; width: 100%;"><span class="poem-title" style="font-size: 1.3rem;">Xarit feddalil gëm feddali’g laxasaayati</span><span class="poem-author" style="font-size: 0.9rem; color: var(--accent-color); font-weight: 500;">par Sëriñ Mbay Jaxate</span><span class="poem-excerpt">Xarit feddalil gëm feddali’g laxasaayati - Ta dëddu ñi lay suxlooka suufooka ñormati</span></div><span class="poem-meta" style="white-space: nowrap; margin-left: 1rem;">Lire &rarr;</span></a><a class="search-poem-card" href="/serigne-mbaye-diakhate/xarit-xarit-bala-ngaa-yeddaate-yaw-na-nga-n%C3%A9g"><div style="display: flex; flex-direction: column; gap: 0.25rem; text-align: left; width: 100%;"><span class="poem-title" style="font-size: 1.3rem;">Xarit xarit bala ngaa yeddaate yaw na nga nég</span><span class="poem-author" style="font-size: 0.9rem; color: var(--accent-color); font-weight: 500;">par Sëriñ Mbay Jaxate</span><span class="poem-excerpt">Xarit xarit bala ngaa yeddaate yaw na nga nég - Ba xam fanuy jaaye ay jëf, jëf ju fay xala jar</span></div><span class="poem-meta" style="white-space: nowrap; margin-left: 1rem;">Lire &rarr;</span></a><a class="search-poem-card" href="/serigne-mbaye-diakhate/yaw-ng%C3%ABn-ji-k%C3%A9pp-kuy-lig%C3%A9ey"><div style="display: flex; flex-direction: column; gap: 0.25rem; text-align: left; width: 100%;"><span class="poem-title" style="font-size: 1.3rem;">Yaw ngën ji képp kuy ligéey</span><span class="poem-author" style="font-size: 0.9rem; color: var(--accent-color); font-weight: 500;">par Sëriñ Mbay Jaxate</span><span class="poem-excerpt">Yaw ngën ji képp kuy ligéey - Te gën ku nekk ab ligéey</span></div><span class="poem-meta" style="white-space: nowrap; margin-left: 1rem;">Lire &rarr;</span></a></div></div>
+    </main>
+
+    <a href="https://murid-quiz.web.app/" target="_blank" rel="noopener" class="partner-banner">
+        <img class="partner-banner-icon" src="/assets/logo_murid.jpeg" alt="Murid Mind" width="56" height="56">
+        <span class="partner-banner-text">
+            <strong>Murid Mind</strong> — Testez vos connaissances sur le Mouridisme, une application ludique sur la vie et les enseignements de Cheikh Ahmadou Bamba MBACKÉ.
+        </span>
+        <span class="partner-banner-cta">Découvrir →</span>
+    </a>
+
+    <footer>
+        <p>&copy; 2026 Wolofal yi. Préservation et Diffusion du Patrimoine.</p>
+    </footer>
+
+    <script src="/content.js?v=19"></script>
+    <script src="/script.js?v=19"></script>
+</body>
+
+</html>

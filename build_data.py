@@ -184,9 +184,9 @@ def build():
     with open(os.path.join('data', 'poemes_content.json'), 'w', encoding='utf-8') as f:
         json.dump(poem_contents, f, ensure_ascii=False)
 
-    generate_sitemap(authors)
-    generate_prerender(authors, poem_contents)
+    generate_sitemap(authors, themes)
     fetch_videos()
+    generate_prerender(authors, poem_contents, themes, manuscripts)
 
     print("Succès ! content.js, data/poemes_content.json et sitemap.xml mis à jour.")
 
@@ -228,6 +228,35 @@ def _prerender_stanzas(content, stanza_size):
     flush()
     return ''.join(out)
 
+# Textes meta des pages generales. ATTENTION : doivent rester identiques a ceux de
+# script.js (HOME_DESC, THEMES_DESC, MANUSCRIPTS_DESC, ABOUT_DESC, poemDescription,
+# themeDescription), pour que le <head> reste coherent avant et apres le JavaScript.
+HOME_TITLE = 'Wolofal yi – Poésie wolofal (ajami) des grands auteurs mourides'
+HOME_DESC = ("Lisez la poésie religieuse wolofal (ajami) des grands auteurs mourides : Sëriñ Muusaa Ka, "
+             "Sëriñ Mbay Jaxate, Sëriñ Moor Kayre et d'autres voix du patrimoine, avec textes, manuscrits, audios et vidéos.")
+THEMES_DESC = ("Parcourez la poésie wolofal par thème, tous auteurs confondus : relation entre le taalibe et son Sëriñ, "
+               "gratitude, éducation de l'âme, patience face aux épreuves et bien d'autres sujets.")
+MANUSCRIPTS_DESC = ("Manuscrits originaux en ajami et recueils transcrits des poètes wolofal, classés par auteur, "
+                    "à consulter et à télécharger en PDF.")
+ABOUT_DESC = ("Wolofal yi est une archive numérique de la poésie religieuse wolofal (ajami) des grands auteurs mourides : "
+              "présentation, mission et contact.")
+VIDEOS_DESC = ("Les dernières vidéos de la chaîne YouTube Wolofal yi : récitations et lectures de poèmes wolofal "
+               "des grands auteurs mourides.")
+
+def short_theme(name):
+    return name.split(' (')[0]
+
+def poem_description(poem, author):
+    themes = poem.get('themes') or []
+    theme = f" (thème : {short_theme(themes[0])})" if themes else ''
+    text = f"{poem.get('title', poem['id'])} : poème en wolofal de {author['name']}{theme}."
+    if poem.get('excerpt'):
+        text += ' ' + poem['excerpt']
+    return text
+
+def theme_description(theme, n):
+    return f"Thème « {short_theme(theme['name'])} » : {n} poème{'s' if n > 1 else ''} en wolofal des grands auteurs mourides."
+
 def _set_head(page, title, description, url, image=None):
     def meta(attr, name, value, doc):
         pattern = r'(<meta\s+' + attr + r'="' + re.escape(name) + r'"\s+content=")[^"]*(")'
@@ -250,7 +279,7 @@ def _json_ld(data):
     return '<script type="application/ld+json" id="structured-data">' + \
         json.dumps(data, ensure_ascii=False).replace('</', '<\\/') + '</script>'
 
-def generate_prerender(authors, poem_contents):
+def generate_prerender(authors, poem_contents, themes=(), manuscripts=()):
     import hashlib, shutil
     try:
         with open('index.html', 'r', encoding='utf-8') as f:
@@ -322,13 +351,13 @@ def generate_prerender(authors, poem_contents):
             enc = f"{author_enc}/{urllib.parse.quote(poem_slug, safe='')}"
             url = SITE_URL + enc
             title = poem.get('title', poem['id'])
-            description = poem.get('excerpt') or short
+            description = poem_description(poem, author)
             stanzas = _prerender_stanzas(content, poem.get('stanzaSize', 2))
             body = (f'<div class="reader-view" data-prerendered="poem" data-poem-id="{_esc(poem["id"])}" style="max-width: 1200px;">'
                     f'<div class="archive-container"><div class="archive-metadata-pane"><div class="reader-header">'
                     f'<h1 class="reader-title">{_esc(title)}</h1>'
                     f'<div class="reader-author">par <a href="{_esc(author_enc)}">{_esc(author["name"])}</a></div></div></div>'
-                    f'<div class="archive-text-pane"><div class="poem-content">{stanzas}</div></div></div></div>')
+                    f'<div class="archive-text-pane"><div class="poem-content" lang="wo">{stanzas}</div></div></div></div>')
             page = _set_head(template, f'{title} - par {author["name"]} | Wolofal yi', description, url, image)
             ld = {'@context': 'https://schema.org', '@type': 'CreativeWork', 'name': title, 'genre': 'Poem',
                   'inLanguage': 'wo', 'description': poem.get('excerpt'), 'url': url,
@@ -338,13 +367,139 @@ def generate_prerender(authors, poem_contents):
             write_page(raw, enc, page)
             count_poems += 1
 
+    # --- pages generales : accueil, themes, manuscrits, videos, a propos ---
+    def general_page(path, title, description, body, ld=None, image=None):
+        page = _set_head(template, title, description, SITE_URL + path, image)
+        if ld:
+            page = page.replace('</head>', _json_ld(ld) + '\n</head>', 1)
+        write_page(path, path, page.replace(marker, body, 1))
+
+    def li_link(href, label, extra=''):
+        return f'<li><a href="{_esc(href)}">{_esc(label)}</a>{extra}</li>'
+
+    def poem_href(author, poem):
+        return f"/{urllib.parse.quote(author['slug'], safe='')}/{urllib.parse.quote(poem.get('slug', poem['id']), safe='')}"
+
+    # Nombre de poemes par theme (nom du theme -> liste de (auteur, poeme))
+    by_theme = {}
+    for author in authors:
+        for poem in author.get('poems', []):
+            for name in poem.get('themes') or []:
+                by_theme.setdefault(name, []).append((author, poem))
+
+    # Accueil (servi par une regle forcee 200! : index.html existe deja a la racine)
+    cards = ''.join(
+        f'<a class="author-card" href="/{_esc(urllib.parse.quote(a["slug"], safe=""))}"><div class="card-content">'
+        f'<h3>{_esc(a["name"])}</h3><p>{_esc(a.get("shortBio", ""))}</p></div></a>'
+        for a in authors if a.get('slug'))
+    recent = sorted([(a, p) for a in authors for p in a.get('poems', []) if p.get('added')],
+                    key=lambda x: x[1]['added'], reverse=True)[:10]
+    recent_html = ''.join(li_link(poem_href(a, p), p.get('title', p['id']), f' — {_esc(a["name"])}') for a, p in recent)
+    themes_html = ''.join(li_link('/themes/' + urllib.parse.quote(t['id'], safe=''), short_theme(t['name']),
+                                  f' ({len(by_theme.get(t["name"], []))})') for t in themes)
+    home_body = (
+        '<div data-prerendered="home">'
+        '<div class="gallery-header"><h1>Les Grands Auteurs</h1><p>Découvrez les voix qui ont façonné la littérature Wolofal.</p></div>'
+        '<div class="home-intro"><p>Wolofal yi est une archive numérique dédiée à la poésie religieuse en Wolofal '
+        "(l'écriture ajami du wolof), transmise par les grandes figures du mouridisme. Le site rassemble textes, "
+        'manuscrits originaux et enregistrements audio pour préserver et transmettre ce patrimoine.</p>'
+        '<a href="/apropos">En savoir plus →</a></div>'
+        f'<div class="authors-grid">{cards}</div>'
+        f'<section><h2>Derniers poèmes ajoutés</h2><ul>{recent_html}</ul></section>'
+        f'<section><h2>Parcourir par thème</h2><ul>{themes_html}</ul></section>'
+        '<p><a href="/manuscrits">Manuscrits</a> · <a href="/videos">Vidéos</a> · <a href="/apropos">À propos</a></p>'
+        '</div>')
+    general_page('/', HOME_TITLE, HOME_DESC, home_body, ld={
+        '@context': 'https://schema.org', '@type': 'WebSite', 'name': 'Wolofal yi', 'url': SITE_URL + '/',
+        'description': HOME_DESC, 'inLanguage': 'wo'})
+
+    # Liste des themes
+    theme_cards = ''.join(
+        f'<a class="theme-card" href="/themes/{_esc(urllib.parse.quote(t["id"], safe=""))}"><h3>{_esc(t["name"])}</h3>'
+        f'<span class="theme-count">{len(by_theme.get(t["name"], []))} poème{"s" if len(by_theme.get(t["name"], [])) > 1 else ""}</span></a>'
+        for t in themes)
+    general_page('/themes', 'Thèmes | Wolofal yi', THEMES_DESC,
+                 '<div data-prerendered="themes"><div class="gallery-header"><h1>Les Thèmes</h1>'
+                 '<p>Parcourez les poèmes par thème, tous auteurs confondus.</p></div>'
+                 f'<div class="themes-grid">{theme_cards}</div></div>')
+
+    # Une page par theme
+    for t in themes:
+        entries = sorted(by_theme.get(t['name'], []), key=lambda x: (x[0]['name'].lower(), x[1].get('title', '').lower()))
+        n = len(entries)
+        items = ''.join(
+            f'<a class="search-poem-card" href="{_esc(poem_href(a, p))}"><div style="display: flex; flex-direction: column; gap: 0.25rem; text-align: left; width: 100%;">'
+            f'<span class="poem-title" style="font-size: 1.3rem;">{_esc(p.get("title", p["id"]))}</span>'
+            f'<span class="poem-author" style="font-size: 0.9rem; color: var(--accent-color); font-weight: 500;">par {_esc(a["name"])}</span>'
+            + (f'<span class="poem-excerpt">{_esc(p["excerpt"])}</span>' if p.get('excerpt') else '')
+            + '</div><span class="poem-meta" style="white-space: nowrap; margin-left: 1rem;">Lire &rarr;</span></a>'
+            for a, p in entries)
+        tpath = '/themes/' + urllib.parse.quote(t['id'], safe='')
+        body = (f'<div class="author-view" data-prerendered="theme" data-theme-id="{_esc(t["id"])}">'
+                f'<div class="gallery-header"><h1>{_esc(t["name"])}</h1><p>{n} poème{"s" if n > 1 else ""}</p></div>'
+                f'<div class="search-results" style="max-width: 800px; margin: 0 auto; display: flex; flex-direction: column; width: 100%;">{items}</div></div>')
+        general_page(tpath, f'{t["name"]} | Wolofal yi', theme_description(t, n), body, ld={
+            '@context': 'https://schema.org', '@type': 'CollectionPage', 'name': t['name'], 'url': SITE_URL + tpath,
+            'isPartOf': {'@type': 'WebSite', 'name': 'Wolofal yi', 'url': SITE_URL + '/'}})
+
+    # Manuscrits
+    sections = ''
+    for a in authors:
+        mine = [m for m in manuscripts if m.get('authorId') == a.get('id')]
+        if not mine:
+            continue
+        cards_m = ''.join(
+            f'<div class="manuscript-card"><span class="manuscript-type-badge manuscript-type-{_esc(m["type"])}">'
+            f'{"Ajami" if m["type"] == "ajami" else "Transcrit"}</span><h3>{_esc(m["title"])}</h3>'
+            f'<a href="{_esc(m["url"])}" rel="noopener">Consulter le manuscrit (PDF)</a></div>' for m in mine)
+        sections += f'<div class="manuscript-author-section"><h2>{_esc(a["name"])}</h2><div class="manuscripts-grid">{cards_m}</div></div>'
+    general_page('/manuscrits', 'Manuscrits | Wolofal yi', MANUSCRIPTS_DESC,
+                 '<div data-prerendered="manuscripts"><div class="gallery-header"><h1>Les Manuscrits</h1>'
+                 '<p>Manuscrits originaux en Ajami et recueils transcrits, classés par auteur.</p></div>'
+                 f'{sections}</div>')
+
+    # Videos (liste connue d'apres data/videos.json)
+    vids_html = pls_html = ''
+    try:
+        with open(os.path.join('data', 'videos.json'), 'r', encoding='utf-8') as f:
+            vdata = json.load(f)
+        vids_html = ''.join(li_link('https://www.youtube.com/watch?v=' + v['id'], v['title']) for v in vdata.get('videos', [])[:15])
+        pls_html = ''.join(li_link('/videos/' + urllib.parse.quote(pl['id'], safe=''), pl['title']) for pl in vdata.get('playlists', []))
+    except Exception:
+        pass
+    general_page('/videos', 'Vidéos | Wolofal yi', VIDEOS_DESC,
+                 '<div data-prerendered="videos"><h1>Vidéos</h1>'
+                 f'<p>{_esc(VIDEOS_DESC)}</p>'
+                 + (f'<section><h2>Dernières vidéos</h2><ul>{vids_html}</ul></section>' if vids_html else '')
+                 + (f'<section><h2>Playlists</h2><ul>{pls_html}</ul></section>' if pls_html else '')
+                 + '</div>')
+
+    # A propos (meme texte que renderAbout dans script.js)
+    general_page('/apropos', 'À propos | Wolofal yi', ABOUT_DESC,
+                 '<div data-prerendered="about"><div class="gallery-header"><h1>À propos</h1>'
+                 '<p>Wolofal yi — Préservation et diffusion du patrimoine littéraire Wolofal.</p></div>'
+                 '<div class="about-content"><section class="about-section"><h2>Présentation</h2>'
+                 "<p>Wolofal yi est une archive numérique dédiée à la poésie religieuse en Wolofal (l'écriture ajami du wolof), "
+                 'transmise par les grandes figures du mouridisme : Sëriñ Muusaa Ka, Sëriñ Mbay Jaxate, Sëriñ Moor Kayre, '
+                 'Soxna Maymuuna Mbàkke Al Kubra, Seex Sàmba Jaara Mbay, et d\'autres voix du patrimoine littéraire wolof.</p>'
+                 '<p>Le site rassemble les textes de ces poèmes, leurs manuscrits originaux, ainsi que des enregistrements audio, '
+                 'pour permettre à chacun de lire, écouter et explorer cette littérature par auteur ou par thème.</p></section>'
+                 '<section class="about-section"><h2>Notre mission</h2>'
+                 '<p>Ces textes, souvent transmis de génération en génération sous forme manuscrite, risquent de se perdre avec le temps. '
+                 'Notre mission est de les préserver, de les rendre accessibles gratuitement en ligne, et de faciliter leur transmission '
+                 'aux générations futures — dans le respect de leur langue, de leur graphie originale et de leur sens spirituel.</p></section>'
+                 '<section class="about-section"><h2>Contact</h2>'
+                 '<p>Pour toute question, correction, ou pour contribuer avec un manuscrit ou un enregistrement, écrivez-nous :</p>'
+                 '<a href="mailto:serignmbayjaxate@gmail.com">serignmbayjaxate@gmail.com</a></section></div></div>')
+
     # _redirects : regles 200 (rewrite, URL inchangee) puis repli SPA. Pour les slugs
     # accentues on ecrit la forme brute ET la forme encodee (selon ce que Netlify compare).
     lines = ['# Genere par build_data.py : pages pre-rendues (_pre/) puis repli SPA.']
     for raw, enc, target in rules:
-        lines.append(f'{raw}  {target}  200')
+        status = '200!' if raw == '/' else '200'   # '/' : index.html existe, il faut forcer
+        lines.append(f'{raw}  {target}  {status}')
         if enc != raw:
-            lines.append(f'{enc}  {target}  200')
+            lines.append(f'{enc}  {target}  {status}')
     lines.append('/*  /index.html  200')
     with open('_redirects', 'w', encoding='utf-8', newline='\n') as f:
         f.write('\n'.join(lines) + '\n')
@@ -495,7 +650,7 @@ def fetch_videos():
 
 # 4. Génère sitemap.xml (page d'accueil + sections + une entrée par auteur/poème)
 # pour que Google puisse découvrir et indexer chaque page individuellement.
-def generate_sitemap(authors):
+def generate_sitemap(authors, themes=()):
     site_url = 'https://wolofalyi.com'
 
     def loc(path):
@@ -508,6 +663,8 @@ def generate_sitemap(authors):
         (loc('/videos'), 'weekly', '0.6'),
         (loc('/apropos'), 'yearly', '0.3'),
     ]
+    for theme in themes:
+        entries.append((loc('/themes/' + urllib.parse.quote(theme['id'], safe='')), 'monthly', '0.5'))
     for author in authors:
         slug = author.get('slug')
         if not slug:

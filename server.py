@@ -164,7 +164,7 @@ def load_redirect_rules():
         with open('_redirects', 'r', encoding='utf-8') as f:
             for line in f:
                 parts = line.split()
-                if len(parts) >= 3 and not line.lstrip().startswith('#') and parts[2] == '200' and '*' not in parts[0]:
+                if len(parts) >= 3 and not line.lstrip().startswith('#') and parts[2] in ('200', '200!') and '*' not in parts[0]:
                     rules[parts[0]] = parts[1]
                     rules[urllib.parse.unquote(parts[0])] = parts[1]
         _REDIRECT_CACHE.update(mtime=mtime, rules=rules)
@@ -176,11 +176,11 @@ class CustomHandler(http.server.SimpleHTTPRequestHandler):
         l'URL propre, puis repli sur index.html pour les chemins sans extension (SPA)."""
         parts = urllib.parse.urlsplit(self.path)
         path = parts.path
-        if path == '/' or path.startswith('/api/') or '.' in os.path.basename(path):
+        if path.startswith('/api/') or (path != '/' and '.' in os.path.basename(path)):
             return
         rules = load_redirect_rules()
         target = rules.get(path) or rules.get(urllib.parse.unquote(path)) or rules.get(path.rstrip('/'))
-        if not target and not os.path.isdir('.' + urllib.parse.unquote(path)):
+        if not target and path != '/' and not os.path.isdir('.' + urllib.parse.unquote(path)):
             target = '/index.html'
         if target:
             self.path = target + (('?' + parts.query) if parts.query else '')

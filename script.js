@@ -1,5 +1,26 @@
 // App Logic
 const app = {
+    // Textes meta des pages generales : doivent rester identiques a ceux de
+    // build_data.py (pages pre-rendues), pour un <head> coherent avant/apres le JS.
+    meta: {
+        homeTitle: 'Wolofal yi – Poésie wolofal (ajami) des grands auteurs mourides',
+        home: "Lisez la poésie religieuse wolofal (ajami) des grands auteurs mourides : Sëriñ Muusaa Ka, Sëriñ Mbay Jaxate, Sëriñ Moor Kayre et d'autres voix du patrimoine, avec textes, manuscrits, audios et vidéos.",
+        themes: "Parcourez la poésie wolofal par thème, tous auteurs confondus : relation entre le taalibe et son Sëriñ, gratitude, éducation de l'âme, patience face aux épreuves et bien d'autres sujets.",
+        manuscripts: "Manuscrits originaux en ajami et recueils transcrits des poètes wolofal, classés par auteur, à consulter et à télécharger en PDF.",
+        about: "Wolofal yi est une archive numérique de la poésie religieuse wolofal (ajami) des grands auteurs mourides : présentation, mission et contact.",
+        videos: "Les dernières vidéos de la chaîne YouTube Wolofal yi : récitations et lectures de poèmes wolofal des grands auteurs mourides."
+    },
+
+    shortTheme: (name) => name.split(' (')[0],
+
+    poemDescription: (poem, author) => {
+        const themes = poem.themes || [];
+        const theme = themes.length ? ` (thème : ${app.shortTheme(themes[0])})` : '';
+        return `${poem.title} : poème en wolofal de ${author.name}${theme}.` + (poem.excerpt ? ' ' + poem.excerpt : '');
+    },
+
+    themeDescription: (theme, n) => `Thème « ${app.shortTheme(theme.name)} » : ${n} poème${n > 1 ? 's' : ''} en wolofal des grands auteurs mourides.`,
+
     state: {
         isDark: false,
         searchQuery: '',
@@ -389,14 +410,14 @@ const app = {
         }
 
         if (view === 'home') {
-            document.title = "Wolofal yi - Accueil";
-            app.updateMeta();
+            document.title = app.meta.homeTitle;
+            app.updateMeta(app.meta.home);
             app.setStructuredData({
                 '@context': 'https://schema.org',
                 '@type': 'WebSite',
                 name: 'Wolofal yi',
                 url: 'https://wolofalyi.com/',
-                description: 'Préservation et diffusion du patrimoine littéraire Wolofal : poèmes, manuscrits et audios des grands auteurs mourides.',
+                description: app.meta.home,
                 inLanguage: 'wo'
             });
             app.renderHome(container);
@@ -409,7 +430,7 @@ const app = {
             app.renderReader(container, param);
         } else if (view === 'themes') {
             document.title = "Thèmes | Wolofal yi";
-            app.updateMeta();
+            app.updateMeta(app.meta.themes);
             app.setStructuredData(null);
             app.renderThemes(container);
         } else if (view === 'theme') {
@@ -417,13 +438,13 @@ const app = {
             app.renderTheme(container, param);
         } else if (view === 'manuscripts') {
             document.title = "Manuscrits | Wolofal yi";
-            app.updateMeta();
+            app.updateMeta(app.meta.manuscripts);
             app.setStructuredData(null);
             app.state.manuscriptTypeFilter = app.state.manuscriptTypeFilter || 'all';
             app.renderManuscripts(container);
         } else if (view === 'videos') {
             document.title = "Vidéos | Wolofal yi";
-            app.updateMeta("Les dernières vidéos de la chaîne YouTube Wolofal yi : récitations et lectures de poèmes wolofal des grands auteurs mourides.");
+            app.updateMeta(app.meta.videos);
             app.setStructuredData(null);
             app.renderVideos(container);
         } else if (view === 'playlist') {
@@ -431,7 +452,7 @@ const app = {
             app.renderPlaylist(container, param);
         } else if (view === 'about') {
             document.title = "À propos | Wolofal yi";
-            app.updateMeta();
+            app.updateMeta(app.meta.about);
             app.setStructuredData(null);
             app.renderAbout(container);
         } else if (view === 'notfound') {
@@ -959,8 +980,9 @@ const app = {
             return;
         }
 
+        const themeCount = authorsData.reduce((n, a) => n + a.poems.filter(p => (p.themes || []).includes(theme.name)).length, 0);
         document.title = `${theme.name} | Wolofal yi`;
-        app.updateMeta(`Poèmes wolofal classés sous le thème ${theme.name}.`);
+        app.updateMeta(app.themeDescription(theme, themeCount));
         app.setStructuredData({
             '@context': 'https://schema.org',
             '@type': 'CollectionPage',
@@ -1165,7 +1187,8 @@ const app = {
         const esc = app.videosEsc;
         // Titre conservé pour les lecteurs d'écran et le référencement, mais masqué à l'écran
         const header = '<h1 class="sr-only">Vidéos</h1>';
-        if (!app.state.videosData) container.innerHTML = header + '<p class="videos-loading">Chargement des vidéos...</p>';
+        // Page pré-rendue : on garde sa liste statique le temps du chargement
+        if (!app.state.videosData && !container.querySelector('[data-prerendered="videos"]')) container.innerHTML = header + '<p class="videos-loading">Chargement des vidéos...</p>';
         let data;
         try {
             data = await app.loadVideosData();
@@ -1450,7 +1473,7 @@ const app = {
         // et loadContents() re-rendra la vue une fois le JSON arrivé.
         if (poem.content === undefined) {
             document.title = `${poem.title} - par ${author.name} | Wolofal yi`;
-            app.updateMeta(poem.excerpt);
+            app.updateMeta(app.poemDescription(poem, author));
             app.setStructuredData(poemStructuredData);
             // Page pré-rendue (voir build_data.py) : on garde son texte statique le
             // temps que le JSON arrive, au lieu de le remplacer par "Chargement…".
@@ -1466,7 +1489,7 @@ const app = {
         const { parsedContent, tocHtml } = app.parsePoemContent(poem.content, app.state.searchQuery, poem.stanzaSize || 2);
 
         document.title = `${poem.title} - par ${author.name} | Wolofal yi`;
-        app.updateMeta(poem.excerpt);
+        app.updateMeta(app.poemDescription(poem, author));
         app.setStructuredData(poemStructuredData);
 
         const manuscriptIsPdf = poem.manuscript && app.isPdfUrl(poem.manuscript);
@@ -1552,7 +1575,7 @@ const app = {
                     </div>
                     
                     <div class="archive-text-pane" style="scroll-behavior: smooth;">
-                        <div class="poem-content" id="poemContent" style="font-size: ${app.state.fontSize}rem">
+                        <div class="poem-content" id="poemContent" lang="wo" style="font-size: ${app.state.fontSize}rem">
                             ${parsedContent}
                         </div>
                         

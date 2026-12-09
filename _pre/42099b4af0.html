@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wolofal yi – Poésie wolofal (ajami) des grands auteurs mourides</title>
+    <meta name="description" content="Lisez la poésie religieuse wolofal (ajami) des grands auteurs mourides : Sëriñ Muusaa Ka, Sëriñ Mbay Jaxate, Sëriñ Moor Kayre et d&#x27;autres voix du patrimoine, avec textes, manuscrits, audios et vidéos.">
+    <link rel="canonical" href="https://wolofalyi.com/">
+    <link rel="icon" type="image/png" sizes="192x192" href="/assets/icons/icon-192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="/assets/icons/icon-512.png">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://wolofalyi.com/">
+    <meta property="og:title" content="Wolofal yi – Poésie wolofal (ajami) des grands auteurs mourides">
+    <meta property="og:description" content="Lisez la poésie religieuse wolofal (ajami) des grands auteurs mourides : Sëriñ Muusaa Ka, Sëriñ Mbay Jaxate, Sëriñ Moor Kayre et d&#x27;autres voix du patrimoine, avec textes, manuscrits, audios et vidéos.">
+    <meta property="og:image" content="https://wolofalyi.com/assets/moussa_ka.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Wolofal yi – Poésie wolofal (ajami) des grands auteurs mourides">
+    <meta name="twitter:description" content="Lisez la poésie religieuse wolofal (ajami) des grands auteurs mourides : Sëriñ Muusaa Ka, Sëriñ Mbay Jaxate, Sëriñ Moor Kayre et d&#x27;autres voix du patrimoine, avec textes, manuscrits, audios et vidéos.">
+    <meta name="twitter:image" content="https://wolofalyi.com/assets/moussa_ka.png">
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#d4af37">
+    <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Wolofal yi">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Lateef&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/style.css?v=19">
+    <script>
+    // Restaure le chemin propre demande avant redirection par 404.html (GitHub
+    // Pages n'a pas de reecriture serveur), avant que le routeur ne s'initialise.
+    (function () {
+        var redirect = sessionStorage.getItem('spa-redirect-path');
+        if (redirect) {
+            sessionStorage.removeItem('spa-redirect-path');
+            history.replaceState(null, '', redirect);
+        }
+    })();
+    </script>
+<script type="application/ld+json" id="structured-data">{"@context": "https://schema.org", "@type": "WebSite", "name": "Wolofal yi", "url": "https://wolofalyi.com/", "description": "Lisez la poésie religieuse wolofal (ajami) des grands auteurs mourides : Sëriñ Muusaa Ka, Sëriñ Mbay Jaxate, Sëriñ Moor Kayre et d'autres voix du patrimoine, avec textes, manuscrits, audios et vidéos.", "inLanguage": "wo"}</script>
+</head>
+
+<body>
+    <nav class="navbar">
+        <a class="logo" href="/" onclick="app.navigate('home'); return false;"><img src="/assets/logo_wolofal.png?v=1" alt="Wolofal yi" width="48" height="48"></a>
+        <div class="nav-links">
+            <div class="search-container">
+                <label for="searchInput" class="sr-only">Rechercher un poème ou un auteur</label>
+                <input type="text" id="searchInput" placeholder="Rechercher..." class="search-bar" oninput="app.handleSearch(event)">
+                <button id="clearSearchBtn" class="clear-search-btn" onclick="app.clearSearch()" style="display: none;">&times;</button>
+            </div>
+            <a href="/" onclick="app.navigate('home'); return false;">Accueil</a>
+            <a href="/themes" onclick="app.navigate('themes'); return false;">Thèmes</a>
+            <a href="/manuscrits" onclick="app.navigate('manuscripts'); return false;">Manuscrits</a>
+            <a href="/videos" onclick="app.navigate('videos'); return false;" class="nav-youtube-link" style="display: inline-flex; align-items: center; gap: 0.25rem;">
+                <svg class="nav-youtube-icon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" style="color: #ff0000; transition: transform 0.3s;"><path d="M23.498 6.163a3.003 3.003 0 0 0-2.11-2.11C19.518 3.545 12 3.545 12 3.545s-7.518 0-9.388.508a3.003 3.003 0 0 0-2.11 2.11C0 8.033 0 12 0 12s0 3.967.502 5.837a3.003 3.003 0 0 0 2.11 2.11c1.87.508 9.388.508 9.388.508s7.518 0 9.388-.508a3.003 3.003 0 0 0 2.11-2.11C24 15.967 24 12 24 12s0-3.967-.502-5.837zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                Vidéos
+            </a>
+            <a href="/apropos" onclick="app.navigate('about'); return false;">À propos</a>
+            <button class="theme-btn dice-btn" onclick="app.randomPoem()" title="Lire un poème au hasard" aria-label="Lire un poème au hasard">🎲</button>
+            <button id="themeToggle" class="theme-btn" onclick="app.toggleTheme()" title="Passer en mode sombre" aria-label="Passer en mode sombre">🌙</button>
+        </div>
+    </nav>
+
+    <main id="app">
+        <div data-prerendered="home"><div class="gallery-header"><h1>Les Grands Auteurs</h1><p>Découvrez les voix qui ont façonné la littérature Wolofal.</p></div><div class="home-intro"><p>Wolofal yi est une archive numérique dédiée à la poésie religieuse en Wolofal (l'écriture ajami du wolof), transmise par les grandes figures du mouridisme. Le site rassemble textes, manuscrits originaux et enregistrements audio pour préserver et transmettre ce patrimoine.</p><a href="/apropos">En savoir plus →</a></div><div class="authors-grid"><a class="author-card" href="/cheikh-samba-diarra-mbaye"><div class="card-content"><h3>Seex Sàmba Jaara Mbay</h3><p>Poète wolofal originaire de Koki, célèbre pour son chef-d&#x27;œuvre Jazbul Majzòob et sa proximité avec Serigne Mor Kayré.</p></div></a><a class="author-card" href="/serigne-mor-kayre"><div class="card-content"><h3>Sëriñ Moor Kayre</h3><p>Pionnier majeur de la poésie Wolofal et disciple fidèle de Cheikh Ahmadou Bamba.</p></div></a><a class="author-card" href="/serigne-mbaye-diakhate"><div class="card-content"><h3>Sëriñ Mbay Jaxate</h3><p>Poète soufi renommé pour sa sagesse et la profondeur de ses écrits.</p></div></a><a class="author-card" href="/serigne-moussa-ka"><div class="card-content"><h3>Sëriñ Muusaa Ka</h3><p>Grand poète et historien du mouridisme, connu pour son style unique en Wolofal .</p></div></a><a class="author-card" href="/kubra"><div class="card-content"><h3>Soxna Maymuuna Mbàkke Al Kubra</h3><p>Fille de Cheikh Ahmadou Bamba, érudite et poétesse éminente du mouridisme.</p></div></a></div><section><h2>Derniers poèmes ajoutés</h2><ul><li><a href="/serigne-moussa-ka/boroomam">Boroomam</a> — Sëriñ Muusaa Ka</li><li><a href="/serigne-moussa-ka/b%C3%A0kk-s%C3%AB%C3%B1-m%C3%B2odu-mustafaa">Bàkk Sëñ Mòodu Mustafaa</a> — Sëriñ Muusaa Ka</li><li><a href="/serigne-moussa-ka/jooyi-wolof">Jooyi wolof</a> — Sëriñ Muusaa Ka</li><li><a href="/serigne-moussa-ka/matlabul-haajaati">Matlabul Haajaati</a> — Sëriñ Muusaa Ka</li><li><a href="/serigne-moussa-ka/sangub-jig%C3%A9en-%C3%B1i">Sangub jigéen ñi</a> — Sëriñ Muusaa Ka</li><li><a href="/serigne-moussa-ka/xarnu-bi">Xarnu bi</a> — Sëriñ Muusaa Ka</li><li><a href="/serigne-moussa-ka/yaasin">Yaasin</a> — Sëriñ Muusaa Ka</li><li><a href="/serigne-mor-kayre/wolofalu-m%C3%A0ggal-gu-nj%C3%ABkk-gi">Wolofalu Màggal gu Njëkk gi</a> — Sëriñ Moor Kayre</li><li><a href="/cheikh-samba-diarra-mbaye/yaaram-bi-naam-faal">YAARAM BI NAAM FAAL</a> — Seex Sàmba Jaara Mbay</li><li><a href="/serigne-moussa-ka/marsiyya-seex-ibra-faal">Marsiyya Seex Ibra Faal</a> — Sëriñ Muusaa Ka</li></ul></section><section><h2>Parcourir par thème</h2><ul><li><a href="/themes/diggante_serign_ak_taalibeem">Diggante Sëriñ ak Taalibéem</a> (83)</li><li><a href="/themes/ngeram_ak_sant">Ngëram ak Sant</a> (35)</li><li><a href="/themes/bakkan">Bakkan</a> (38)</li><li><a href="/themes/addina">Àddina</a> (17)</li><li><a href="/themes/seytaane">Séytaane</a> (12)</li><li><a href="/themes/diggante_jef_ak_wax">Diggante jëf ak wax</a> (8)</li><li><a href="/themes/mun">Muñ</a> (8)</li><li><a href="/themes/jeflante_ak_nit_ni">Jëflante ak nit ñi</a> (13)</li><li><a href="/themes/jaamu_yalla">Jaamu Yàlla</a> (28)</li><li><a href="/themes/dee_ak_bisu_penc">Dee ak bisu pénc</a> (26)</li><li><a href="/themes/yar">Yar</a> (9)</li><li><a href="/themes/wolofal_mag_ni">Wolofal Mag ñi</a> (31)</li><li><a href="/themes/tawhiid">Tawhiid</a> (20)</li><li><a href="/themes/serign_bi">Sëriñ bi</a> (78)</li><li><a href="/themes/yonen_bi">Yonnen bi</a> (3)</li><li><a href="/themes/taariix">Taarix</a> (4)</li></ul></section><p><a href="/manuscrits">Manuscrits</a> · <a href="/videos">Vidéos</a> · <a href="/apropos">À propos</a></p></div>
+    </main>
+
+    <a href="https://murid-quiz.web.app/" target="_blank" rel="noopener" class="partner-banner">
+        <img class="partner-banner-icon" src="/assets/logo_murid.jpeg" alt="Murid Mind" width="56" height="56">
+        <span class="partner-banner-text">
+            <strong>Murid Mind</strong> — Testez vos connaissances sur le Mouridisme, une application ludique sur la vie et les enseignements de Cheikh Ahmadou Bamba MBACKÉ.
+        </span>
+        <span class="partner-banner-cta">Découvrir →</span>
+    </a>
+
+    <footer>
+        <p>&copy; 2026 Wolofal yi. Préservation et Diffusion du Patrimoine.</p>
+    </footer>
+
+    <script src="/content.js?v=19"></script>
+    <script src="/script.js?v=19"></script>
+</body>
+
+</html>
