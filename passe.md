@@ -108,6 +108,14 @@ Tout le texte est aligné **à gauche** (en-têtes, poèmes, pastilles de thème
 - Limite : le flux RSS d'une playlist ne donne que ses 15 vidéos les plus récentes ; la page indique le total réel et renvoie vers YouTube.
 - Lecteurs `youtube-nocookie.com` chargés au clic seulement. Pour rafraîchir la liste : `python build_data.py` puis `git push`.
 
+## 6 ter. Pages pré-rendues (SEO / aperçus WhatsApp)
+
+- `build_data.py` génère (fonction `generate_prerender`) une vraie page HTML par poème et par auteur dans `_pre/` (≈ 416 fichiers, nom = hash du chemin), à partir de `index.html` : `<title>`, description, canonical, Open Graph/Twitter, JSON-LD et texte du poème sont déjà dans le HTML, sans exécuter de JavaScript.
+- Le même script réécrit `_redirects` : une règle `200` par page (`/auteur/poeme  /_pre/xxxx.html  200`, forme brute ET encodée pour les slugs accentués) suivie du repli SPA `/*  /index.html  200`. L'URL ne change pas ; ne pas éditer `_redirects` à la main (écrasé à chaque build).
+- `_pre/` est bloqué dans `robots.txt` (le canonical pointe déjà vers l'URL propre). `renderReader` (script.js) garde le texte statique tant que le JSON des textes n'est pas chargé (attribut `data-prerendered`).
+- **Après tout ajout/modification de poème, d'auteur ou de `index.html` (ex. numéro de version `?v=`) : relancer `python build_data.py` et commiter `_pre/` et `_redirects`**, sinon les pages pré-rendues restent à l'ancienne version.
+- `server.py` reproduit ces réécritures en local (et le repli SPA : recharger `/videos` ne fait plus 404).
+
 ## 7. Préférences de travail du propriétaire
 
 - Écrit en français, messages courts, souvent sans accents ; répond « oui » / « fais ça » pour valider.

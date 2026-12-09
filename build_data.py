@@ -184,9 +184,171 @@ def build():
         json.dump(poem_contents, f, ensure_ascii=False)
 
     generate_sitemap(authors)
+    generate_prerender(authors, poem_contents)
     fetch_videos()
 
     print("Succès ! content.js, data/poemes_content.json et sitemap.xml mis à jour.")
+
+# 4 bis. Pages pre-rendues : une vraie page HTML par poeme et par auteur, servie par
+# Netlify (regles 200 de _redirects) a la meme URL propre que la SPA. Google lit alors
+# titre, description et texte sans executer de JavaScript, et WhatsApp/Facebook
+# affichent un apercu propre a chaque poeme. Le JS reprend la main au chargement.
+# Les fichiers vont dans _pre/ (bloque dans robots.txt, canonical vers l'URL propre).
+SITE_URL = 'https://wolofalyi.com'
+
+def _esc(text):
+    import html
+    return html.escape(str(text), quote=True)
+
+def _prerender_stanzas(content, stanza_size):
+    """Meme decoupage en strophes que parsePoemContent (script.js)."""
+    import html
+    out, cur = [], []
+
+    def flush():
+        if not cur:
+            return
+        if stanza_size > 0 and len(cur) % stanza_size == 0:
+            for i in range(0, len(cur), stanza_size):
+                out.append('<div class="poem-stanza">' + '<br>'.join(cur[i:i + stanza_size]) + '</div>')
+        else:
+            out.append('<div class="poem-stanza">' + '<br>'.join(cur) + '</div>')
+        cur.clear()
+
+    for line in content.split('\n'):
+        t = line.strip()
+        if t.startswith('## '):
+            flush()
+            out.append('<h2>' + html.escape(t[3:].strip(), quote=False) + '</h2>')
+        elif t == '':
+            flush()
+        else:
+            cur.append(html.escape(line.rstrip(), quote=False))
+    flush()
+    return ''.join(out)
+
+def _set_head(page, title, description, url, image=None):
+    def meta(attr, name, value, doc):
+        pattern = r'(<meta\s+' + attr + r'="' + re.escape(name) + r'"\s+content=")[^"]*(")'
+        return re.sub(pattern, lambda m: m.group(1) + _esc(value) + m.group(2), doc, count=1)
+
+    page = re.sub(r'<title>.*?</title>', lambda m: '<title>' + _esc(title) + '</title>', page, count=1, flags=re.S)
+    page = re.sub(r'(<link rel="canonical" href=")[^"]*(")', lambda m: m.group(1) + _esc(url) + m.group(2), page, count=1)
+    page = meta('name', 'description', description, page)
+    page = meta('property', 'og:url', url, page)
+    page = meta('property', 'og:title', title, page)
+    page = meta('property', 'og:description', description, page)
+    page = meta('name', 'twitter:title', title, page)
+    page = meta('name', 'twitter:description', description, page)
+    if image:
+        page = meta('property', 'og:image', image, page)
+        page = meta('name', 'twitter:image', image, page)
+    return page
+
+def _json_ld(data):
+    return '<script type="application/ld+json" id="structured-data">' + \
+        json.dumps(data, ensure_ascii=False).replace('</', '<\\/') + '</script>'
+
+def generate_prerender(authors, poem_contents):
+    import hashlib, shutil
+    try:
+        with open('index.html', 'r', encoding='utf-8') as f:
+            template = f.read()
+    except OSError:
+        print("Attention : index.html introuvable, pages pre-rendues ignorees.")
+        return
+    marker = '<!-- Views will be injected here by JavaScript -->'
+    if marker not in template:
+        print("Attention : marqueur du <main> introuvable dans index.html, pages pre-rendues ignorees.")
+        return
+
+    out_dir = '_pre'
+    if os.path.isdir(out_dir):
+        shutil.rmtree(out_dir)
+    os.makedirs(out_dir)
+
+    rules = []   # (chemin brut, chemin encode, fichier)
+
+    def write_page(raw_path, enc_path, page):
+        name = hashlib.sha1(enc_path.encode('utf-8')).hexdigest()[:10] + '.html'
+        with open(os.path.join(out_dir, name), 'w', encoding='utf-8', newline='\n') as f:
+            f.write(page)
+        rules.append((raw_path, enc_path, '/_pre/' + name))
+
+    count_poems = 0
+    for author in authors:
+        slug = author.get('slug')
+        if not slug:
+            continue
+        author_raw = f'/{slug}'
+        author_enc = f"/{urllib.parse.quote(slug, safe='')}"
+        author_url = SITE_URL + author_enc
+        image = None
+        if author.get('image'):
+            image = SITE_URL + '/' + urllib.parse.quote(author['image'], safe='/')
+        short = author.get('shortBio', '')
+        alt = author.get('altName')
+
+        # --- page auteur ---
+        poems = sorted(author.get('poems', []), key=lambda p: p.get('title', '').lower())
+        items = ''.join(
+            f'<a class="poem-item" href="{_esc(author_enc + "/" + urllib.parse.quote(p.get("slug", p["id"]), safe=""))}">'
+            f'<span class="poem-title">{_esc(p.get("title", p["id"]))}</span>'
+            + (f'<span class="poem-excerpt">{_esc(p["excerpt"])}</span>' if p.get('excerpt') else '')
+            + '</a>' for p in poems)
+        bio = '<br>'.join(_esc(line) for line in author.get('fullBio', '').split('\n'))
+        body = (f'<div class="author-view" data-prerendered="author"><div class="author-header"><div class="author-info">'
+                f'<h1>{_esc(author["name"])}</h1><div class="author-bio">{bio}</div></div></div>'
+                f'<div class="poems-list"><h2>Œuvres Disponibles</h2><div class="poems-grid">{items}</div></div></div>')
+        desc = f'{alt} — {short}' if alt else short
+        page = _set_head(template, f'{author["name"]} | Wolofal yi', desc, author_url, image)
+        ld = {'@context': 'https://schema.org', '@type': 'Person', 'name': author['name'],
+              'description': short, 'url': author_url}
+        if alt:
+            ld['alternateName'] = alt
+        if image:
+            ld['image'] = image
+        page = page.replace('</head>', _json_ld(ld) + '\n</head>', 1).replace(marker, body, 1)
+        write_page(author_raw, author_enc, page)
+
+        # --- pages poemes ---
+        for poem in author.get('poems', []):
+            content = poem_contents.get(poem['id'])
+            if content is None:
+                continue
+            poem_slug = poem.get('slug', poem['id'])
+            raw = f'/{slug}/{poem_slug}'
+            enc = f"{author_enc}/{urllib.parse.quote(poem_slug, safe='')}"
+            url = SITE_URL + enc
+            title = poem.get('title', poem['id'])
+            description = poem.get('excerpt') or short
+            stanzas = _prerender_stanzas(content, poem.get('stanzaSize', 2))
+            body = (f'<div class="reader-view" data-prerendered="poem" data-poem-id="{_esc(poem["id"])}" style="max-width: 1200px;">'
+                    f'<div class="archive-container"><div class="archive-metadata-pane"><div class="reader-header">'
+                    f'<h1 class="reader-title">{_esc(title)}</h1>'
+                    f'<div class="reader-author">par <a href="{_esc(author_enc)}">{_esc(author["name"])}</a></div></div></div>'
+                    f'<div class="archive-text-pane"><div class="poem-content">{stanzas}</div></div></div></div>')
+            page = _set_head(template, f'{title} - par {author["name"]} | Wolofal yi', description, url, image)
+            ld = {'@context': 'https://schema.org', '@type': 'CreativeWork', 'name': title, 'genre': 'Poem',
+                  'inLanguage': 'wo', 'description': poem.get('excerpt'), 'url': url,
+                  'author': {'@type': 'Person', 'name': author['name'], 'url': author_url},
+                  'isPartOf': {'@type': 'WebSite', 'name': 'Wolofal yi', 'url': SITE_URL + '/'}}
+            page = page.replace('</head>', _json_ld(ld) + '\n</head>', 1).replace(marker, body, 1)
+            write_page(raw, enc, page)
+            count_poems += 1
+
+    # _redirects : regles 200 (rewrite, URL inchangee) puis repli SPA. Pour les slugs
+    # accentues on ecrit la forme brute ET la forme encodee (selon ce que Netlify compare).
+    lines = ['# Genere par build_data.py : pages pre-rendues (_pre/) puis repli SPA.']
+    for raw, enc, target in rules:
+        lines.append(f'{raw}  {target}  200')
+        if enc != raw:
+            lines.append(f'{enc}  {target}  200')
+    lines.append('/*  /index.html  200')
+    with open('_redirects', 'w', encoding='utf-8', newline='\n') as f:
+        f.write('\n'.join(lines) + '\n')
+    print(f"{len(rules)} pages pre-rendues ({count_poems} poemes) dans _pre/.")
+
 
 # 5. Récupère les vidéos et playlists de la chaîne YouTube : flux RSS public pour
 # les vidéos (pas de clé API) + lecture de la page /playlists de la chaîne pour la

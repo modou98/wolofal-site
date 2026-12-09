@@ -1447,6 +1447,9 @@ const app = {
             document.title = `${poem.title} - par ${author.name} | Wolofal yi`;
             app.updateMeta(poem.excerpt);
             app.setStructuredData(poemStructuredData);
+            // Page pré-rendue (voir build_data.py) : on garde son texte statique le
+            // temps que le JSON arrive, au lieu de le remplacer par "Chargement…".
+            if (container.querySelector(`[data-prerendered="poem"][data-poem-id="${poemId}"]`)) return;
             container.innerHTML = `
                 <div class="reader-view" style="max-width: 1200px; text-align: center; padding: 4rem 1rem;">
                     <p style="opacity: 0.7;">Chargement du texte…</p>

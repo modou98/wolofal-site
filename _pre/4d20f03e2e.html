@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sëriñ Muusaa Ka | Wolofal yi</title>
+    <meta name="description" content="Serigne Moussa Ka — Grand poète et historien du mouridisme, connu pour son style unique en Wolofal .">
+    <link rel="canonical" href="https://wolofalyi.com/serigne-moussa-ka">
+    <link rel="icon" type="image/png" sizes="192x192" href="/assets/icons/icon-192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="/assets/icons/icon-512.png">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://wolofalyi.com/serigne-moussa-ka">
+    <meta property="og:title" content="Sëriñ Muusaa Ka | Wolofal yi">
+    <meta property="og:description" content="Serigne Moussa Ka — Grand poète et historien du mouridisme, connu pour son style unique en Wolofal .">
+    <meta property="og:image" content="https://wolofalyi.com/assets/moussa_ka.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Sëriñ Muusaa Ka | Wolofal yi">
+    <meta name="twitter:description" content="Serigne Moussa Ka — Grand poète et historien du mouridisme, connu pour son style unique en Wolofal .">
+    <meta name="twitter:image" content="https://wolofalyi.com/assets/moussa_ka.png">
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#d4af37">
+    <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Wolofal yi">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Lateef&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/style.css?v=18">
+    <script>
+    // Restaure le chemin propre demande avant redirection par 404.html (GitHub
+    // Pages n'a pas de reecriture serveur), avant que le routeur ne s'initialise.
+    (function () {
+        var redirect = sessionStorage.getItem('spa-redirect-path');
+        if (redirect) {
+            sessionStorage.removeItem('spa-redirect-path');
+            history.replaceState(null, '', redirect);
+        }
+    })();
+    </script>
+<script type="application/ld+json" id="structured-data">{"@context": "https://schema.org", "@type": "Person", "name": "Sëriñ Muusaa Ka", "description": "Grand poète et historien du mouridisme, connu pour son style unique en Wolofal .", "url": "https://wolofalyi.com/serigne-moussa-ka", "alternateName": "Serigne Moussa Ka", "image": "https://wolofalyi.com/assets/moussa_ka.png"}</script>
+</head>
+
+<body>
+    <nav class="navbar">
+        <a class="logo" href="/" onclick="app.navigate('home'); return false;"><img src="/assets/logo_wolofal.png?v=1" alt="Wolofal yi"></a>
+        <div class="nav-links">
+            <div class="search-container">
+                <label for="searchInput" class="sr-only">Rechercher un poème ou un auteur</label>
+                <input type="text" id="searchInput" placeholder="Rechercher..." class="search-bar" oninput="app.handleSearch(event)">
+                <button id="clearSearchBtn" class="clear-search-btn" onclick="app.clearSearch()" style="display: none;">&times;</button>
+            </div>
+            <a href="/" onclick="app.navigate('home'); return false;">Accueil</a>
+            <a href="/themes" onclick="app.navigate('themes'); return false;">Thèmes</a>
+            <a href="/manuscrits" onclick="app.navigate('manuscripts'); return false;">Manuscrits</a>
+            <a href="/videos" onclick="app.navigate('videos'); return false;" class="nav-youtube-link" style="display: inline-flex; align-items: center; gap: 0.25rem;">
+                <svg class="nav-youtube-icon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" style="color: #ff0000; transition: transform 0.3s;"><path d="M23.498 6.163a3.003 3.003 0 0 0-2.11-2.11C19.518 3.545 12 3.545 12 3.545s-7.518 0-9.388.508a3.003 3.003 0 0 0-2.11 2.11C0 8.033 0 12 0 12s0 3.967.502 5.837a3.003 3.003 0 0 0 2.11 2.11c1.87.508 9.388.508 9.388.508s7.518 0 9.388-.508a3.003 3.003 0 0 0 2.11-2.11C24 15.967 24 12 24 12s0-3.967-.502-5.837zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                Vidéos
+            </a>
+            <a href="/apropos" onclick="app.navigate('about'); return false;">À propos</a>
+            <button class="theme-btn dice-btn" onclick="app.randomPoem()" title="Poème au hasard" aria-label="Poème au hasard">🎲</button>
+            <button id="themeToggle" class="theme-btn" onclick="app.toggleTheme()">🌙</button>
+        </div>
+    </nav>
+
+    <main id="app">
+        <div class="author-view" data-prerendered="author"><div class="author-header"><div class="author-info"><h1>Sëriñ Muusaa Ka</h1><div class="author-bio">Serigne Moussa Ka, fils de Serigne Ousmane Ka et de Sokhna Absatou Seck, est né à Ndilki, près de Mbacké Baol, vers 1890. Il entretenait des liens de parenté étroits avec son guide et maître, Cheikh Ahmadou Bamba (Khadimou Rassoul), tous deux étant descendants de Mame Maharam Mbacké, aïeul de la lignée des Mbacké.<br><br>Homme d’une vaste érudition et d’une remarquable ouverture d’esprit, Serigne Moussa Ka a marqué son époque par l’abondance et la profondeur de ses écrits, majoritairement dédiés à Serigne Touba. Malgré sa proximité familiale avec le fondateur du mouridisme, il se présentait toujours dans ses œuvres comme le serviteur du Serviteur du Prophète (Khadimoul Khadim), en signe de modestie et de dévotion.<br><br>Il s’est également illustré par sa parfaite maîtrise de l’hagiographie islamique, de l’histoire du mouridisme et du Sénégal, ce qui transparaît dans ses nombreux poèmes. Il détenait une connaissance approfondie de la généalogie des grandes familles du pays, ce qui attirait à lui les chercheurs de son temps, tout comme aujourd’hui les universitaires restent fascinés par la richesse de son œuvre.<br><br>Serigne Moussa reçut l’essentiel de sa formation auprès de son père, Serigne Ousmane Ka – connu sous le nom de Modou Ngagne Awa – éminent enseignant de figures telles que El Hadji Malick Sy, El Hadji Abdou Cissé de Diamal, El Hadji Dramé de Ndramé, et Serigne Momar Yacine Dème.<br><br>A la disparition de son père qui fut plus tard disciple du Cheikh, l’homme rejoignit son guide en résidence surveillée à Thiéyène et fit son allégeance. Depuis lors, il était toujours sous le sillage de son guide, qui lui inculqua une éducation spirituelle parfaite. Pour ceux qui le connaissait, Serigne Moussa Ka était un homme généreux, qui donnait tout, même sa nourriture du jour. Il était aussi un chercheur ouvert, remarquable par son abandon du bas monde. Serigne Moussa était pieux, très véridique et unificateur.<br><br>Sa contribution à la littérature mouride est immense. Serigne Moussa Ka a joué un rôle majeur dans la diffusion de la biographie du Prophète Muhammad (PSL) et de son serviteur Cheikh Ahmadou Bamba, grâce à une plume d’une grande fluidité, véritable don de Dieu.</div></div></div><div class="poems-list"><h2>Œuvres Disponibles</h2><div class="poems-grid"><a class="poem-item" href="/serigne-moussa-ka/baarzan"><span class="poem-title">Baarzan</span><span class="poem-excerpt">Ab leeral : Amna bunt yu nu indiwul ngir li ñu nekk ci làkkum araab.</span></a><a class="poem-item" href="/serigne-moussa-ka/boroomam"><span class="poem-title">Boroomam</span><span class="poem-excerpt">Tàgg Sëriñ bi</span></a><a class="poem-item" href="/serigne-moussa-ka/b%C3%A0kk-s%C3%AB%C3%B1-m%C3%B2odu-mustafaa"><span class="poem-title">Bàkk Sëñ Mòodu Mustafaa</span><span class="poem-excerpt">Faahilun Mufaahalatun</span></a><a class="poem-item" href="/serigne-moussa-ka/b%C3%A0kk-wi-s%C3%ABri%C3%B1-f%C3%A0llu"><span class="poem-title">Bàkk wi- Sëriñ Fàllu</span><span class="poem-excerpt">Dégluleen tay ma bàkkati mbër</span></a><a class="poem-item" href="/serigne-moussa-ka/huqal-bukaau-maarsiyya-s%C3%AB%C3%B1-m%C3%B2odu-mustafaa"><span class="poem-title">Huqal bukaa&#x27;u ( Maarsiyya Sëñ Mòodu Mustafaa)</span><span class="poem-excerpt">Huqal bukaa’u  Xaaba rajaa u</span></a><a class="poem-item" href="/serigne-moussa-ka/jazaau-shakoor-g%C3%A9ej-gi"><span class="poem-title">Jazaa&#x27;u shakoor géej gi</span><span class="poem-excerpt">Un chef-d&#x27;œuvre hagiographique retraçant l&#x27;exil maritime de Cheikh Ahmadou Bamba au Gabon, ses épreuves, ses victoires spirituelles et l&#x27;établissement des fondements du mouridisme.</span></a><a class="poem-item" href="/serigne-moussa-ka/jooyi-wolof"><span class="poem-title">Jooyi wolof</span><span class="poem-excerpt">Màrsiya Sëriñ bi</span></a><a class="poem-item" href="/serigne-moussa-ka/j%C3%B3gal-waa-ji-muusaa"><span class="poem-title">Jógal waa ji Muusaa</span><span class="poem-excerpt">Une puissante exhortation spirituelle et introspective où l&#x27;auteur s&#x27;adresse à lui-même pour raviver sa ferveur, chanter les louanges de Cheikh Ahmadou Bamba et rappeler les exigences de la voie de la rectitude.</span></a><a class="poem-item" href="/serigne-moussa-ka/ma-def-b%C3%AByit-yii-soxna-may"><span class="poem-title">Ma def bëyit yii Soxna May</span><span class="poem-excerpt">Un poème de dévotion et d&#x27;hommage dédié à Sokhna Maymouna Mbacké, célébrant sa lignée sainte et implorant des bénédictions sur elle.</span></a><a class="poem-item" href="/serigne-moussa-ka/maarsiya-maam-ceerno"><span class="poem-title">Maarsiya Maam Ceerno</span><span class="poem-excerpt">Une élégie funèbre poignante et historique dédiée à Thierno Birahim Mbacké (Maam Ceerno), bras droit de Cheikh Ahmadou Bamba, célébrant ses vertus et son héritage spirituel.</span></a><a class="poem-item" href="/serigne-moussa-ka/maarsiya-seex-ndaam"><span class="poem-title">Maarsiya Seex Ndaam</span><span class="poem-excerpt">Une élégie funèbre et un hommage vibrant rendu à Serigne Abdu Rahmane Lô (Seex Ndaam), éminent maître coranique de la communauté mouride.</span></a><a class="poem-item" href="/serigne-moussa-ka/marsiya-seex-ma-s%C3%A0mba-mb%C3%A0kke"><span class="poem-title">Marsiya Seex Ma-Sàmba Mbàkke</span><span class="poem-excerpt">Une élégie funèbre (Maarsiya) poignante dédiée à Serigne Massamba Mbacké, frère et dévoué calligraphe de Cheikh Ahmadou Bamba, célébrant son rappel à Dieu et ses œuvres grandioses pour le mouridisme.</span></a><a class="poem-item" href="/serigne-moussa-ka/marsiyya-seex-ibra-faal"><span class="poem-title">Marsiyya Seex Ibra Faal</span><span class="poem-excerpt">àddina ndax day bëgg a jeex - am gaa yu baax yeey bëgg a jeex</span></a><a class="poem-item" href="/serigne-moussa-ka/matlabul-haajaati"><span class="poem-title">Matlabul Haajaati</span><span class="poem-excerpt">Wolofal ci Sëriñ bi ak njabootam</span></a><a class="poem-item" href="/serigne-moussa-ka/ndenkaane-s%C3%ABri%C3%B1-f%C3%A0llu"><span class="poem-title">Ndenkaane Sëriñ Fàllu</span><span class="poem-excerpt">Mboolem muriy yi nekk fii ak ya fa Xaay...</span></a><a class="poem-item" href="/serigne-moussa-ka/njuuj-njaaj"><span class="poem-title">Njuuj Njaaj</span><span class="poem-excerpt">Wolofal Sëriñ Tuuba</span></a><a class="poem-item" href="/serigne-moussa-ka/sangub-jig%C3%A9en-%C3%B1i"><span class="poem-title">Sangub jigéen ñi</span><span class="poem-excerpt">Wolofal Soxna Jaara Buso la boo xamni Sëriñ Muusaa Ka ak Soxna Ami Seex bint Seexul Xadiim ñoo ko bokk bind</span></a><a class="poem-item" href="/serigne-moussa-ka/seex-f%C3%A0llu"><span class="poem-title">Seex Fàllu</span><span class="poem-excerpt">Wolofal Sëriñ Fàllu Mbàkke -Buur Yàlla tekkina medaayi Daamo  Takkal ko doom ja moo di seen imaamo</span></a><a class="poem-item" href="/serigne-moussa-ka/wolofal-jumaa-ji"><span class="poem-title">Wolofal Jumaa Ji</span><span class="poem-excerpt">Un poème qui retrace la construction de la grande mosquée de Touba</span></a><a class="poem-item" href="/serigne-moussa-ka/wolofal-maggal-yi"><span class="poem-title">Wolofal Maggal yi</span><span class="poem-excerpt">Un recueil hagiographique d&#x27;envergure majeure structuré en chapitres, dédié à la sacralisation des temps forts de l&#x27;Islam et de l&#x27;histoire du mouridisme.</span></a><a class="poem-item" href="/serigne-moussa-ka/xarnu-bi"><span class="poem-title">Xarnu bi</span><span class="poem-excerpt">Xarnu bi.</span></a><a class="poem-item" href="/serigne-moussa-ka/yaasin"><span class="poem-title">Yaasin</span><span class="poem-excerpt">Tàgg Yonnen bi ASWS</span></a></div></div></div>
+    </main>
+
+    <a href="https://murid-quiz.web.app/" target="_blank" rel="noopener" class="partner-banner">
+        <img class="partner-banner-icon" src="/assets/logo_murid.jpeg" alt="Murid Mind">
+        <span class="partner-banner-text">
+            <strong>Murid Mind</strong> — Testez vos connaissances sur le Mouridisme, une application ludique sur la vie et les enseignements de Cheikh Ahmadou Bamba MBACKÉ.
+        </span>
+        <span class="partner-banner-cta">Découvrir →</span>
+    </a>
+
+    <footer>
+        <p>&copy; 2026 Wolofal yi. Préservation et Diffusion du Patrimoine.</p>
+    </footer>
+
+    <script src="/content.js?v=18"></script>
+    <script src="/script.js?v=18"></script>
+</body>
+
+</html>

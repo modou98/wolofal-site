@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mo jaa lu deefi defati - par Sëriñ Mbay Jaxate | Wolofal yi</title>
+    <meta name="description" content="Moo jaa lu deefi defati ? - Moo jaa lu deefi waxati ?">
+    <link rel="canonical" href="https://wolofalyi.com/serigne-mbaye-diakhate/mo-jaa-lu-deefi-defati">
+    <link rel="icon" type="image/png" sizes="192x192" href="/assets/icons/icon-192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="/assets/icons/icon-512.png">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://wolofalyi.com/serigne-mbaye-diakhate/mo-jaa-lu-deefi-defati">
+    <meta property="og:title" content="Mo jaa lu deefi defati - par Sëriñ Mbay Jaxate | Wolofal yi">
+    <meta property="og:description" content="Moo jaa lu deefi defati ? - Moo jaa lu deefi waxati ?">
+    <meta property="og:image" content="https://wolofalyi.com/assets/mbaye_diakhate_v3.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Mo jaa lu deefi defati - par Sëriñ Mbay Jaxate | Wolofal yi">
+    <meta name="twitter:description" content="Moo jaa lu deefi defati ? - Moo jaa lu deefi waxati ?">
+    <meta name="twitter:image" content="https://wolofalyi.com/assets/mbaye_diakhate_v3.png">
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#d4af37">
+    <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Wolofal yi">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Lateef&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/style.css?v=18">
+    <script>
+    // Restaure le chemin propre demande avant redirection par 404.html (GitHub
+    // Pages n'a pas de reecriture serveur), avant que le routeur ne s'initialise.
+    (function () {
+        var redirect = sessionStorage.getItem('spa-redirect-path');
+        if (redirect) {
+            sessionStorage.removeItem('spa-redirect-path');
+            history.replaceState(null, '', redirect);
+        }
+    })();
+    </script>
+<script type="application/ld+json" id="structured-data">{"@context": "https://schema.org", "@type": "CreativeWork", "name": "Mo jaa lu deefi defati", "genre": "Poem", "inLanguage": "wo", "description": "Moo jaa lu deefi defati ? - Moo jaa lu deefi waxati ?", "url": "https://wolofalyi.com/serigne-mbaye-diakhate/mo-jaa-lu-deefi-defati", "author": {"@type": "Person", "name": "Sëriñ Mbay Jaxate", "url": "https://wolofalyi.com/serigne-mbaye-diakhate"}, "isPartOf": {"@type": "WebSite", "name": "Wolofal yi", "url": "https://wolofalyi.com/"}}</script>
+</head>
+
+<body>
+    <nav class="navbar">
+        <a class="logo" href="/" onclick="app.navigate('home'); return false;"><img src="/assets/logo_wolofal.png?v=1" alt="Wolofal yi"></a>
+        <div class="nav-links">
+            <div class="search-container">
+                <label for="searchInput" class="sr-only">Rechercher un poème ou un auteur</label>
+                <input type="text" id="searchInput" placeholder="Rechercher..." class="search-bar" oninput="app.handleSearch(event)">
+                <button id="clearSearchBtn" class="clear-search-btn" onclick="app.clearSearch()" style="display: none;">&times;</button>
+            </div>
+            <a href="/" onclick="app.navigate('home'); return false;">Accueil</a>
+            <a href="/themes" onclick="app.navigate('themes'); return false;">Thèmes</a>
+            <a href="/manuscrits" onclick="app.navigate('manuscripts'); return false;">Manuscrits</a>
+            <a href="/videos" onclick="app.navigate('videos'); return false;" class="nav-youtube-link" style="display: inline-flex; align-items: center; gap: 0.25rem;">
+                <svg class="nav-youtube-icon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" style="color: #ff0000; transition: transform 0.3s;"><path d="M23.498 6.163a3.003 3.003 0 0 0-2.11-2.11C19.518 3.545 12 3.545 12 3.545s-7.518 0-9.388.508a3.003 3.003 0 0 0-2.11 2.11C0 8.033 0 12 0 12s0 3.967.502 5.837a3.003 3.003 0 0 0 2.11 2.11c1.87.508 9.388.508 9.388.508s7.518 0 9.388-.508a3.003 3.003 0 0 0 2.11-2.11C24 15.967 24 12 24 12s0-3.967-.502-5.837zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                Vidéos
+            </a>
+            <a href="/apropos" onclick="app.navigate('about'); return false;">À propos</a>
+            <button class="theme-btn dice-btn" onclick="app.randomPoem()" title="Poème au hasard" aria-label="Poème au hasard">🎲</button>
+            <button id="themeToggle" class="theme-btn" onclick="app.toggleTheme()">🌙</button>
+        </div>
+    </nav>
+
+    <main id="app">
+        <div class="reader-view" data-prerendered="poem" data-poem-id="mo_jaa_lu_deefi_defati" style="max-width: 1200px;"><div class="archive-container"><div class="archive-metadata-pane"><div class="reader-header"><h1 class="reader-title">Mo jaa lu deefi defati</h1><div class="reader-author">par <a href="/serigne-mbaye-diakhate">Sëriñ Mbay Jaxate</a></div></div></div><div class="archive-text-pane"><div class="poem-content"><div class="poem-stanza">Moo jaa lu deefi defati ?<br>Moo jaa lu deefi waxati ?<br>Moo jaa ku deefi royati ?<br>Bu kilifay moy ak a fo</div><div class="poem-stanza">Ku war a boole aw nitam<br>di waar akay ful seen i gëm<br>Defu ko far boolew nitam<br>di moy akay soow, ak a fo</div><div class="poem-stanza">Àddina yàqu na yaxeet<br>ku yabu wut barab bu wéet<br>Nekk fa tay jaamooka wéet<br>Te sori kuy moy ak a fo</div><div class="poem-stanza">Àddina yàqu na te kat<br>kilifa yoo ko yàq kat<br>Du séenu nit ko yàq kat<br>Kilifa yoo fiy dox di fo</div><div class="poem-stanza">Ku yabu wub sa bunt kër<br>Rekk te daw nelawi far<br>Nelaw a gën génn di lor<br>Aw nit akay lorooka fo</div><div class="poem-stanza">Ay am na nag ndegam nelaw<br>Mu bon milee fiy tax a raw<br>Xamal ne kon ken dóotu raw<br>Nelaw gënul lëf ndare fo</div><div class="poem-stanza">Waa juy nelaw gënul kudul<br>Waa juy foyeek a moy ndigal<br>Nelaw du tax ñu xëy la fal<br>Néewal ko tey moyu ku fo</div><div class="poem-stanza">Kilifa day moyu ku fo<br>ba noppi tey tere ku fo<br>Bu man la tee nag kenn fo<br>na tëye boppam bañ a fo</div><div class="poem-stanza">Sawara bég na mbég mu rëy<br>Ngir moy yu rëy yi deefi moy<br>Ngir xam ne xéll ne ñi moy<br>Lay dunde ëllëg ak ñi fo</div><div class="poem-stanza">Foo tollu gis góor ak jigéen<br>Di jaxasoo kay dox di been<br>Sunnas Yonnen bi ak a téen<br>Rekk di xalxalee ka fo</div><div class="poem-stanza">Àjjana yal na bég ci nun<br>Sëriñ bi yal na bég ci nun<br>Yonnen ba yal na bég ci nun<br>Ak Yàlla miy aaye ku fo</div><div class="poem-stanza">Sëriñ bi wax na bind na<br>Def na nu gis te digle na<br>Yii moo ko war kat wàcci na<br>Musu la moy musu la fo</div><div class="poem-stanza">Waxam a gën waxi ku ne<br>Jëfëm a gën jëfi ku ne<br>Waayam a gën waayi ku ne<br>Waayam ja dëgg nag du fo</div><div class="poem-stanza">Foo gis ku nee fi waayam a<br>muy fok a nekk foppam a<br>Bul gëm ne koo ku waayam a<br>waayam ja dëgg dóotu fo</div><div class="poem-stanza">Foo gis ku nee fi waayam a<br>Muy fok a moy xumaagam a<br>Foo gis ku nee fi waayam a<br>Weddil ndegam gis nga mu fo</div><div class="poem-stanza">Wurus bu yàggee am xumaag<br>Xaalis bu yàggee am xumaag<br>Lépp lu yàgg am xumaag<br>Xumaag a fiy ruus ak a fo</div><div class="poem-stanza">Bàmba wurus wu sell la<br>Waayam dërëm bu sotti la<br>Te ku ame’b rax yaru la<br>Ab rax a bon day tax a fo</div><div class="poem-stanza">Xànjar lu dar-dar ci wurus<br>Asal bu kob tëgg di gis<br>Xam ne dafay niru wurus<br>Nde du wurus, wurus du fo</div><div class="poem-stanza">Wurus lu sellul bokku ca<br>xaalis lu weexul bokku ca<br>Bàmba lu baaxul bokku ca<br>nan bàyyi fo jullit du fo</div><div class="poem-stanza">Na Bàmba bëgg ku na mel<br>Yal na nu Yàlla may nu mel<br>Noo nële ndax te ku na mel<br>Doo fo te doo digle ku fo</div><div class="poem-stanza">Yal na Sëriñ bi dimbëli<br>Seexam yi nag te dimbëli<br>Murid yi géppug dimbëli<br>Ba xam ne ken du moy du fo</div><div class="poem-stanza">Lii rekk lay fexe ci Nun<br>Nde soxla wul dara ci Nun<br>Lu dul nu def murid yu gën<br>Yu kenn dul seere ñu fo</div><div class="poem-stanza">Moo tax ma naa la yal na am<br>Li miy mbébét ci nun nu am<br>Li niy mbébét ci moom itam<br>kon lépp jag te ken du fo</div></div></div></div></div>
+    </main>
+
+    <a href="https://murid-quiz.web.app/" target="_blank" rel="noopener" class="partner-banner">
+        <img class="partner-banner-icon" src="/assets/logo_murid.jpeg" alt="Murid Mind">
+        <span class="partner-banner-text">
+            <strong>Murid Mind</strong> — Testez vos connaissances sur le Mouridisme, une application ludique sur la vie et les enseignements de Cheikh Ahmadou Bamba MBACKÉ.
+        </span>
+        <span class="partner-banner-cta">Découvrir →</span>
+    </a>
+
+    <footer>
+        <p>&copy; 2026 Wolofal yi. Préservation et Diffusion du Patrimoine.</p>
+    </footer>
+
+    <script src="/content.js?v=18"></script>
+    <script src="/script.js?v=18"></script>
+</body>
+
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sëriñ Moor Kayre | Wolofal yi</title>
+    <meta name="description" content="Serigne Mor Kayré — Pionnier majeur de la poésie Wolofal et disciple fidèle de Cheikh Ahmadou Bamba.">
+    <link rel="canonical" href="https://wolofalyi.com/serigne-mor-kayre">
+    <link rel="icon" type="image/png" sizes="192x192" href="/assets/icons/icon-192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="/assets/icons/icon-512.png">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://wolofalyi.com/serigne-mor-kayre">
+    <meta property="og:title" content="Sëriñ Moor Kayre | Wolofal yi">
+    <meta property="og:description" content="Serigne Mor Kayré — Pionnier majeur de la poésie Wolofal et disciple fidèle de Cheikh Ahmadou Bamba.">
+    <meta property="og:image" content="https://wolofalyi.com/assets/mor_kayre_v3.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Sëriñ Moor Kayre | Wolofal yi">
+    <meta name="twitter:description" content="Serigne Mor Kayré — Pionnier majeur de la poésie Wolofal et disciple fidèle de Cheikh Ahmadou Bamba.">
+    <meta name="twitter:image" content="https://wolofalyi.com/assets/mor_kayre_v3.png">
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#d4af37">
+    <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Wolofal yi">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Lateef&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/style.css?v=18">
+    <script>
+    // Restaure le chemin propre demande avant redirection par 404.html (GitHub
+    // Pages n'a pas de reecriture serveur), avant que le routeur ne s'initialise.
+    (function () {
+        var redirect = sessionStorage.getItem('spa-redirect-path');
+        if (redirect) {
+            sessionStorage.removeItem('spa-redirect-path');
+            history.replaceState(null, '', redirect);
+        }
+    })();
+    </script>
+<script type="application/ld+json" id="structured-data">{"@context": "https://schema.org", "@type": "Person", "name": "Sëriñ Moor Kayre", "description": "Pionnier majeur de la poésie Wolofal et disciple fidèle de Cheikh Ahmadou Bamba.", "url": "https://wolofalyi.com/serigne-mor-kayre", "alternateName": "Serigne Mor Kayré", "image": "https://wolofalyi.com/assets/mor_kayre_v3.png"}</script>
+</head>
+
+<body>
+    <nav class="navbar">
+        <a class="logo" href="/" onclick="app.navigate('home'); return false;"><img src="/assets/logo_wolofal.png?v=1" alt="Wolofal yi"></a>
+        <div class="nav-links">
+            <div class="search-container">
+                <label for="searchInput" class="sr-only">Rechercher un poème ou un auteur</label>
+                <input type="text" id="searchInput" placeholder="Rechercher..." class="search-bar" oninput="app.handleSearch(event)">
+                <button id="clearSearchBtn" class="clear-search-btn" onclick="app.clearSearch()" style="display: none;">&times;</button>
+            </div>
+            <a href="/" onclick="app.navigate('home'); return false;">Accueil</a>
+            <a href="/themes" onclick="app.navigate('themes'); return false;">Thèmes</a>
+            <a href="/manuscrits" onclick="app.navigate('manuscripts'); return false;">Manuscrits</a>
+            <a href="/videos" onclick="app.navigate('videos'); return false;" class="nav-youtube-link" style="display: inline-flex; align-items: center; gap: 0.25rem;">
+                <svg class="nav-youtube-icon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" style="color: #ff0000; transition: transform 0.3s;"><path d="M23.498 6.163a3.003 3.003 0 0 0-2.11-2.11C19.518 3.545 12 3.545 12 3.545s-7.518 0-9.388.508a3.003 3.003 0 0 0-2.11 2.11C0 8.033 0 12 0 12s0 3.967.502 5.837a3.003 3.003 0 0 0 2.11 2.11c1.87.508 9.388.508 9.388.508s7.518 0 9.388-.508a3.003 3.003 0 0 0 2.11-2.11C24 15.967 24 12 24 12s0-3.967-.502-5.837zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                Vidéos
+            </a>
+            <a href="/apropos" onclick="app.navigate('about'); return false;">À propos</a>
+            <button class="theme-btn dice-btn" onclick="app.randomPoem()" title="Poème au hasard" aria-label="Poème au hasard">🎲</button>
+            <button id="themeToggle" class="theme-btn" onclick="app.toggleTheme()">🌙</button>
+        </div>
+    </nav>
+
+    <main id="app">
+        <div class="author-view" data-prerendered="author"><div class="author-header"><div class="author-info"><h1>Sëriñ Moor Kayre</h1><div class="author-bio">Serigne Mor Kayré est l&#x27;une des figures fondatrices et des piliers de la littérature Wolofal (poésie religieuse wolof écrite en caractères ajami). Disciple dévoué de Cheikh Ahmadou Bamba, il a consacré son génie littéraire à la glorification du fondateur du mouridisme et à la diffusion de ses enseignements spirituels.<br><br>Contemporain et compagnon fidèle du Cheikh, il a notamment partagé des moments marquants à ses côtés lors de son exil en Mauritanie (1903-1907). Son œuvre poétique a profondément influencé les générations suivantes. Serigne Moussa Ka lui-même vouait une grande admiration à Serigne Mor Kayré, affirmant s&#x27;être abreuvé à sa source poétique.<br><br>Ses écrits restent aujourd&#x27;hui célébrés pour leur rigueur théologique, leur profondeur mystique et leur style métrique d&#x27;une grande beauté.</div></div></div><div class="poems-list"><h2>Œuvres Disponibles</h2><div class="poems-grid"><a class="poem-item" href="/serigne-mor-kayre/baol"><span class="poem-title">Baol</span><span class="poem-excerpt">Un poème valorisant la région du Baol, devenue une capitale spirituelle grâce à la présence sainte de Touba et de Cheikh Ahmadou Bamba.</span></a><a class="poem-item" href="/serigne-mor-kayre/bismilaahi-kayre-santaane"><span class="poem-title">Bismilaahi Kayre santaane</span><span class="poem-excerpt">Un recueil de recommandations spirituelles et de sagesse exhortant les Mourides à la droiture, au souvenir d&#x27;Allah (Sikkar) et à la vigilance face aux tentations.</span></a><a class="poem-item" href="/serigne-mor-kayre/bu-tawhiid-defoon-aw-naaru-g%C3%B2or"><span class="poem-title">Bu tawhiid defoon aw naaru gòor</span><span class="poem-excerpt">Bu tawhiid defoon aw naaru gòor gëm di wuddam ba Ragal Yàlla dib ñàddam, nangoo muñ di géttam ba</span></a><a class="poem-item" href="/serigne-mor-kayre/g%C3%AAram-na-nu-y%C3%A0lla"><span class="poem-title">Gêram na nu Yàlla</span><span class="poem-excerpt">Poème de gratitude envers Dieu et la lignée de Mbacké, évoquant le parcours spirituel du poète, de l&#x27;égarement vers la lumière de Touba.</span></a><a class="poem-item" href="/serigne-mor-kayre/ku-dawal-sunu-seex"><span class="poem-title">Ku dawal sunu seex</span><span class="poem-excerpt">Un chant d&#x27;honneur destiné aux disciples fidèles qui s&#x27;investissent sincèrement pour la grandeur de leur guide et le respect des préceptes divins.</span></a><a class="poem-item" href="/serigne-mor-kayre/ku-xawsuy-bindug-baaxam"><span class="poem-title">Ku Xawsuy bindug baaxam</span><span class="poem-excerpt">Un témoignage poétique de l&#x27;auteur affirmant sa relation avec le guide spirituel (Xawsu) et la bénédiction reçue à travers ses écrits.</span></a><a class="poem-item" href="/serigne-mor-kayre/lig%C3%A9ey"><span class="poem-title">Ligéey</span><span class="poem-excerpt">Une hymne au travail (Ligéey) comme valeur fondamentale du Mouridisme, source de dignité, de réussite et d&#x27;accomplissement des recommandations.</span></a><a class="poem-item" href="/serigne-mor-kayre/murit-deel-taqoo"><span class="poem-title">Murit deel taqoo</span><span class="poem-excerpt">Une explication sémantique et spirituelle des concepts de Muriit, Mariit et Muraat, définissant les qualités d&#x27;un véritable chercheur de Dieu.</span></a><a class="poem-item" href="/serigne-mor-kayre/nj%C3%A0mme-g%C3%B2or-nga-jaaj%C3%ABfe-waay"><span class="poem-title">Njàmme Gòor nga jaajëfe waay</span><span class="poem-excerpt">Un long poème panégyrique célébrant les hauts faits de Serigne Moustapha Mbacké, la grandeur de son lignage et l&#x27;accomplissement des projets de son père.</span></a><a class="poem-item" href="/serigne-mor-kayre/seex-mustafaa"><span class="poem-title">Seex Mustafaa</span><span class="poem-excerpt">Hommage vibrant à la générosité de Cheikh Moustapha, soulignant sa fidélité aux valeurs d&#x27;hospitalité (Berndé) héritées de son père.</span></a><a class="poem-item" href="/serigne-mor-kayre/wolofal-jumaa-ji"><span class="poem-title">Wolofal Jumaa Ji</span><span class="poem-excerpt">Un poème solennel dédié à la construction et à l&#x27;importance spirituelle de la grande mosquée, appelant la communauté à s&#x27;unir derrière le guide Mustafa.</span></a><a class="poem-item" href="/serigne-mor-kayre/wolofalu-m%C3%A0ggal-gu-nj%C3%ABkk-gi"><span class="poem-title">Wolofalu Màggal gu Njëkk gi</span><span class="poem-excerpt">Bismil ilaah nu doora tambale wax, Na nga nu aar musël nu may nu ak sax</span></a><a class="poem-item" href="/serigne-mor-kayre/xarit"><span class="poem-title">Xarit</span><span class="poem-excerpt">Une méditation poétique sur la nature des relations humaines, de l&#x27;amitié sincère et de la nécessité de se préserver des calomnies et des médisances.</span></a></div></div></div>
+    </main>
+
+    <a href="https://murid-quiz.web.app/" target="_blank" rel="noopener" class="partner-banner">
+        <img class="partner-banner-icon" src="/assets/logo_murid.jpeg" alt="Murid Mind">
+        <span class="partner-banner-text">
+            <strong>Murid Mind</strong> — Testez vos connaissances sur le Mouridisme, une application ludique sur la vie et les enseignements de Cheikh Ahmadou Bamba MBACKÉ.
+        </span>
+        <span class="partner-banner-cta">Découvrir →</span>
+    </a>
+
+    <footer>
+        <p>&copy; 2026 Wolofal yi. Préservation et Diffusion du Patrimoine.</p>
+    </footer>
+
+    <script src="/content.js?v=18"></script>
+    <script src="/script.js?v=18"></script>
+</body>
+
+</html>

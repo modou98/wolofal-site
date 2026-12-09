@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wolofalu Màggal gu Njëkk gi - par Sëriñ Moor Kayre | Wolofal yi</title>
+    <meta name="description" content="Bismil ilaah nu doora tambale wax, Na nga nu aar musël nu may nu ak sax">
+    <link rel="canonical" href="https://wolofalyi.com/serigne-mor-kayre/wolofalu-m%C3%A0ggal-gu-nj%C3%ABkk-gi">
+    <link rel="icon" type="image/png" sizes="192x192" href="/assets/icons/icon-192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="/assets/icons/icon-512.png">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://wolofalyi.com/serigne-mor-kayre/wolofalu-m%C3%A0ggal-gu-nj%C3%ABkk-gi">
+    <meta property="og:title" content="Wolofalu Màggal gu Njëkk gi - par Sëriñ Moor Kayre | Wolofal yi">
+    <meta property="og:description" content="Bismil ilaah nu doora tambale wax, Na nga nu aar musël nu may nu ak sax">
+    <meta property="og:image" content="https://wolofalyi.com/assets/mor_kayre_v3.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Wolofalu Màggal gu Njëkk gi - par Sëriñ Moor Kayre | Wolofal yi">
+    <meta name="twitter:description" content="Bismil ilaah nu doora tambale wax, Na nga nu aar musël nu may nu ak sax">
+    <meta name="twitter:image" content="https://wolofalyi.com/assets/mor_kayre_v3.png">
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#d4af37">
+    <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Wolofal yi">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Lateef&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/style.css?v=18">
+    <script>
+    // Restaure le chemin propre demande avant redirection par 404.html (GitHub
+    // Pages n'a pas de reecriture serveur), avant que le routeur ne s'initialise.
+    (function () {
+        var redirect = sessionStorage.getItem('spa-redirect-path');
+        if (redirect) {
+            sessionStorage.removeItem('spa-redirect-path');
+            history.replaceState(null, '', redirect);
+        }
+    })();
+    </script>
+<script type="application/ld+json" id="structured-data">{"@context": "https://schema.org", "@type": "CreativeWork", "name": "Wolofalu Màggal gu Njëkk gi", "genre": "Poem", "inLanguage": "wo", "description": "Bismil ilaah nu doora tambale wax, Na nga nu aar musël nu may nu ak sax", "url": "https://wolofalyi.com/serigne-mor-kayre/wolofalu-m%C3%A0ggal-gu-nj%C3%ABkk-gi", "author": {"@type": "Person", "name": "Sëriñ Moor Kayre", "url": "https://wolofalyi.com/serigne-mor-kayre"}, "isPartOf": {"@type": "WebSite", "name": "Wolofal yi", "url": "https://wolofalyi.com/"}}</script>
+</head>
+
+<body>
+    <nav class="navbar">
+        <a class="logo" href="/" onclick="app.navigate('home'); return false;"><img src="/assets/logo_wolofal.png?v=1" alt="Wolofal yi"></a>
+        <div class="nav-links">
+            <div class="search-container">
+                <label for="searchInput" class="sr-only">Rechercher un poème ou un auteur</label>
+                <input type="text" id="searchInput" placeholder="Rechercher..." class="search-bar" oninput="app.handleSearch(event)">
+                <button id="clearSearchBtn" class="clear-search-btn" onclick="app.clearSearch()" style="display: none;">&times;</button>
+            </div>
+            <a href="/" onclick="app.navigate('home'); return false;">Accueil</a>
+            <a href="/themes" onclick="app.navigate('themes'); return false;">Thèmes</a>
+            <a href="/manuscrits" onclick="app.navigate('manuscripts'); return false;">Manuscrits</a>
+            <a href="/videos" onclick="app.navigate('videos'); return false;" class="nav-youtube-link" style="display: inline-flex; align-items: center; gap: 0.25rem;">
+                <svg class="nav-youtube-icon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" style="color: #ff0000; transition: transform 0.3s;"><path d="M23.498 6.163a3.003 3.003 0 0 0-2.11-2.11C19.518 3.545 12 3.545 12 3.545s-7.518 0-9.388.508a3.003 3.003 0 0 0-2.11 2.11C0 8.033 0 12 0 12s0 3.967.502 5.837a3.003 3.003 0 0 0 2.11 2.11c1.87.508 9.388.508 9.388.508s7.518 0 9.388-.508a3.003 3.003 0 0 0 2.11-2.11C24 15.967 24 12 24 12s0-3.967-.502-5.837zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                Vidéos
+            </a>
+            <a href="/apropos" onclick="app.navigate('about'); return false;">À propos</a>
+            <button class="theme-btn dice-btn" onclick="app.randomPoem()" title="Poème au hasard" aria-label="Poème au hasard">🎲</button>
+            <button id="themeToggle" class="theme-btn" onclick="app.toggleTheme()">🌙</button>
+        </div>
+    </nav>
+
+    <main id="app">
+        <div class="reader-view" data-prerendered="poem" data-poem-id="maggal_gu_njekk_gi" style="max-width: 1200px;"><div class="archive-container"><div class="archive-metadata-pane"><div class="reader-header"><h1 class="reader-title">Wolofalu Màggal gu Njëkk gi</h1><div class="reader-author">par <a href="/serigne-mor-kayre">Sëriñ Moor Kayre</a></div></div></div><div class="archive-text-pane"><div class="poem-content"><div class="poem-stanza">Bismi l-Laahi Raḥmaani Raḥiimi qaṣida gii mu ngi jëm ci Màggalug Tuubaa muy màggal gu njëkk gi. Wa ṣalla l-Laahu ʿalaa sayyidinaa Muḥammadin wa sallim.</div><div class="poem-stanza">Bismil ilaah nu doora tambale wax<br>Na nga nu aar musël nu may nu ak sax</div><div class="poem-stanza">Yaa moom sunuy wax boole moom sunuy jëf<br>Sun lépp yaa ko moom fabal sunuy yëf</div><div class="poem-stanza">Yow bu la soobee def sa waa yi linsaan<br>Xiyaaru l-abraar teg ca may ko liḥsaan</div><div class="poem-stanza">Yaa def ci nit melo wu deesi sopp<br>Defaat ci moom leneen lu gaa yay topp</div><div class="poem-stanza">Jiital nga waay te boole kook ay gaayam<br>Murid yitéem ja moo di déglu waayam</div><div class="poem-stanza">Bindéef yi yeen nooy bëgga waxtaan ak yeen<br>Na ngeen nu déglu kon nu jóg xamal leen</div><div class="poem-stanza">Xam leen lu gën te mooy waral seen yool ba<br>Mooy jëf ndigël yeen gaa yi yokk tool ba</div><div class="poem-stanza">Na ngeen di sóobu yoonu màggal Mustafaa<br>Ngir moo nu may lu melni Marwataak Safaa</div><div class="poem-stanza">Seex Mustafaa moo woote Tuubaa màggal<br>Moo tax nu xam ko tay ku nee ngi màggal</div><div class="poem-stanza">Moo nu xamal mbooleem màggal yu xew tay<br>Moo nu xamal màggug bindéef yu am tay</div><div class="poem-stanza">Moo nu defal xéewalu bis bi am tay<br>Moo nu sagal noppal nu Mbàkke ëskëy</div><div class="poem-stanza">Dogoon kon ak moom Seex yi dox di woote<br>Tey bindi leetar yoon yi mel ni yoote</div><div class="poem-stanza">Ba xam ne foo fi dem taseek kuy woote<br>Tey wax bindéef yi yeen bu ko kenn wuute</div><div class="poem-stanza">Bu ñu ame ndigël lu Mustafaa joxe<br>Amul ku des keroog nde yoonam du ñaxe</div><div class="poem-stanza">Mooy bis bu yàgg lool di Yawm al-Aḥdi<br>Allaahu fab xéewal yi booleek Hamdi</div><div class="poem-stanza">Tafaa di tuur xéewal yi saaw di baawaan<br>Naatal bindéef yi tax ñu bàyyi laawaan</div><div class="poem-stanza">Seetal ma bis ba Mustafaa def Tuubaa<br>Jariñ bindéef yépp noppal na Tuubaa</div><div class="poem-stanza">Moom laa fi jis baaxam ga baaxal gaa ña<br>Làmpu ngënéel ba leer na, feeñal gaa ña</div><div class="poem-stanza">Jaaraama Mustafaa sa ngir mi yaa na<br>Yokk nga tool bi, dem na fépp laa na</div><div class="poem-stanza">Foo fi taxaw defe ni ak Tuubaa la<br>Kii du moroom ràngoo na leeri Yàlla</div><div class="poem-stanza">Dogoon kon ak moom Màkka suul tay Mbàkke<br>Waaye ku dem fa Màkka tay ñëw Mbàkke</div><div class="poem-stanza">Ku dem Madiina tay siyaar Yonen ba<br>Waa Màkka ñëw Tuubaa siyaare Bàmba</div><div class="poem-stanza">Saa yoo limee lu mat salaasu dëkk<br>Doo too fi jis lu mel ni ñoom ciy dëkk</div><div class="poem-stanza">Seex Bàmba moo ne yooyu seenub ñenteel<br>Xajul ci àdduna ku baax ki setteel</div><div class="poem-stanza">Limal ma Màkka yow te lim Madiina<br>Limal ma Tuubaa yooyu ñooy lamiina</div><div class="poem-stanza">Nan sóobu Tuubaa nun siyaare Bàmba<br>Siyaar fa Tuubaa mooy siyaar Yonen ba</div><div class="poem-stanza">Nan sóobu Tuubaa yéen rijaalu l-Laahi<br>Ku topp ngir ma jis Rasuulu l-Laahi</div><div class="poem-stanza">Jaaraama Mustafaa ma leeral ngir ya<br>Gindi na fépp wóor na mbooleem kër yaa</div><div class="poem-stanza">Mbóotum Sëriñ bee boole maas yi Tuubaa<br>Yépp keroog wallaahi seetlul boobaa</div><div class="poem-stanza">Da ngay janook bindéef yi mel ni ram-ram<br>Wuutewuñook ujaaj ya dem fa zam-zam</div><div class="poem-stanza">Bàjjante baak buuxante baak soppante ba<br>Moo ay ca bis ba boole kook tàppante ba</div><div class="poem-stanza">Yëngug masiin ya ak yëngug bindéef ya<br>Boole na compay leer ga jolli gox ya</div><div class="poem-stanza">Leeram ya jolli jëm samaawaati di leer<br>Foo jeesu yam ci làmp mbaati limiyeer</div><div class="poem-stanza">Pënd ba jolli faam ci kaw bindéef ya<br>Sikkar sa jollendoo ci biir diiwaan ya</div><div class="poem-stanza">Ñiley duruus qasiida tey toroxlu<br>Ñiley wasal Quraana tey barkeelu</div><div class="poem-stanza">Ñiiy déglu ay waaraate faf ba waaru<br>Di yeesalaat pas-pas ba rongoñ tuuru</div><div class="poem-stanza">Mbooleem ku xam du wax ci lii laa shakka<br>Soo ko xamul noppil ku diiŋat sikk</div><div class="poem-stanza">Bindéefi Tuubaa yi ku leen di bëgg<br>Deefula yeew deefula joñ ni mbag</div><div class="poem-stanza">Waa kër Sëriñ Tuubaa ku leen di màggal<br>Deefula mankil yow ku baax ki déggal</div><div class="poem-stanza">Ku seetlu jis keemaan yaw déglul booba<br>Da nga fa dégg loo xamul woon booba</div><div class="poem-stanza">Keemaani màggal moom la taaxum sinemaa<br>Di soow guddeek bëccëk te am na filmaa</div><div class="poem-stanza">Mbooleem ku dem jokku nga mbaa nga yokk<br>Wallaahi lii moo jara gànnaawal mbokk</div><div class="poem-stanza">Ëskëy Seex Bàmba sa ngir mi tax na<br>Fum ngir newoon suulu keroog lii sax na</div><div class="poem-stanza">Foo fi xamoon waay da na ñëw nga jis ko<br>Foo fi amoon xarit keroog nga jis ko</div><div class="poem-stanza">Sa mbokk yit mu fa taxaw nga jis ko<br>Boo ko jisul keroog itam nga dégg ko</div><div class="poem-stanza">Lii moo di tawfeex yu dëppooki xéewal<br>Deel sànt yaw foo tollu  kayre soowal</div><div class="poem-stanza">Wallaahi lii ma wax ku dem màggal ga<br>Da nga fa jis mbooleem bindéef yu màgg</div><div class="poem-stanza">Man defe naa ku dem fa Tuubaa màgg nga<br>Saahir wa baaṭinin te booleek àgg nga</div><div class="poem-stanza">Saa yoo jisee bisi màggal gi jubsi<br>Ñéppay sawar di wax xanaa du agsi</div><div class="poem-stanza">Su bis bi agsee kenn du faale tool baa<br>Ñéppay ñëwal Tuubaa keroog ngir yool baa</div><div class="poem-stanza">Bu nu deme Tuubaa ba jis barab baa<br>Di yéem di sant sunu boroom ba Rabba</div><div class="poem-stanza">Góor ak jigéen mbooleem ku dem di sant<br>Cant ga maase fës ba mel ni jant</div><div class="poem-stanza">Ca booba bis laa jis mu raw Tabaski<br>Xéewali bis ba moom xajul Tabaski</div><div class="poem-stanza">Da nga fa jis mbooleem bindéefi suudaan<br>Da nga fa jis bindéefi ahlu bīḍaan</div><div class="poem-stanza">Da nga fa jis xeetu bindéef yuy làkk<br>Misaalam yaaraam tay bindéefi Màkka</div><div class="poem-stanza">Da nga fa jis ku ñuy sukkal di raamal<br>Da nga fa dox ba jis ku gaa yay jaamul</div><div class="poem-stanza">Noo mëna mel jis ku la geti Tuubaa<br>Tiim la ci saahir mbaa ci baaṭin booba</div><div class="poem-stanza">Mbooleem ku dem jis lu la jàjj booba<br>Nga jàjjuhaat, maa gëna sopp Tuubaa</div><div class="poem-stanza">Ku mëna jis boo fa deme jis keemaan<br>Boo dul jis it te dem fa dégg keemaan</div><div class="poem-stanza">Ku nangu bis booba amug wér dem ca<br>Ngir mooy waral mbooleem lu baax nga am ca</div><div class="poem-stanza">Fàggul bisam ba fab hidaaya def ca<br>Ngir mooy waral Yawmal Qiyaam nga bég ca</div><div class="poem-stanza">Moo tax bindéef yi yor gëmug Ayyuba<br>Siggil na Tuubaa gindi gaa yi booba</div><div class="poem-stanza">Jaaraama Mustafaa ma donn Mustafaa<br>Leeram gi jolli na ba dem Marwaak Safaa</div><div class="poem-stanza">Dem na ba Màkka dem Jidda ak Madiina<br>Yàlla na nu Buur fegal balaa amiina</div><div class="poem-stanza">Leeram gi mooy jolli fa Tuubaa Mbàkke<br>Mooy gindi gaa yi réere Tuubaa Mbàkke</div><div class="poem-stanza">Leeram ga jolli na ca mbooleem gox yi<br>Boole na xol yi yépp boole wax yi</div><div class="poem-stanza">Buur Yàlla noo ngi lay dagaan Seex Bàmba<br>Yilif nu fàwwu ñuy jubal ba booba</div><div class="poem-stanza">Yow kiy taxaw boole bindéef yi sàmm<br>Waññi nu teg ca yoon bu jub waak jàmm</div><div class="poem-stanza">Na nga nu boole fab ca kaw laxpandu nu<br>Wallaahi kon balaa ya déeg nu aar nu</div><div class="poem-stanza">Aamiina buur Yàlla defal nu liimaan<br>Noppal nu bis pénc nangul sunug ñaan</div><div class="poem-stanza">Dëppal te jublu léegi Gaynde Fatma<br>Xàmmeel bindéef yi Seexa yor medaay ma</div><div class="poem-stanza">Taggal ma yaaram gaynde Faatma Mbàkke<br>Seetal defiinam seet jikkoom ci Mbàkke</div><div class="poem-stanza">Du ngeen fi jis ku mel ni Gaynde Fatma<br>Saahir sa baaṭin baa ko raw seetal ma</div><div class="poem-stanza">Sangub bindéef ya feeñ na Tuubaa xool leen<br>Jant ba def danŋ leer na foo seen</div><div class="poem-stanza">Siyaare leen Seex Mbàkke léegi fës na<br>Baada yi sax ñoo gëna xam ne leer na</div><div class="poem-stanza">Mooy asamaaw siggil te xool mu tiim la<br>Soo siggiwul xool ko itam mu tiim la</div><div class="poem-stanza">Baaxuk bitéem ga moog gu biir ga siiw na<br>Sowwooki penku maase ngir ya nooy na</div><div class="poem-stanza">Baaxuk bitéeg gu biir la seex di boole<br>Dambal jox ku ñëw mu may laak doole</div><div class="poem-stanza">Te lii ma wax amul xilaaf laa shakka<br>Ku weddi lii laajal ma Abdu Sekk</div><div class="poem-stanza">Jis naa ci moom loo xam ne doy na jaamu<br>Fàwwu ba am ci moom ngërëm loo taamu</div><div class="poem-stanza">Tabaarfa kalla yaa di géejuk xam-xam<br>Fànn yi nooy na Mbàkke yaa dib yaaraam</div><div class="poem-stanza">Seex Mbàkke yaa tabe te yaa am diine<br>Sa baax gi siiw na fépp yaa gën foo ne</div><div class="poem-stanza">Xam naa ku mel ni moom amul ci yii saa<br>Bindéef yi war naa sant Bàlla Aysaa</div><div class="poem-stanza">Man sant naa ba mel ni waa joo xam ne<br>Xolam ba bànneex fees na kook fawzayni</div><div class="poem-stanza">Waaye Mbàkke noo gi lay dagaan Yawmal Qiyaam<br>Xéewal yu doy, na nga nu may jàmm ak salaam</div><div class="poem-stanza">Mbooleem murid yi yeen ñi sopp Tuubaa<br>Nan book ñaan buur Yàlla may nu yool ba</div><div class="poem-stanza">Aamiina buur Yàlla defal nu liimaan<br>Lislaama wa liḥsaana tàbbal nu Jinaan</div><div class="poem-stanza">Bindéef yi yeen ñaan leen te ñaanal Mustafaa<br>Aw yiw di dotti waame fàwwu ngir Tafaa</div><div class="poem-stanza">Yàlla na ko Yàlla fal lu raw palam ga<br>Def nu ay gaayaam nu seere pal ga</div><div class="poem-stanza">Na nga nu boole taas ci barkeb Mustafaa<br>Dëkkal nu Jannatan Nahiim saxal nu fa</div><div class="poem-stanza">Aamiina aamiina nee leen aamiina<br>Moo jara ñaan ngir mooy boroom lamiina</div><div class="poem-stanza">Ṣalli wa sallim sarmadaa alan nabī<br>Fil aali wa ṣahbi te jéggal xarnu bi</div></div></div></div></div>
+    </main>
+
+    <a href="https://murid-quiz.web.app/" target="_blank" rel="noopener" class="partner-banner">
+        <img class="partner-banner-icon" src="/assets/logo_murid.jpeg" alt="Murid Mind">
+        <span class="partner-banner-text">
+            <strong>Murid Mind</strong> — Testez vos connaissances sur le Mouridisme, une application ludique sur la vie et les enseignements de Cheikh Ahmadou Bamba MBACKÉ.
+        </span>
+        <span class="partner-banner-cta">Découvrir →</span>
+    </a>
+
+    <footer>
+        <p>&copy; 2026 Wolofal yi. Préservation et Diffusion du Patrimoine.</p>
+    </footer>
+
+    <script src="/content.js?v=18"></script>
+    <script src="/script.js?v=18"></script>
+</body>
+
+</html>

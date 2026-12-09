@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soxna Maymuuna Mbàkke Al Kubra | Wolofal yi</title>
+    <meta name="description" content="Sokhna Maïmouna Mbacké — Fille de Cheikh Ahmadou Bamba, érudite et poétesse éminente du mouridisme.">
+    <link rel="canonical" href="https://wolofalyi.com/kubra">
+    <link rel="icon" type="image/png" sizes="192x192" href="/assets/icons/icon-192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="/assets/icons/icon-512.png">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://wolofalyi.com/kubra">
+    <meta property="og:title" content="Soxna Maymuuna Mbàkke Al Kubra | Wolofal yi">
+    <meta property="og:description" content="Sokhna Maïmouna Mbacké — Fille de Cheikh Ahmadou Bamba, érudite et poétesse éminente du mouridisme.">
+    <meta property="og:image" content="https://wolofalyi.com/assets/may_kubra.jpeg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Soxna Maymuuna Mbàkke Al Kubra | Wolofal yi">
+    <meta name="twitter:description" content="Sokhna Maïmouna Mbacké — Fille de Cheikh Ahmadou Bamba, érudite et poétesse éminente du mouridisme.">
+    <meta name="twitter:image" content="https://wolofalyi.com/assets/may_kubra.jpeg">
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#d4af37">
+    <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Wolofal yi">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Lateef&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/style.css?v=18">
+    <script>
+    // Restaure le chemin propre demande avant redirection par 404.html (GitHub
+    // Pages n'a pas de reecriture serveur), avant que le routeur ne s'initialise.
+    (function () {
+        var redirect = sessionStorage.getItem('spa-redirect-path');
+        if (redirect) {
+            sessionStorage.removeItem('spa-redirect-path');
+            history.replaceState(null, '', redirect);
+        }
+    })();
+    </script>
+<script type="application/ld+json" id="structured-data">{"@context": "https://schema.org", "@type": "Person", "name": "Soxna Maymuuna Mbàkke Al Kubra", "description": "Fille de Cheikh Ahmadou Bamba, érudite et poétesse éminente du mouridisme.", "url": "https://wolofalyi.com/kubra", "alternateName": "Sokhna Maïmouna Mbacké", "image": "https://wolofalyi.com/assets/may_kubra.jpeg"}</script>
+</head>
+
+<body>
+    <nav class="navbar">
+        <a class="logo" href="/" onclick="app.navigate('home'); return false;"><img src="/assets/logo_wolofal.png?v=1" alt="Wolofal yi"></a>
+        <div class="nav-links">
+            <div class="search-container">
+                <label for="searchInput" class="sr-only">Rechercher un poème ou un auteur</label>
+                <input type="text" id="searchInput" placeholder="Rechercher..." class="search-bar" oninput="app.handleSearch(event)">
+                <button id="clearSearchBtn" class="clear-search-btn" onclick="app.clearSearch()" style="display: none;">&times;</button>
+            </div>
+            <a href="/" onclick="app.navigate('home'); return false;">Accueil</a>
+            <a href="/themes" onclick="app.navigate('themes'); return false;">Thèmes</a>
+            <a href="/manuscrits" onclick="app.navigate('manuscripts'); return false;">Manuscrits</a>
+            <a href="/videos" onclick="app.navigate('videos'); return false;" class="nav-youtube-link" style="display: inline-flex; align-items: center; gap: 0.25rem;">
+                <svg class="nav-youtube-icon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" style="color: #ff0000; transition: transform 0.3s;"><path d="M23.498 6.163a3.003 3.003 0 0 0-2.11-2.11C19.518 3.545 12 3.545 12 3.545s-7.518 0-9.388.508a3.003 3.003 0 0 0-2.11 2.11C0 8.033 0 12 0 12s0 3.967.502 5.837a3.003 3.003 0 0 0 2.11 2.11c1.87.508 9.388.508 9.388.508s7.518 0 9.388-.508a3.003 3.003 0 0 0 2.11-2.11C24 15.967 24 12 24 12s0-3.967-.502-5.837zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                Vidéos
+            </a>
+            <a href="/apropos" onclick="app.navigate('about'); return false;">À propos</a>
+            <button class="theme-btn dice-btn" onclick="app.randomPoem()" title="Poème au hasard" aria-label="Poème au hasard">🎲</button>
+            <button id="themeToggle" class="theme-btn" onclick="app.toggleTheme()">🌙</button>
+        </div>
+    </nav>
+
+    <main id="app">
+        <div class="author-view" data-prerendered="author"><div class="author-header"><div class="author-info"><h1>Soxna Maymuuna Mbàkke Al Kubra</h1><div class="author-bio">Sokhna Maïmounatou Mbacké Al Koubra (1908–1999), également connue sous le nom de Sokhna Maï Kabîr, est la fille aînée de Cheikh Ahmadou Bamba et de Sokhna Aminata Kanny Bousso. Née à Thiéyène Djolof pendant l&#x27;exil de son père, elle a reçu une éducation spirituelle et théologique de premier plan, mémorisant le Saint Coran auprès de Serigne Dame Abdou Rahmane Lô à Ndame.<br><br>Érudite et poétesse de haut niveau, elle a composé d&#x27;admirables poèmes de dévotion en arabe ainsi qu&#x27;en langue wolof (Wolofal). Elle est reconnue au sein de la communauté pour sa rigueur intellectuelle, sa piété exemplaire et son attachement indéfectible au Livre Saint et aux enseignements du fondateur du mouridisme.</div></div></div><div class="poems-list"><h2>Œuvres Disponibles</h2><div class="poems-grid"><a class="poem-item" href="/kubra/marsiya-soxna-xadi-mb%C3%A0kke"><span class="poem-title">Marsiya Soxna Xadi Mbàkke</span><span class="poem-excerpt">Bismil ilaahi ma def tay ay bëyit si mbirum - Bintul Xaddimi rasuululaahi moo waare</span></a><a class="poem-item" href="/kubra/marsiyya-soxna-joob-mb%C3%A0kke"><span class="poem-title">Marsiyya Soxna Joob Mbàkke</span><span class="poem-excerpt">Ma ñëw fi def marsiyab koo xamni kii gisumab - Kemam si rakk yi ak magg yi ak ñi di maasam</span></a><a class="poem-item" href="/kubra/maymuunatul-bintul-xadiim"><span class="poem-title">Maymuunatul bintul Xadiim</span><span class="poem-excerpt">Maymuunatul bintul Xadiim - War na la foo toll di jéem</span></a><a class="poem-item" href="/kubra/ramadaan"><span class="poem-title">Ramadaan</span><span class="poem-excerpt">Un poème sur le mois béni de Ramadan composé par Sokhna Maymuuna Mbacké Al Kubra.</span></a><a class="poem-item" href="/kubra/siyaare-naawel-ak-poroxaan"><span class="poem-title">Siyaare Naawel ak Poroxaan</span><span class="poem-excerpt">Alhamdu wa shukru mahal lilaahi - Alal Xadiimi wa Rasuulilaahi</span></a><a class="poem-item" href="/kubra/siyaare-naawel-ak-poroxaan-bis"><span class="poem-title">Siyaare Naawel ak Poroxaan bis</span><span class="poem-excerpt">Bismil ilaahi noo ngi santaat Yàlla - Cant gu rëy goo xamni am na yilla</span></a><a class="poem-item" href="/kubra/tawfeex"><span class="poem-title">Tawfeex</span><span class="poem-excerpt">Sëriñ bi yaa ma taxa jug - Su ma tëdee nga di ma rog</span></a><a class="poem-item" href="/kubra/weeru-g%C3%A0mmu"><span class="poem-title">Weeru Gàmmu</span><span class="poem-excerpt">Bismil ilaahi waxal alhamdulilaahi - Fi shahri mawlidihil muhtaari Yallaahu</span></a><a class="poem-item" href="/kubra/weeru-g%C3%A0mmu-bis"><span class="poem-title">Weeru Gàmmu bis</span><span class="poem-excerpt">Bismil ilaahi ma way man weeru gàmmu wi ndax - Sëriñ bi dàbbali saab ñag sëkk të ruurma</span></a><a class="poem-item" href="/kubra/weeru-koor-ak-s%C3%ABri%C3%B1-tuuba"><span class="poem-title">Weeru koor ak Sëriñ Tuuba</span><span class="poem-excerpt">Bismil ilaahi ci barkep Seexuna mi nu gën - Tey Xaadimal Mustafal Muxtaari xeetali nu</span></a></div></div></div>
+    </main>
+
+    <a href="https://murid-quiz.web.app/" target="_blank" rel="noopener" class="partner-banner">
+        <img class="partner-banner-icon" src="/assets/logo_murid.jpeg" alt="Murid Mind">
+        <span class="partner-banner-text">
+            <strong>Murid Mind</strong> — Testez vos connaissances sur le Mouridisme, une application ludique sur la vie et les enseignements de Cheikh Ahmadou Bamba MBACKÉ.
+        </span>
+        <span class="partner-banner-cta">Découvrir →</span>
+    </a>
+
+    <footer>
+        <p>&copy; 2026 Wolofal yi. Préservation et Diffusion du Patrimoine.</p>
+    </footer>
+
+    <script src="/content.js?v=18"></script>
+    <script src="/script.js?v=18"></script>
+</body>
+
+</html>

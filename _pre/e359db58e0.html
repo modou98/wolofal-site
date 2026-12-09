@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lu dul ni ñokket - par Sëriñ Mbay Jaxate | Wolofal yi</title>
+    <meta name="description" content="Lu dul ni ñokket Rekk ni waqet">
+    <link rel="canonical" href="https://wolofalyi.com/serigne-mbaye-diakhate/lu-dul-ni-%C3%B1okket">
+    <link rel="icon" type="image/png" sizes="192x192" href="/assets/icons/icon-192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="/assets/icons/icon-512.png">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://wolofalyi.com/serigne-mbaye-diakhate/lu-dul-ni-%C3%B1okket">
+    <meta property="og:title" content="Lu dul ni ñokket - par Sëriñ Mbay Jaxate | Wolofal yi">
+    <meta property="og:description" content="Lu dul ni ñokket Rekk ni waqet">
+    <meta property="og:image" content="https://wolofalyi.com/assets/mbaye_diakhate_v3.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Lu dul ni ñokket - par Sëriñ Mbay Jaxate | Wolofal yi">
+    <meta name="twitter:description" content="Lu dul ni ñokket Rekk ni waqet">
+    <meta name="twitter:image" content="https://wolofalyi.com/assets/mbaye_diakhate_v3.png">
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#d4af37">
+    <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Wolofal yi">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Lateef&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/style.css?v=18">
+    <script>
+    // Restaure le chemin propre demande avant redirection par 404.html (GitHub
+    // Pages n'a pas de reecriture serveur), avant que le routeur ne s'initialise.
+    (function () {
+        var redirect = sessionStorage.getItem('spa-redirect-path');
+        if (redirect) {
+            sessionStorage.removeItem('spa-redirect-path');
+            history.replaceState(null, '', redirect);
+        }
+    })();
+    </script>
+<script type="application/ld+json" id="structured-data">{"@context": "https://schema.org", "@type": "CreativeWork", "name": "Lu dul ni ñokket", "genre": "Poem", "inLanguage": "wo", "description": "Lu dul ni ñokket Rekk ni waqet", "url": "https://wolofalyi.com/serigne-mbaye-diakhate/lu-dul-ni-%C3%B1okket", "author": {"@type": "Person", "name": "Sëriñ Mbay Jaxate", "url": "https://wolofalyi.com/serigne-mbaye-diakhate"}, "isPartOf": {"@type": "WebSite", "name": "Wolofal yi", "url": "https://wolofalyi.com/"}}</script>
+</head>
+
+<body>
+    <nav class="navbar">
+        <a class="logo" href="/" onclick="app.navigate('home'); return false;"><img src="/assets/logo_wolofal.png?v=1" alt="Wolofal yi"></a>
+        <div class="nav-links">
+            <div class="search-container">
+                <label for="searchInput" class="sr-only">Rechercher un poème ou un auteur</label>
+                <input type="text" id="searchInput" placeholder="Rechercher..." class="search-bar" oninput="app.handleSearch(event)">
+                <button id="clearSearchBtn" class="clear-search-btn" onclick="app.clearSearch()" style="display: none;">&times;</button>
+            </div>
+            <a href="/" onclick="app.navigate('home'); return false;">Accueil</a>
+            <a href="/themes" onclick="app.navigate('themes'); return false;">Thèmes</a>
+            <a href="/manuscrits" onclick="app.navigate('manuscripts'); return false;">Manuscrits</a>
+            <a href="/videos" onclick="app.navigate('videos'); return false;" class="nav-youtube-link" style="display: inline-flex; align-items: center; gap: 0.25rem;">
+                <svg class="nav-youtube-icon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" style="color: #ff0000; transition: transform 0.3s;"><path d="M23.498 6.163a3.003 3.003 0 0 0-2.11-2.11C19.518 3.545 12 3.545 12 3.545s-7.518 0-9.388.508a3.003 3.003 0 0 0-2.11 2.11C0 8.033 0 12 0 12s0 3.967.502 5.837a3.003 3.003 0 0 0 2.11 2.11c1.87.508 9.388.508 9.388.508s7.518 0 9.388-.508a3.003 3.003 0 0 0 2.11-2.11C24 15.967 24 12 24 12s0-3.967-.502-5.837zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                Vidéos
+            </a>
+            <a href="/apropos" onclick="app.navigate('about'); return false;">À propos</a>
+            <button class="theme-btn dice-btn" onclick="app.randomPoem()" title="Poème au hasard" aria-label="Poème au hasard">🎲</button>
+            <button id="themeToggle" class="theme-btn" onclick="app.toggleTheme()">🌙</button>
+        </div>
+    </nav>
+
+    <main id="app">
+        <div class="reader-view" data-prerendered="poem" data-poem-id="lu_dul_ni_ñokket" style="max-width: 1200px;"><div class="archive-container"><div class="archive-metadata-pane"><div class="reader-header"><h1 class="reader-title">Lu dul ni ñokket</h1><div class="reader-author">par <a href="/serigne-mbaye-diakhate">Sëriñ Mbay Jaxate</a></div></div></div><div class="archive-text-pane"><div class="poem-content"><div class="poem-stanza">Lu dul ni ñokket<br>Rekk ni waqet<br>Dabi ngëram kat<br>Gaa yi du mbir kat</div><div class="poem-stanza">Dee gi du jekki<br>Day xëy di songe<br>Di gont songe<br>Te ku ko gis rët</div><div class="poem-stanza">Du diñe mukk<br>Du fande mukk<br>Du ñàkk lekk<br>Tey xëy di gis nit</div><div class="poem-stanza">Farlu gu nekk<br>War na ku nekk<br>Ngir nit ku nekk<br>Dee gaa ngi koy-wut</div><div class="poem-stanza">Ndaw ñaa ngi koy daw<br>Mag ñaa ngi koy daw<br>Ku nee ngi koy daw<br>Te ñépp lay jot</div><div class="poem-stanza">Ku mu jotul tey<br>Jot la bu dul tey<br>Nelawatoo kay<br>Bul gëmm say bët</div><div class="poem-stanza">Dégg nga li daa xew<br>Te gis lilee xew<br>Xam li fasoo xew<br>Gaawal fexee set</div><div class="poem-stanza">Dee fab na say maam<br>Fab maami say maam<br>Ba amatoo maam<br>Dana la fab yit</div><div class="poem-stanza">Dee ken la dul ba<br>Donte dafay ba<br>Yonen ba lay ba<br>Kay ngën ji aw nit</div><div class="poem-stanza">Dee daw ko dum xel<br>Muslu ko dom xel<br>Fàww mu teeral<br>Gaalam fi sag wet</div><div class="poem-stanza">Fexeela am yaw<br>Ngëram ak uw yiiw<br>Te ba fen ak jëw<br>Fab sa bakkan not</div><div class="poem-stanza">Dangaa fasoo dem<br>Te ku fasoo dem<br>War na balaa dem<br>Yóbbalam mat</div><div class="poem-stanza">Yokkal sa itte<br>Yokk gu metti<br>Tey daw werente<br>Fàww ak barig jot</div><div class="poem-stanza">Moyul barig jot<br>Ngir ku barig jot<br>Kenn la dul jot<br>Te ñépp a koy jot</div><div class="poem-stanza">Ku bari ag jot<br>Foo ko gis ak bët<br>Nanga ni téppét<br>Séytaane saa kat</div><div class="poem-stanza">Bu ko dawey xél<br>Dawe ko am xel<br>Ngir koo dawey xél<br>Mu sànni law yat</div><div class="poem-stanza">Ku bari am xel<br>Day dawe am xel<br>Nde du dawey xél<br>Lii laa la wax kat</div></div></div></div></div>
+    </main>
+
+    <a href="https://murid-quiz.web.app/" target="_blank" rel="noopener" class="partner-banner">
+        <img class="partner-banner-icon" src="/assets/logo_murid.jpeg" alt="Murid Mind">
+        <span class="partner-banner-text">
+            <strong>Murid Mind</strong> — Testez vos connaissances sur le Mouridisme, une application ludique sur la vie et les enseignements de Cheikh Ahmadou Bamba MBACKÉ.
+        </span>
+        <span class="partner-banner-cta">Découvrir →</span>
+    </a>
+
+    <footer>
+        <p>&copy; 2026 Wolofal yi. Préservation et Diffusion du Patrimoine.</p>
+    </footer>
+
+    <script src="/content.js?v=18"></script>
+    <script src="/script.js?v=18"></script>
+</body>
+
+</html>

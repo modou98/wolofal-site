@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yaa gën luñuy bëgg - par Sëriñ Mbay Jaxate | Wolofal yi</title>
+    <meta name="description" content="Yaa gën luñuy bëgg aka wut - Yaa gën luñuy dox di mbébét">
+    <link rel="canonical" href="https://wolofalyi.com/serigne-mbaye-diakhate/yaa-g%C3%ABn-lu%C3%B1uy-b%C3%ABgg">
+    <link rel="icon" type="image/png" sizes="192x192" href="/assets/icons/icon-192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="/assets/icons/icon-512.png">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://wolofalyi.com/serigne-mbaye-diakhate/yaa-g%C3%ABn-lu%C3%B1uy-b%C3%ABgg">
+    <meta property="og:title" content="Yaa gën luñuy bëgg - par Sëriñ Mbay Jaxate | Wolofal yi">
+    <meta property="og:description" content="Yaa gën luñuy bëgg aka wut - Yaa gën luñuy dox di mbébét">
+    <meta property="og:image" content="https://wolofalyi.com/assets/mbaye_diakhate_v3.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Yaa gën luñuy bëgg - par Sëriñ Mbay Jaxate | Wolofal yi">
+    <meta name="twitter:description" content="Yaa gën luñuy bëgg aka wut - Yaa gën luñuy dox di mbébét">
+    <meta name="twitter:image" content="https://wolofalyi.com/assets/mbaye_diakhate_v3.png">
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#d4af37">
+    <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Wolofal yi">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Lateef&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/style.css?v=18">
+    <script>
+    // Restaure le chemin propre demande avant redirection par 404.html (GitHub
+    // Pages n'a pas de reecriture serveur), avant que le routeur ne s'initialise.
+    (function () {
+        var redirect = sessionStorage.getItem('spa-redirect-path');
+        if (redirect) {
+            sessionStorage.removeItem('spa-redirect-path');
+            history.replaceState(null, '', redirect);
+        }
+    })();
+    </script>
+<script type="application/ld+json" id="structured-data">{"@context": "https://schema.org", "@type": "CreativeWork", "name": "Yaa gën luñuy bëgg", "genre": "Poem", "inLanguage": "wo", "description": "Yaa gën luñuy bëgg aka wut - Yaa gën luñuy dox di mbébét", "url": "https://wolofalyi.com/serigne-mbaye-diakhate/yaa-g%C3%ABn-lu%C3%B1uy-b%C3%ABgg", "author": {"@type": "Person", "name": "Sëriñ Mbay Jaxate", "url": "https://wolofalyi.com/serigne-mbaye-diakhate"}, "isPartOf": {"@type": "WebSite", "name": "Wolofal yi", "url": "https://wolofalyi.com/"}}</script>
+</head>
+
+<body>
+    <nav class="navbar">
+        <a class="logo" href="/" onclick="app.navigate('home'); return false;"><img src="/assets/logo_wolofal.png?v=1" alt="Wolofal yi"></a>
+        <div class="nav-links">
+            <div class="search-container">
+                <label for="searchInput" class="sr-only">Rechercher un poème ou un auteur</label>
+                <input type="text" id="searchInput" placeholder="Rechercher..." class="search-bar" oninput="app.handleSearch(event)">
+                <button id="clearSearchBtn" class="clear-search-btn" onclick="app.clearSearch()" style="display: none;">&times;</button>
+            </div>
+            <a href="/" onclick="app.navigate('home'); return false;">Accueil</a>
+            <a href="/themes" onclick="app.navigate('themes'); return false;">Thèmes</a>
+            <a href="/manuscrits" onclick="app.navigate('manuscripts'); return false;">Manuscrits</a>
+            <a href="/videos" onclick="app.navigate('videos'); return false;" class="nav-youtube-link" style="display: inline-flex; align-items: center; gap: 0.25rem;">
+                <svg class="nav-youtube-icon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" style="color: #ff0000; transition: transform 0.3s;"><path d="M23.498 6.163a3.003 3.003 0 0 0-2.11-2.11C19.518 3.545 12 3.545 12 3.545s-7.518 0-9.388.508a3.003 3.003 0 0 0-2.11 2.11C0 8.033 0 12 0 12s0 3.967.502 5.837a3.003 3.003 0 0 0 2.11 2.11c1.87.508 9.388.508 9.388.508s7.518 0 9.388-.508a3.003 3.003 0 0 0 2.11-2.11C24 15.967 24 12 24 12s0-3.967-.502-5.837zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                Vidéos
+            </a>
+            <a href="/apropos" onclick="app.navigate('about'); return false;">À propos</a>
+            <button class="theme-btn dice-btn" onclick="app.randomPoem()" title="Poème au hasard" aria-label="Poème au hasard">🎲</button>
+            <button id="themeToggle" class="theme-btn" onclick="app.toggleTheme()">🌙</button>
+        </div>
+    </nav>
+
+    <main id="app">
+        <div class="reader-view" data-prerendered="poem" data-poem-id="yaa_gën_luñuy_bëgg" style="max-width: 1200px;"><div class="archive-container"><div class="archive-metadata-pane"><div class="reader-header"><h1 class="reader-title">Yaa gën luñuy bëgg</h1><div class="reader-author">par <a href="/serigne-mbaye-diakhate">Sëriñ Mbay Jaxate</a></div></div></div><div class="archive-text-pane"><div class="poem-content"><div class="poem-stanza">Yaa gën luñuy bëgg aka wut<br>Yaa gën luñuy dox di mbébét<br>Yaa mat a bëgg mata wut<br>Yaw kula am falu di buur</div><div class="poem-stanza">Juge nga yaw fàww fi suuf<br>Doo dellu yaw mukku fi suuf<br>Safe nga doo sàppee’ka soof<br>Ñam nga yaw wudul nëb aka xuur</div><div class="poem-stanza">Sant nga yaw ta santlu,<br>Sopp nga yit ta sopplu<br>Topp nga yit ta topp lu,<br>Yaaram bi jëf nga jëfi góor</div><div class="poem-stanza">Yaa mëna sës rëkk ci buur<br>Yaa mëna saytu gaayu buur<br>Bégal nga buur ak gaayu buur<br>Ñépp a ngi bég ci yaw bu wóor</div><div class="poem-stanza">Naka ma xamni du ma góor<br>Ta yër ba xamni yaa di góor<br>Laa ñëw ta naa jaajëfe góor<br>Saw des a tax nit ñépp suur</div><div class="poem-stanza">Man duma lëf duma dara<br>Ta kenn du lëf kenn du dara<br>Yaw yaa di lëf yaa di dara<br>Làq nu ñun bu nu nu dóor</div><div class="poem-stanza">Tay ak ëllëg bu ñu nu dóor<br>Suñu kokit bu ñu ko dóor<br>Ta kokam it bu ñu ko dóor<br>Ñoo ngi fi yaw di safi liir</div><div class="poem-stanza">Tay ak ëllëg bu ñu nu daan<br>Suñu kokit bu ñu ko daan<br>Ta kokam it bu ñu ko daan<br>Bu ñu gis uw laq aku guur</div><div class="poem-stanza">Na nga nu def ci sa jiba<br>Ci darajay Yonent ba<br>Fegal nu mépp musiba<br>Ta may nu mbég mu ñépp ŋóor</div><div class="poem-stanza">Yonen ba def na la jiba<br>Na nga nu def fàww jiba<br>Ta bu nu wacc, bu nu ba<br>Def nu ku jub ku bari muur</div><div class="poem-stanza">Na nga nu def jibay ngëram<br>Guy fees a fees aki ngëram<br>Tay fees aki fees aki dëram<br>Fàww ta def nu waayi buur</div></div></div></div></div>
+    </main>
+
+    <a href="https://murid-quiz.web.app/" target="_blank" rel="noopener" class="partner-banner">
+        <img class="partner-banner-icon" src="/assets/logo_murid.jpeg" alt="Murid Mind">
+        <span class="partner-banner-text">
+            <strong>Murid Mind</strong> — Testez vos connaissances sur le Mouridisme, une application ludique sur la vie et les enseignements de Cheikh Ahmadou Bamba MBACKÉ.
+        </span>
+        <span class="partner-banner-cta">Découvrir →</span>
+    </a>
+
+    <footer>
+        <p>&copy; 2026 Wolofal yi. Préservation et Diffusion du Patrimoine.</p>
+    </footer>
+
+    <script src="/content.js?v=18"></script>
+    <script src="/script.js?v=18"></script>
+</body>
+
+</html>

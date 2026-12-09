@@ -150,7 +150,49 @@ def update_poem_metadata(filepath, themes, audio, manuscript=None):
     with open(filepath, 'w', encoding='utf-8') as f:
         f.write(new_header + "\n---\n" + body.strip() + "\n")
 
+_REDIRECT_CACHE = {'mtime': None, 'rules': {}}
+
+def load_redirect_rules():
+    """Regles de rewrite 200 non-wildcard de _redirects (comme Netlify) : chemin -> fichier.
+    Relu seulement si _redirects change (build_data.py le regenere)."""
+    try:
+        mtime = os.path.getmtime('_redirects')
+    except OSError:
+        return {}
+    if _REDIRECT_CACHE['mtime'] != mtime:
+        rules = {}
+        with open('_redirects', 'r', encoding='utf-8') as f:
+            for line in f:
+                parts = line.split()
+                if len(parts) >= 3 and not line.lstrip().startswith('#') and parts[2] == '200' and '*' not in parts[0]:
+                    rules[parts[0]] = parts[1]
+                    rules[urllib.parse.unquote(parts[0])] = parts[1]
+        _REDIRECT_CACHE.update(mtime=mtime, rules=rules)
+    return _REDIRECT_CACHE['rules']
+
 class CustomHandler(http.server.SimpleHTTPRequestHandler):
+    def _apply_rewrites(self):
+        """Reproduit en local le comportement de Netlify : pages pre-rendues (_pre/) a
+        l'URL propre, puis repli sur index.html pour les chemins sans extension (SPA)."""
+        parts = urllib.parse.urlsplit(self.path)
+        path = parts.path
+        if path == '/' or path.startswith('/api/') or '.' in os.path.basename(path):
+            return
+        rules = load_redirect_rules()
+        target = rules.get(path) or rules.get(urllib.parse.unquote(path)) or rules.get(path.rstrip('/'))
+        if not target and not os.path.isdir('.' + urllib.parse.unquote(path)):
+            target = '/index.html'
+        if target:
+            self.path = target + (('?' + parts.query) if parts.query else '')
+
+    def do_GET(self):
+        self._apply_rewrites()
+        super().do_GET()
+
+    def do_HEAD(self):
+        self._apply_rewrites()
+        super().do_HEAD()
+
     def end_headers(self):
         # Les médias (images, PDF, MP3) changent rarement : on laisse le
         # navigateur les garder un jour. Le reste (HTML/JS/JSON) reste
