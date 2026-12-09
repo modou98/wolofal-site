@@ -1135,7 +1135,8 @@ body, .navbar, .author-card, .poem-content, .archive-metadata-pane, .ctrl-btn, .
     .reveal-ready.in { animation: none; }
 }
 
-.authors-grid + .reveal, .authors-grid ~ #home-videos { margin-top: 2.5rem; }
+.authors-grid ~ #home-videos { margin-top: 2.5rem; }
+.home-intro + .reveal { margin-top: 0.5rem; }
 .home-yt-stats { font-size: 0.85rem; color: var(--text-color); opacity: 0.75; white-space: nowrap; margin-right: 0.25rem; }
 
 .new-poem-card {

@@ -541,11 +541,12 @@ const app = {
                     <a href="/apropos" onclick="app.navigate('about'); return false;">En savoir plus &rarr;</a>
                 </div>
 
+                ${app.homeNewPoemsHtml()}
+
                 <div class="authors-grid">
                     ${authorsHtml || '<p style="text-align:center; grid-column: 1/-1;">Aucun résultat trouvé.</p>'}
                 </div>
 
-                ${app.homeNewPoemsHtml()}
                 <div id="home-videos"></div>
             `;
             app.initReveal(container);
