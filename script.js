@@ -544,8 +544,77 @@ const app = {
                 <div class="authors-grid">
                     ${authorsHtml || '<p style="text-align:center; grid-column: 1/-1;">Aucun résultat trouvé.</p>'}
                 </div>
+
+                ${app.homeNewPoemsHtml()}
+                <div id="home-videos"></div>
             `;
+            app.initReveal(container);
+            app.fillHomeVideos();
         }
+    },
+
+    // Rangée "Derniers poèmes ajoutés" (date d'ajout calculée par build_data.py)
+    homeNewPoemsHtml: () => {
+        const all = [];
+        authorsData.forEach(author => author.poems.forEach(poem => {
+            if (poem.added) all.push({ poem, author });
+        }));
+        // plus récents d'abord ; à date égale, ordre stable inverse de l'import
+        all.sort((a, b) => b.poem.added.localeCompare(a.poem.added));
+        const latest = all.slice(0, 10);
+        if (!latest.length) return '';
+        const fmt = (iso) => new Date(iso + 'T00:00:00').toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
+        const esc = app.videosEsc;
+        const cards = latest.map(({ poem, author }) => `
+            <a class="new-poem-card" href="${app.routeToPath('reader', poem.id)}" onclick="app.navigate('reader', '${poem.id}'); return false;">
+                <span class="new-poem-badge">Nouveau · ${fmt(poem.added)}</span>
+                <span class="new-poem-title">${esc(poem.title)}</span>
+                <span class="new-poem-author">${esc(author.name)}</span>
+                ${poem.excerpt ? `<span class="new-poem-excerpt">${esc(poem.excerpt)}</span>` : ''}
+            </a>`).join('');
+        return `<div class="reveal">${app.videoRow('Derniers poèmes ajoutés', cards)}</div>`;
+    },
+
+    // Rangée "Dernières vidéos" de l'accueil : chargée après l'affichage de la page,
+    // et simplement omise si la chaîne n'est pas joignable.
+    fillHomeVideos: async () => {
+        let data;
+        try {
+            data = await app.loadVideosData();
+        } catch (e) {
+            return;
+        }
+        const slot = document.getElementById('home-videos');
+        if (!slot || !data.videos || !data.videos.length) return;
+        const esc = app.videosEsc;
+        const ch = data.channel || {};
+        const stats = ch.subscribers ? `<span class="home-yt-stats">${esc(ch.subscribers)} abonnés${ch.videoCount ? ` · ${esc(ch.videoCount)} vidéos` : ''}</span>` : '';
+        const links = `${stats}<a class="vrow-all" href="/videos" onclick="app.navigate('videos'); return false;">Toutes les vidéos &rarr;</a>`;
+        slot.innerHTML = `<div class="reveal">${app.videoRow('Dernières vidéos', data.videos.slice(0, 10).map(v => app.videoCard(v)).join(''), links)}</div>`;
+        app.initReveal(slot);
+    },
+
+    // Animation d'apparition au défilement (désactivée si l'utilisateur réduit les animations)
+    initReveal: (root) => {
+        const targets = root.querySelectorAll('.author-card, .reveal');
+        const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (reduce || !('IntersectionObserver' in window)) {
+            targets.forEach(el => el.classList.add('in'));
+            return;
+        }
+        const io = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('in');
+                    io.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.12 });
+        targets.forEach((el, i) => {
+            el.classList.add('reveal-ready');
+            el.style.setProperty('--d', (el.classList.contains('author-card') ? (i % 3) * 90 : 0) + 'ms');
+            io.observe(el);
+        });
     },
 
     // Nombre de poèmes par nom de thème, tous auteurs confondus

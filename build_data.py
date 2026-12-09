@@ -13,9 +13,31 @@ def slugify(text):
     text = re.sub(r'-+', '-', text).strip('-')
     return text or 'poeme'
 
+# Date d'ajout de chaque poeme (premier commit qui a cree le fichier .md),
+# pour la rangee "Derniers poemes ajoutes" de l'accueil. Retourne un dict
+# {chemin relatif avec /: 'AAAA-MM-JJ'} ; vide si git est indisponible.
+def poem_added_dates():
+    import subprocess
+    try:
+        out = subprocess.run(
+            ['git', '-c', 'core.quotepath=off', 'log', '--diff-filter=A', '--no-renames',
+             '--format=@%ad', '--date=short', '--name-only', '--', 'data/poemes'],
+            capture_output=True, text=True, encoding='utf-8', check=True).stdout
+    except Exception:
+        return {}
+    dates, current = {}, None
+    for line in out.splitlines():
+        line = line.strip()
+        if line.startswith('@'):
+            current = line[1:]
+        elif line.endswith('.md') and current:
+            dates[line] = current  # le log va du plus recent au plus ancien : le dernier gagne
+    return dates
+
 def build():
     print("Construction de content.js...")
-    
+    added_dates = poem_added_dates()
+
     # 1. Lire les auteurs
     with open('data/auteurs.json', 'r', encoding='utf-8') as f:
         authors = json.load(f)
@@ -79,7 +101,10 @@ def build():
                 poem_data = {
                     "id": poem_id
                 }
-                
+                added = added_dates.get(filepath.replace(os.sep, '/'))
+                if added:
+                    poem_data['added'] = added
+
                 for line in header.split('\n'):
                     if ':' in line:
                         key, val = line.split(':', 1)

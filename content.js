@@ -11,6 +11,7 @@ window.authorsData = [
         "poems": [
             {
                 "id": "jazboul_majzoob",
+                "added": "2026-07-09",
                 "title": "Jazboul Majzoob",
                 "excerpt": "Al xamdu lil-laahi, kimay - Xamal bu wér, ta dima may",
                 "stanzaSize": 4,
@@ -21,6 +22,7 @@ window.authorsData = [
             },
             {
                 "id": "yaaram_bi_naam_faal",
+                "added": "2026-07-10",
                 "title": "YAARAM BI NAAM FAAL",
                 "excerpt": "Seex Ibra moom raw na ag maasam te deefu ko jot",
                 "themes": [
@@ -42,6 +44,7 @@ window.authorsData = [
         "poems": [
             {
                 "id": "3_bu_tawhiid_defoon_aw_naaru_gòor",
+                "added": "2026-07-09",
                 "title": "Bu tawhiid defoon aw naaru gòor",
                 "excerpt": "Bu tawhiid defoon aw naaru gòor gëm di wuddam ba Ragal Yàlla dib ñàddam, nangoo muñ di géttam ba",
                 "themes": [
@@ -51,6 +54,7 @@ window.authorsData = [
             },
             {
                 "id": "askanu_mbakke",
+                "added": "2026-07-09",
                 "title": "Gêram na nu Yàlla",
                 "excerpt": "Poème de gratitude envers Dieu et la lignée de Mbacké, évoquant le parcours spirituel du poète, de l'égarement vers la lumière de Touba.",
                 "audio": null,
@@ -61,6 +65,7 @@ window.authorsData = [
             },
             {
                 "id": "Bawol",
+                "added": "2026-07-09",
                 "title": "Baol",
                 "excerpt": "Un poème valorisant la région du Baol, devenue une capitale spirituelle grâce à la présence sainte de Touba et de Cheikh Ahmadou Bamba.",
                 "audio": null,
@@ -71,6 +76,7 @@ window.authorsData = [
             },
             {
                 "id": "jumaa",
+                "added": "2026-07-09",
                 "title": "Wolofal Jumaa Ji",
                 "excerpt": "Un poème solennel dédié à la construction et à l'importance spirituelle de la grande mosquée, appelant la communauté à s'unir derrière le guide Mustafa.",
                 "themes": [
@@ -80,6 +86,7 @@ window.authorsData = [
             },
             {
                 "id": "ku_dawal_seex",
+                "added": "2026-07-09",
                 "title": "Ku dawal sunu seex",
                 "excerpt": "Un chant d'honneur destiné aux disciples fidèles qui s'investissent sincèrement pour la grandeur de leur guide et le respect des préceptes divins.",
                 "audio": null,
@@ -90,6 +97,7 @@ window.authorsData = [
             },
             {
                 "id": "ligeey",
+                "added": "2026-07-09",
                 "title": "Ligéey",
                 "excerpt": "Une hymne au travail (Ligéey) comme valeur fondamentale du Mouridisme, source de dignité, de réussite et d'accomplissement des recommandations.",
                 "audio": null,
@@ -100,6 +108,7 @@ window.authorsData = [
             },
             {
                 "id": "maggal_gu_njekk_gi",
+                "added": "2026-07-21",
                 "title": "Wolofalu Màggal gu Njëkk gi",
                 "excerpt": "Bismil ilaah nu doora tambale wax, Na nga nu aar musël nu may nu ak sax",
                 "themes": [
@@ -110,6 +119,7 @@ window.authorsData = [
             },
             {
                 "id": "murit_taqoo",
+                "added": "2026-07-09",
                 "title": "Murit deel taqoo",
                 "excerpt": "Une explication sémantique et spirituelle des concepts de Muriit, Mariit et Muraat, définissant les qualités d'un véritable chercheur de Dieu.",
                 "audio": null,
@@ -120,6 +130,7 @@ window.authorsData = [
             },
             {
                 "id": "mustafaa",
+                "added": "2026-07-09",
                 "title": "Seex Mustafaa",
                 "excerpt": "Hommage vibrant à la générosité de Cheikh Moustapha, soulignant sa fidélité aux valeurs d'hospitalité (Berndé) héritées de son père.",
                 "audio": null,
@@ -130,6 +141,7 @@ window.authorsData = [
             },
             {
                 "id": "njamme",
+                "added": "2026-07-09",
                 "title": "Njàmme Gòor nga jaajëfe waay",
                 "excerpt": "Un long poème panégyrique célébrant les hauts faits de Serigne Moustapha Mbacké, la grandeur de son lignage et l'accomplissement des projets de son père.",
                 "audio": null,
@@ -140,6 +152,7 @@ window.authorsData = [
             },
             {
                 "id": "santaane",
+                "added": "2026-07-09",
                 "title": "Bismilaahi Kayre santaane",
                 "excerpt": "Un recueil de recommandations spirituelles et de sagesse exhortant les Mourides à la droiture, au souvenir d'Allah (Sikkar) et à la vigilance face aux tentations.",
                 "audio": null,
@@ -150,6 +163,7 @@ window.authorsData = [
             },
             {
                 "id": "xarit",
+                "added": "2026-07-09",
                 "title": "Xarit",
                 "excerpt": "Une méditation poétique sur la nature des relations humaines, de l'amitié sincère et de la nécessité de se préserver des calomnies et des médisances.",
                 "audio": null,
@@ -160,6 +174,7 @@ window.authorsData = [
             },
             {
                 "id": "xawsu_bind",
+                "added": "2026-07-09",
                 "title": "Ku Xawsuy bindug baaxam",
                 "excerpt": "Un témoignage poétique de l'auteur affirmant sa relation avec le guide spirituel (Xawsu) et la bénédiction reçue à travers ses écrits.",
                 "themes": [
@@ -181,6 +196,7 @@ window.authorsData = [
         "poems": [
             {
                 "id": "Alhamdulilaahi",
+                "added": "2026-07-09",
                 "title": "Alhamdulilaahi",
                 "excerpt": "Une litanie rythmée de louanges universelles (Tahmid), rendant grâce à Dieu pour les bienfaits de l'Islam, de la foi et du calife Khadimou Rassoul.",
                 "audio": [
@@ -212,6 +228,7 @@ window.authorsData = [
             },
             {
                 "id": "alhamdulilllaahi_rabbil_haalamina_ma_jug",
+                "added": "2026-07-09",
                 "title": "Alhamdulilllaahi rabbil haalamina ma jug",
                 "excerpt": "Alhamdulilllaahi rabbil haalamina ma jug - Man santfeeti Sëriñ bii may teral ta du ba",
                 "stanzaSize": 3,
@@ -222,6 +239,7 @@ window.authorsData = [
             },
             {
                 "id": "alhamdullillaahi_yaw_yaa_gën_alal_gën_u_nit",
+                "added": "2026-07-09",
                 "title": "Alhamdullillaahi yaw yaa gën alal gën u nit",
                 "excerpt": "Alhamdullillaahi yaw yaa gën alal gën u nit - Yaa gën bakkan gën barab, kuy jug fi yaw fu mu jëm ?",
                 "stanzaSize": 3,
@@ -232,6 +250,7 @@ window.authorsData = [
             },
             {
                 "id": "am_leen_a_am_gëm",
+                "added": "2026-07-09",
                 "title": "Am leen a am gëm",
                 "excerpt": "Am leen a am gëm dollikooti’g wóolu it - Bu nu lor jege it téggi wéy doxtil fi nun",
                 "themes": [
@@ -241,6 +260,7 @@ window.authorsData = [
             },
             {
                 "id": "and_ak_lu_bon_gën_a_bon",
+                "added": "2026-07-09",
                 "title": "And ak lu bon gën a bon",
                 "excerpt": "And ak lu bon gën a bon ànd ak ku bon gën a bon - Day lakk nit di ko teg gàcceeku ay aku tiis",
                 "themes": [
@@ -250,6 +270,7 @@ window.authorsData = [
             },
             {
                 "id": "asan",
+                "added": "2026-07-09",
                 "title": "Rikk Asan lu man a xew",
                 "excerpt": "Ce poème met en avant l'importance primordiale de l'éducation spirituelle, du respect et de la discipline morale (ab yar) par rapport aux richesses matérielles.",
                 "audio": {
@@ -263,6 +284,7 @@ window.authorsData = [
             },
             {
                 "id": "at_mile_wéy_yal_na_wéy_ak",
+                "added": "2026-07-09",
                 "title": "At mile wéy yal na wéy ak",
                 "excerpt": "At mile wéy yal na wéy ak - Suñuy tawat tay ak ëllëg",
                 "stanzaSize": 4,
@@ -273,6 +295,7 @@ window.authorsData = [
             },
             {
                 "id": "aw_gaaya_ngi_ci_suñu_suuf",
+                "added": "2026-07-09",
                 "title": "Aw gaaya ngi ci suñu suuf",
                 "excerpt": "Aw gaaya ngi ci suñu suuf - Nun ñoongi nii ci sa suuf",
                 "stanzaSize": 4,
@@ -283,6 +306,7 @@ window.authorsData = [
             },
             {
                 "id": "añ_yaa_ngi_sas_yaa_ngi_kuy_wut_añ_ta_waccu_sasam",
+                "added": "2026-07-09",
                 "title": "Añ yaa ngi sas yaa ngi kuy wut añ ta waccu sasam",
                 "excerpt": "Añ yaa ngi sas yaa ngi kuy wut añ ta waccu sasam - Du tax mu am ko, ku bëgg ub añ na song sasam",
                 "themes": [
@@ -292,6 +316,7 @@ window.authorsData = [
             },
             {
                 "id": "baaxal_ta_bul_gis_mukk_nit_kuy_bon_di_bon",
+                "added": "2026-07-09",
                 "title": "Baaxal ta bul gis mukk nit kuy bon di bon",
                 "excerpt": "Baaxal ta bul gis mukk nit kuy bon di bon - Bay tax nga naa waajii ma gis amtil ngëram",
                 "stanzaSize": 3,
@@ -302,6 +327,7 @@ window.authorsData = [
             },
             {
                 "id": "bakan_bi_jàpp_ko_yar_ngir_sas_ngonee_su_jubul",
+                "added": "2026-07-09",
                 "title": "Bakan bi jàpp ko yar ngir sas ngonee su jubul",
                 "excerpt": "Bakan bi jàpp ko yar ngir sas ngonee su jubul - Kuy saytu sas ngone boo jàppul ta yar du jubal",
                 "themes": [
@@ -311,6 +337,7 @@ window.authorsData = [
             },
             {
                 "id": "bakan_bi_neena_ma_bis",
+                "added": "2026-07-09",
                 "title": "Bakan bi neena ma bis",
                 "excerpt": "Bakan bi neena ma bis « Moo tee nga tukki te woo - Nit ñépp, kon da nga am aw nit te doyle alal »",
                 "themes": [
@@ -320,6 +347,7 @@ window.authorsData = [
             },
             {
                 "id": "bakan_ye_nu_tee_dem_na_kon_leg_nu_dem",
+                "added": "2026-07-09",
                 "title": "Bakan ye nu tee dem na kon leg nu dem",
                 "excerpt": "Bakan yee nu tee dem nde kon leeg nu dem - Dogontee ki bakan ba tay ñépp dem",
                 "themes": [
@@ -329,6 +357,7 @@ window.authorsData = [
             },
             {
                 "id": "bambaa_takal",
+                "added": "2026-07-09",
                 "title": "Bamba a ma takkalu sallam Mustafaa ne ma cas",
                 "excerpt": "Exaltation de la ferveur mouride à travers la figure du Calife, symbole de la continuité de la grâce et du salut.",
                 "themes": [
@@ -338,6 +367,7 @@ window.authorsData = [
             },
             {
                 "id": "bariy_wax_ak_bariy_nelaw_tageefuko",
+                "added": "2026-07-09",
                 "title": "Bari’y wax ak bari’y nelaw tageefuko",
                 "excerpt": "Bari’y wax ak bari’y nelaw tageefuko - Doo gis kuñ nee faa moo fi gën bari leko",
                 "themes": [
@@ -347,6 +377,7 @@ window.authorsData = [
             },
             {
                 "id": "bastul",
+                "added": "2026-07-09",
                 "title": "Bastul a bon",
                 "excerpt": "Une mise en garde contre l'orgueil (Bastul) et l'insoumission, rappelant que l'humilité est la clé de l'élévation spirituelle.",
                 "audio": {
@@ -360,6 +391,7 @@ window.authorsData = [
             },
             {
                 "id": "ba_naala_ag_mbir_yi_tay_maa_ngi_ci_say_yoxo_man",
+                "added": "2026-07-09",
                 "title": "Ba naala ag mbir yi tay maa ngi ci say yoxo man",
                 "excerpt": "Ba naala ag mbir yi tay maa ngi ci say yoxo man - Yër naa ba xam ni kudul yaw mii mënul ta du mën",
                 "stanzaSize": 3,
@@ -370,6 +402,7 @@ window.authorsData = [
             },
             {
                 "id": "ba_naa_bépp_buntub_sang_ñëw_ci_sa_buntu_bii",
+                "added": "2026-07-09",
                 "title": "Ba naa bépp buntub sang ñëw ci sa buntu bii",
                 "excerpt": "Ba naa bépp buntub sang ñëw ci sa buntu bii - Da naa am li may wut mbaa ma dee ci sa buntu bi",
                 "themes": [
@@ -379,6 +412,7 @@ window.authorsData = [
             },
             {
                 "id": "ba_naa_lépp_maa_ngii_ci_sab_àtte_tay",
+                "added": "2026-07-09",
                 "title": "Ba naa lépp maa ngii ci sab àtte tay",
                 "excerpt": "Ba naa lépp maa ngii ci sab àtte tay - Faxas naa ludul yaw falaŋ naa ko yit",
                 "themes": [
@@ -388,6 +422,7 @@ window.authorsData = [
             },
             {
                 "id": "bis_boo_xëyee_lekk_ba_suur",
+                "added": "2026-07-09",
                 "title": "Bis boo xëyee lekk ba suur",
                 "excerpt": "Bis boo xëyee lekk ba suur - Ba noppi sàng nag sa biir",
                 "stanzaSize": 4,
@@ -398,6 +433,7 @@ window.authorsData = [
             },
             {
                 "id": "bi_yàlla_àttee_nga_def_nag_bunt_yewwula_yaw",
+                "added": "2026-07-09",
                 "title": "Bi Yàlla àttee nga def nag bunt yewwula yaw",
                 "excerpt": "Bi Yàlla àttee nga def nag bunt yewwula yaw - Bul def lu yegsi nga for jël loola kon du rafet",
                 "stanzaSize": 3,
@@ -408,6 +444,7 @@ window.authorsData = [
             },
             {
                 "id": "boo_jaamuwul_yàlla_ngir_jëmmam_ja_jaamu_ko_ngir",
+                "added": "2026-07-09",
                 "title": "Boo jaamuwul Yàlla ngir jëmmam ja jaamu ko ngir",
                 "excerpt": "Boo jaamuwul Yàlla ngir jëmmam ja jaamu ko ngir - Firdawsii mii fees akii taaxi ak wurus aki leer",
                 "stanzaSize": 3,
@@ -418,6 +455,7 @@ window.authorsData = [
             },
             {
                 "id": "boo_kër_këreetee_ba_am_ay_jëmm_sàkkal_i_ruu",
+                "added": "2026-07-09",
                 "title": "Boo kër këreetee ba am ay jëmm sàkkal i ruu",
                 "excerpt": "Boo kër këreetee ba am ay jëmm sàkkal i ruu - Kuy dundu moo gën ku dee ngir séeni mbir du nuroo",
                 "stanzaSize": 3,
@@ -428,6 +466,7 @@ window.authorsData = [
             },
             {
                 "id": "budul_kon_ag_ñàkk_yóbbal_kon_ma_nemmiku_tay",
+                "added": "2026-07-09",
                 "title": "Budul kon ag ñàkk yóbbal kon ma nemmiku tay",
                 "excerpt": "Budul kon ag ñàkk yóbbal kon ma nemmiku tay - Sëriñ ba ndax bëgg naa koo gis ba santati ko",
                 "themes": [
@@ -437,6 +476,7 @@ window.authorsData = [
             },
             {
                 "id": "budul_kon_ak_la_ma_déggoon_jëkk_tay_ci_lu_jub",
+                "added": "2026-07-09",
                 "title": "Budul kon ak la ma déggoon jëkk tay ci lu jub",
                 "excerpt": "Budul kon ak la ma déggoon jëkk tay ci lu jub - Ma topp saa njël yi man tay wëy di wëy ba ni mes",
                 "stanzaSize": 3,
@@ -447,6 +487,7 @@ window.authorsData = [
             },
             {
                 "id": "bul_moslu_sab_sang_ag_jur_dee_ko_moslu_ngëram",
+                "added": "2026-07-09",
                 "title": "Bul moslu sab sang ag jur, dee ko moslu ngëram",
                 "excerpt": "Bul moslu sab sang ag jur, dee ko moslu ngëram - Murid bu dee moslu sangam jur du mos ngëramam",
                 "stanzaSize": 3,
@@ -457,6 +498,7 @@ window.authorsData = [
             },
             {
                 "id": "bul_yedd_kuy_sàcc_yéerey_bàmba_mukkati_ngir",
+                "added": "2026-07-09",
                 "title": "Bul yedd kuy sàcc yéerey Bàmba mukkati ngir",
                 "excerpt": "Bul yedd kuy sàcc yéerey Bàmba mukkati ngir - Nun ñépp a koy sàcc akay leb, ay yëfam la nu yor",
                 "themes": [
@@ -466,6 +508,7 @@ window.authorsData = [
             },
             {
                 "id": "bul_ñéddloo_buur",
+                "added": "2026-07-09",
                 "title": "Bul ñéddloo buur",
                 "excerpt": "Bul ñéddloo buuratis ndab ngir yayoo na ludul - Ñédd as ndab ak nég u des, tuubal te réccu bu gaaw",
                 "themes": [
@@ -475,6 +518,7 @@ window.authorsData = [
             },
             {
                 "id": "buurub_aras_def_moroomam_rekk_a_jomb",
+                "added": "2026-07-09",
                 "title": "Buurub Aras def moroomam rekk a jomb",
                 "excerpt": "Buurub Aras def moroomam rekk a jomb, ludul - Defub kemam loola man naa ñàkk a am, man a am",
                 "stanzaSize": 3,
@@ -485,6 +529,7 @@ window.authorsData = [
             },
             {
                 "id": "buurub_aras_yaa_ngi_ànd_ak_say_malaaka_bu_wér",
+                "added": "2026-07-09",
                 "title": "Buurub Aras yaa ngi ànd ak say malaaka bu wér",
                 "excerpt": "Buurub Aras yaa ngi ànd ak say malaaka bu wér - Di julli fàww ci Yonnen baa ka jullilu yaw",
                 "stanzaSize": 3,
@@ -495,6 +540,7 @@ window.authorsData = [
             },
             {
                 "id": "bu_ay_jugee_jëm_ci_nun_yaw_bàmba_wëlbati_ko",
+                "added": "2026-07-09",
                 "title": "Bu ay jugee jëm ci nun, yaw Bàmba wëlbati ko",
                 "excerpt": "Bu ay jugee jëm ci nun, yaw Bàmba wëlbati ko - Mboolem lu jëm si ci nun ciw ay na wëlbatiku",
                 "themes": [
@@ -504,6 +550,7 @@ window.authorsData = [
             },
             {
                 "id": "bu_cér_yépp_gàntoo_def_as_lëf_jafe",
+                "added": "2026-07-09",
                 "title": "Bu cér yépp gàntoo def as lëf jafe",
                 "excerpt": "Bu cér yépp gàntoo def as lëf jafe",
                 "themes": [
@@ -517,6 +564,7 @@ window.authorsData = [
             },
             {
                 "id": "bu_dee_si_séddoo",
+                "added": "2026-07-09",
                 "title": "Bu dee si séddoo",
                 "excerpt": "Bu dee si séddoo - Yàl naa la séddoo",
                 "stanzaSize": 4,
@@ -527,6 +575,7 @@ window.authorsData = [
             },
             {
                 "id": "bu_gaayi_dee_war_i_fas_tay_kaalawooka_tëbal",
+                "added": "2026-07-09",
                 "title": "Bu gaayi dee war i fas tay kaalawooka tëbal",
                 "excerpt": "Bu gaayi dee war i fas tay kaalawooka tëbal - Yaw Bàmba ngay jàng téereb Yàlla beeka wasal",
                 "stanzaSize": 3,
@@ -537,6 +586,7 @@ window.authorsData = [
             },
             {
                 "id": "bu_nuy_dem_bu_nu_jekkee_yàlla_yaa_ngi_fi_yaw",
+                "added": "2026-07-09",
                 "title": "Bu nuy dem, bu nu jekkee, Yàlla yaa ngi fi yaw",
                 "excerpt": "Bu nuy dem, bu nu jekkee, Yàlla yaa ngi fi yaw - Ta dénk naala ginaaw it ak kanam, taxawal",
                 "stanzaSize": 3,
@@ -547,6 +597,7 @@ window.authorsData = [
             },
             {
                 "id": "bu_saw_jiwu_moy_sam_tooba_tex_ca_sa_lépp_yaw",
+                "added": "2026-07-09",
                 "title": "Bu saw jiwu moy sam tooba tex ca sa lépp yaw",
                 "excerpt": "Bu saw jiwu moy sam tooba tex ca sa lépp yaw - Ku saw jiwu moy sam tooba cant ga teggi la",
                 "themes": [
@@ -556,6 +607,7 @@ window.authorsData = [
             },
             {
                 "id": "bu_ñépp_dee_daw_di_jëm_ciy_teen_ak_ay_wuti_ndox",
+                "added": "2026-07-09",
                 "title": "Bu ñépp dee daw di jëm ciy teen ak ay wuti ndox",
                 "excerpt": "Bu ñépp dee daw di jëm ciy teen ak ay wuti ndox - Fëxal te wuti baag ak goj bu wèr sooga dem",
                 "stanzaSize": 3,
@@ -566,6 +618,7 @@ window.authorsData = [
             },
             {
                 "id": "bàmbaa_nu_jox_li_fi_dee_faa_dox_di_bëgg_aka_wut",
+                "added": "2026-07-09",
                 "title": "Bàmbaa nu jox li fi dee faa dox di bëgg aka wut",
                 "excerpt": "Bàmbaa nu jox li fi dee faa dox di bëgg aka wut - Bay jug di waaxu di dem Màkkaaka dem Medina",
                 "stanzaSize": 3,
@@ -576,6 +629,7 @@ window.authorsData = [
             },
             {
                 "id": "bàyyil_ayib_yile_ngay_yër_yaw_ta_yër_sa_ayib",
+                "added": "2026-07-09",
                 "title": "Bàyyil ayib yile ngay yër yaw ta yër sa ayib",
                 "excerpt": "Bàyyil ayib yile ngay yër yaw ta yër sa ayib - Ayib ju dul sa ayib joo ja ayib bu ko yër",
                 "stanzaSize": 3,
@@ -586,6 +640,7 @@ window.authorsData = [
             },
             {
                 "id": "bàyyil_bàyyil_jaloorey_gaa_yi_ngay_yër_akay",
+                "added": "2026-07-09",
                 "title": "Bàyyil bàyyil jaloorey gaa yi ngay yër akay",
                 "excerpt": "Bàyyil bàyyil jaloorey gaa yi ngay yër akay - Doyloo ta wut sa jaloorey bopp, moo gën a wóor",
                 "themes": [
@@ -595,6 +650,7 @@ window.authorsData = [
             },
             {
                 "id": "bàyyil_ku_lay_ba",
+                "added": "2026-07-09",
                 "title": "Bàyyil ku lay ba",
                 "excerpt": "Bàyyil ku lay ba - Bàyyi lu lay ba",
                 "stanzaSize": 5,
@@ -605,6 +661,7 @@ window.authorsData = [
             },
             {
                 "id": "cawub_yar",
+                "added": "2026-07-09",
                 "title": "Ma jug caw ub yar",
                 "excerpt": "Une réflexion centrée sur les règles de bienséance, la politesse et la nécessité de corriger les comportements pour maintenir l'harmonie au sein de la communauté.",
                 "audio": {
@@ -618,6 +675,7 @@ window.authorsData = [
             },
             {
                 "id": "ca_guddi_nga_woo_mbër_yépp_daane_nu_xëy_du_miim",
+                "added": "2026-07-09",
                 "title": "Ca guddi nga woo mbër yépp daane nu xëy du miim",
                 "excerpt": "Ca guddi nga woo mbër yépp daane nu xëy du miim - Nga woote ca bëccëg daane ñépp faf ne xiim",
                 "stanzaSize": 3,
@@ -628,6 +686,7 @@ window.authorsData = [
             },
             {
                 "id": "ci_bunt_bi_laa_xalseet_a_nekk_ba_dee_fi_man",
+                "added": "2026-07-09",
                 "title": "Ci bunt bi laa xalseet a nekk ba dee fi man",
                 "excerpt": "Ci bunt bi laa xalseet a nekk ba dee fi man - Te loo wax wax ak loo noppi ma sax fi man",
                 "stanzaSize": 3,
@@ -638,6 +697,7 @@ window.authorsData = [
             },
             {
                 "id": "damaa_dem_fi_ay_sëg",
+                "added": "2026-07-09",
                 "title": "Damaa dem fi ay sëg",
                 "excerpt": "Damaa dem fi ay sëg",
                 "themes": [
@@ -647,6 +707,7 @@ window.authorsData = [
             },
             {
                 "id": "danaa_la_taggati_kat_yaw_mbàkke_mbàkke_bile",
+                "added": "2026-07-09",
                 "title": "Danaa la taggati kat yaw Mbàkke-Mbàkke bile",
                 "excerpt": "Danaa la taggati kat yaw Mbàkke-Mbàkke bile - Te Mbàkke-Mbàkke bi nanggul dëgg tagg wile",
                 "stanzaSize": 3,
@@ -657,6 +718,7 @@ window.authorsData = [
             },
             {
                 "id": "dawal_ba_raw_ñi_gilay_yuuxooka_sow_aka_naw",
+                "added": "2026-07-09",
                 "title": "Dawal ba raw ñi gilay yuuxooka sow aka naw",
                 "excerpt": "Dawal ba raw ñi gilay yuuxooka sow aka naw - Te’w rab, bukoy xaj di baw, nay yokku xël, rawagul",
                 "themes": [
@@ -666,6 +728,7 @@ window.authorsData = [
             },
             {
                 "id": "da_ngay_maye_rekk_uw_yiw_ku_ñuy_dégg_yaa_ko_may",
+                "added": "2026-07-09",
                 "title": "Da ngay maye rekk uw yiw ku ñuy dégg yaa ko may",
                 "excerpt": "Da ngay maye rekk uw yiw ku ñuy dégg yaa ko may - Ta yaa may ku ñuy gis ndollen ak may gu sedd xol",
                 "stanzaSize": 5,
@@ -676,6 +739,7 @@ window.authorsData = [
             },
             {
                 "id": "da_noo_dàq_mbooloo_akub_jur_ba_jot",
+                "added": "2026-07-09",
                 "title": "Da noo dàq mbooloo akub jur ba jot",
                 "excerpt": "Da noo dàq mbooloo akub jur ba jot - Te ag baax a ngii bëgg a raw, céy jala !",
                 "themes": [
@@ -685,6 +749,7 @@ window.authorsData = [
             },
             {
                 "id": "da_ñoo_war_a_booloo_fab_xar_ug_dee_ta_jox_sëriñ",
+                "added": "2026-07-09",
                 "title": "Da ñoo war a booloo fab xar ug dee ta jox Sëriñ",
                 "excerpt": "Da ñoo war a booloo fab xar ug dee ta jox Sëriñ - bu mag bi li nuy taaxee’ka jëndé’y wataa’ki fas",
                 "stanzaSize": 3,
@@ -695,6 +760,7 @@ window.authorsData = [
             },
             {
                 "id": "demba_kebe_ma_dénk_la",
+                "added": "2026-07-09",
                 "title": "Demba kebe ma dénk la",
                 "excerpt": "Demba kebe ma dénk la - Ndax dénk bii dimbali la",
                 "stanzaSize": 4,
@@ -705,6 +771,7 @@ window.authorsData = [
             },
             {
                 "id": "diggante_tuubaaki_njaareem_ak_nja_yàl_na_fi_taw",
+                "added": "2026-07-09",
                 "title": "Diggante Tuubaaki Njaareem ak Nja Yàl na fi taw",
                 "excerpt": "Diggante Tuubaaki Njaareem ak Nja Yàl na fi taw - Taw buy waral ñépp fëx ñëw sax fi dëkk aku yiw",
                 "stanzaSize": 3,
@@ -715,6 +782,7 @@ window.authorsData = [
             },
             {
                 "id": "diirub_li_ñuy_dundu_tuub_ak_rëccu_daal_a_nu_war",
+                "added": "2026-07-09",
                 "title": "Diirub li ñuy dundu, tuub ak rëccu daal a nu war",
                 "excerpt": "Diirub li ñuy dundu, tuub ak rëccu daal a nu war - Ngir ñàkk a bëgg daraa war ab murid ta të na",
                 "themes": [
@@ -724,6 +792,7 @@ window.authorsData = [
             },
             {
                 "id": "di_bay_di_bay_ba_sa_mbay_ñor_xomb_nag_nga_ne_cas",
+                "added": "2026-07-09",
                 "title": "Di bay di bay ba sa mbay ñor xomb nag nga ne cas",
                 "excerpt": "Di bay di bay ba sa mbay ñor xomb nag nga ne cas - Mbay mepp sànk ci àllub neen a bon bu ko def!",
                 "themes": [
@@ -733,6 +802,7 @@ window.authorsData = [
             },
             {
                 "id": "di_xutbay_murid_ta_doo_def_ludul_nelaw",
+                "added": "2026-07-09",
                 "title": "Di xutbay murid ta doo def ludul nelaw",
                 "excerpt": "Di xutbay murit te doo def lu dul, - Nelaw daal a kay lekk cëy lii ka bon.",
                 "stanzaSize": 3,
@@ -743,6 +813,7 @@ window.authorsData = [
             },
             {
                 "id": "dolli_nu_doo_jeele_dara",
+                "added": "2026-07-09",
                 "title": "Dolli nu doo jeele dara",
                 "excerpt": "Dolli nu doo jeele dara - Moo tax ma laajati dara",
                 "stanzaSize": 4,
@@ -753,6 +824,7 @@ window.authorsData = [
             },
             {
                 "id": "doo_kenn_yaw_ken_du_yaw",
+                "added": "2026-07-09",
                 "title": "Doo kenn yaw, ken du yaw",
                 "excerpt": "Doo kenn yaw, ken du yaw, ëskëy sa mbir woyoful - Sa ndend nekkul ci dendub suu si tay, doo maas !",
                 "themes": [
@@ -762,6 +834,7 @@ window.authorsData = [
             },
             {
                 "id": "dugal_naa_saw_nit_ñépp_ak_sama_jëmm_jii",
+                "added": "2026-07-09",
                 "title": "Dugal naa saw nit ñépp ak sama jëmm jii",
                 "excerpt": "Dugal naa saw nit ñépp ak sama jëmm jii - Ci gaalub Sëriñ tuubaa gi yaw Yàlla seere ko",
                 "stanzaSize": 3,
@@ -772,6 +845,7 @@ window.authorsData = [
             },
             {
                 "id": "dàq_nga_lor_mu_sori_nu",
+                "added": "2026-07-09",
                 "title": "Dàq nga lor mu sori nu",
                 "excerpt": "Dàq nga lor mu sori nu - Ñoddi njariñ mu jege nu",
                 "stanzaSize": 4,
@@ -782,6 +856,7 @@ window.authorsData = [
             },
             {
                 "id": "déggal_muhammadu_maamun_ak_yiwam_wu_bari",
+                "added": "2026-07-09",
                 "title": "Déggal Muhammadu Maamun ak yiwam wu bari",
                 "excerpt": "Déggal Muhammadu Maamun ak yiwam wu bari - Day may ganam aajo ak jàmm ak njariñ yu bari",
                 "stanzaSize": 3,
@@ -792,6 +867,7 @@ window.authorsData = [
             },
             {
                 "id": "dëkkal_ci_xol_yi",
+                "added": "2026-07-09",
                 "title": "Dëkkal ci xol yi",
                 "excerpt": "Dëkkal ci xol yi, - Dëkkal dëram yi",
                 "stanzaSize": 4,
@@ -802,6 +878,7 @@ window.authorsData = [
             },
             {
                 "id": "ey_yaw_murid_bile_bul_sol_dàll_ak_mbaxana",
+                "added": "2026-07-09",
                 "title": "Ey yaw murid bile bul sol dàll ak mbaxana",
                 "excerpt": "Ey yaw murid bile bul sol dàll ak mbaxana - Fu sab sëriñ jekki, ngir màggal sëriñ ware na",
                 "stanzaSize": 3,
@@ -812,6 +889,7 @@ window.authorsData = [
             },
             {
                 "id": "fabal_sa_ñam_joxe_te_xiif",
+                "added": "2026-07-09",
                 "title": "Fabal sa ñam joxe te xiif",
                 "excerpt": "Fabal sa ñam joxe te xiif - Te bàyyi sa'b lal tëdd suuf",
                 "stanzaSize": 4,
@@ -822,6 +900,7 @@ window.authorsData = [
             },
             {
                 "id": "fab_naa_samay_mbir_ta_fab_saa_bopp_dénkatila",
+                "added": "2026-07-09",
                 "title": "Fab naa samay mbir ta fab saa bopp dénkatila",
                 "excerpt": "Fab naa samay mbir ta fab saa bopp dénkatila - Musal ma baaxal ma yor saa mbir yi, lëf tëwu la",
                 "stanzaSize": 3,
@@ -832,6 +911,7 @@ window.authorsData = [
             },
             {
                 "id": "fan_yaa_ngi_nii_li_ci_des_nag_yàlla_na_gën_li_ci_wéy",
+                "added": "2026-07-09",
                 "title": "Fan yaa ngi nii li ci des nag Yàlla na gën li ci wéy",
                 "excerpt": "Fan yaa ngi nii li ci des nag Yàlla na gën li ci wéy - Gënal ko Yàllaaki tànneefam, gënal nu ko fuuf",
                 "stanzaSize": 3,
@@ -842,6 +922,7 @@ window.authorsData = [
             },
             {
                 "id": "farlul_ta_waxtu_wu_jot_ngay_yër_sa_bopp_ba_xam",
+                "added": "2026-07-09",
                 "title": "Farlul ta waxtu wu jot ngay yër sa bopp ba xam",
                 "excerpt": "Farlul ta waxtu wu jot ngay yër sa bopp ba xam - Fi gaa yi sàggan nga nekkam gaa yu farlu yu xam",
                 "stanzaSize": 3,
@@ -852,6 +933,7 @@ window.authorsData = [
             },
             {
                 "id": "fasoo_na_maa_fase_dunyaa",
+                "added": "2026-07-09",
                 "title": "Fasoo na maa fase dunyaa",
                 "excerpt": "Fasoo na maa fase dunyaa",
                 "themes": [
@@ -861,6 +943,7 @@ window.authorsData = [
             },
             {
                 "id": "fegal_nu_yaw_ki_mën_dara_sawara_ak_waa_sawara",
+                "added": "2026-07-09",
                 "title": "Fegal nu yaw ki mën dara sawara ak waa sawara",
                 "excerpt": "Fegal nu yaw ki mën dara sawara ak waa sawara - Fàww te may nu sutura su dale fii ba Aljànna",
                 "stanzaSize": 3,
@@ -871,6 +954,7 @@ window.authorsData = [
             },
             {
                 "id": "firdawsi_dëkk_bu_sedd_ub_xol_la_yàl_na_ko_mbër",
+                "added": "2026-07-09",
                 "title": "Firdawsi dëkk bu sedd ub xol la, Yàl na ko mbër",
                 "excerpt": "Firdawsi dëkk bu sedd ub xol la, Yàl na ko mbër - Fab ak ngëram may nu fàww ak luy jubal suñu mbir",
                 "stanzaSize": 3,
@@ -881,6 +965,7 @@ window.authorsData = [
             },
             {
                 "id": "firdawsi_rekk_a_nu_saf_firdawsi_rek_a_nu_doy",
+                "added": "2026-07-09",
                 "title": "Firdawsi rekk a nu saf, firdawsi rek a nu doy",
                 "excerpt": "Firdawsi rekk a nu saf, firdawsi rek a nu doy - Firdawsi rekk ay alal, Firdawsi rekk a nu suur",
                 "themes": [
@@ -890,6 +975,7 @@ window.authorsData = [
             },
             {
                 "id": "foo_bëgg_a_dem",
+                "added": "2026-07-09",
                 "title": "Foo bëgg a dem",
                 "excerpt": "Foo bëgg a dem na nga wut loo yóbbaloo soog a dem",
                 "themes": [
@@ -899,6 +985,7 @@ window.authorsData = [
             },
             {
                 "id": "fàttee_ka_bon_fàtte_dee_rekk_ay_waral_nit_a_bew",
+                "added": "2026-07-09",
                 "title": "Fàttee ka bon fàtte dee rekk ay waral nit a bew",
                 "excerpt": "Fàttee ka bon fàtte dee rekk ay waral nit a bew - Bu dul kon ak fàtte dee ken doo tu reew ak a bew",
                 "stanzaSize": 3,
@@ -909,6 +996,7 @@ window.authorsData = [
             },
             {
                 "id": "gaayaa_ngi_taax_ak_a_jël_soxnaaka_jëndi_wota",
+                "added": "2026-07-09",
                 "title": "Gaayaa ngi taax ak a jël soxnaa’ka jëndi wota",
                 "excerpt": "Gaayaa ngi taax ak a jël soxnaa’ka jëndi wota - Xéewal gi tax na ñu far dof kenn xaml lu ko të",
                 "themes": [
@@ -918,6 +1006,7 @@ window.authorsData = [
             },
             {
                 "id": "gaa_yile_man_jébbalu_naa",
+                "added": "2026-07-09",
                 "title": "Gaa yile man jébbalu naa",
                 "excerpt": "Gaa yile man jébbalu naa",
                 "themes": [
@@ -928,6 +1017,7 @@ window.authorsData = [
             },
             {
                 "id": "gaa_yi_tabax_bii_tabax_man_xawma_seen_i_ayib",
+                "added": "2026-07-09",
                 "title": "Gaa yi tabax bii tabax man xawma seen i ayib",
                 "excerpt": "Gaa yi tabax bii tabax man xawma seen i ayib - Ku xëy defal sab Sëriñ lii sax mu far sa ayib",
                 "themes": [
@@ -937,6 +1027,7 @@ window.authorsData = [
             },
             {
                 "id": "ganug_njariñ_gaa_ngi_tàggoo",
+                "added": "2026-07-09",
                 "title": "Ganug njariñ gaa ngi tàggoo",
                 "excerpt": "Ganug njariñ gaa ngi tàggoo, Yal na fab suñu lor, - Yóbbàale fàww te dem delseeti, fekk nu fi.",
                 "themes": [
@@ -946,6 +1037,7 @@ window.authorsData = [
             },
             {
                 "id": "gawar_gum_fasam_të_lumuy_laaji_fas",
+                "added": "2026-07-09",
                 "title": "Gawar gum fasam të lumuy laaji fas",
                 "excerpt": "Gawar gum fasam të lumuy laaji fas - Xanaa dof ne kon day defar aw fasam",
                 "themes": [
@@ -955,6 +1047,7 @@ window.authorsData = [
             },
             {
                 "id": "gisuma_man_lu_jar_taxaw",
+                "added": "2026-07-09",
                 "title": "Gisuma man lu jar taxaw",
                 "excerpt": "Gisuma man lu jar taxaw ! - Séenuma yit lu jar taxaw !",
                 "stanzaSize": 4,
@@ -965,6 +1058,7 @@ window.authorsData = [
             },
             {
                 "id": "gis_naa_fi_man_senn_ndaw_soo_xam_ne_fuq_na_bët",
+                "added": "2026-07-09",
                 "title": "Gis naa fi man senn ndaw soo xam ne fuq na bët",
                 "excerpt": "Gis naa fi man senn ndaw soo xam ne fuq na bët - Ku bëgg saa mbég na may ñaanal ma yeggale ko",
                 "stanzaSize": 3,
@@ -975,6 +1069,7 @@ window.authorsData = [
             },
             {
                 "id": "gis_naa_fi_ndaw_su_ma_nob",
+                "added": "2026-07-09",
                 "title": "Gis naa fi ndaw su ma nob",
                 "excerpt": "Gis naa fi ndaw su ma nob, gis naa fi ndaw su ma saf - Gis naa fi ndaw su rafet, Yàlla naa ko jël bu rafet",
                 "themes": [
@@ -984,6 +1079,7 @@ window.authorsData = [
             },
             {
                 "id": "gis_naa_lu_rëy_la_nga_def",
+                "added": "2026-07-09",
                 "title": "Gis naa lu rëy la nga def",
                 "excerpt": "Gis naa lu rëy la nga def, gis naa lu saf la nga def - Gis naa lu jub la nga def, Yàl naa gëram nga gëram",
                 "themes": [
@@ -993,6 +1089,7 @@ window.authorsData = [
             },
             {
                 "id": "génnal_ci_ñépp_ba_set",
+                "added": "2026-07-09",
                 "title": "Génnal ci ñépp ba set",
                 "excerpt": "Génnal ci ñépp ba set",
                 "themes": [
@@ -1002,6 +1099,7 @@ window.authorsData = [
             },
             {
                 "id": "gëram_naala_yaa_xutbal_waraa_mbàkke_ndaxte_man",
+                "added": "2026-07-09",
                 "title": "Gëram naala yaa xutbal waraa Mbàkke, ndaxte man",
                 "excerpt": "Gëram naala yaa xutbal waraa Mbàkke, ndaxte man - Bawoo maa’ki doktoor ak kolee’ki nu kenn xamul",
                 "stanzaSize": 3,
@@ -1012,6 +1110,7 @@ window.authorsData = [
             },
             {
                 "id": "jaajef",
+                "added": "2026-07-09",
                 "title": "Jaajëf ku dul yaw ligéey ul gaa ya wéy da ñu daa",
                 "excerpt": "Poème de gratitude envers le premier calife, Serigne Mouhamadou Moustapha, saluant l'édification de la grande mosquée de Touba.",
                 "audio": null,
@@ -1022,6 +1121,7 @@ window.authorsData = [
             },
             {
                 "id": "jaaraaki_doomam_a_jël_ndam_ñoo_am_it",
+                "added": "2026-07-09",
                 "title": "Jaaraaki doomam a jël ndam ñoo am it",
                 "excerpt": "it - Jaaraaki doomam a jël ndam ñoo am it jërëjëf",
                 "themes": [
@@ -1031,6 +1131,7 @@ window.authorsData = [
             },
             {
                 "id": "jaaraama_gaa_yi_bàmba_yi",
+                "added": "2026-07-09",
                 "title": "Jaaraama gaa yi Bàmba yi",
                 "excerpt": "Jaaraama gaa yi Bàmba yi - Bàmbaa di sangub sang yi",
                 "stanzaSize": 4,
@@ -1041,6 +1142,7 @@ window.authorsData = [
             },
             {
                 "id": "jegeb_dex_xarit_am_na_lor_am_njariñ",
+                "added": "2026-07-09",
                 "title": "Jegeb dex xarit am na lor am njariñ",
                 "excerpt": "Jegeb dex xarit am na lor am njariñ - Ta lor jaa di sàggan ci cant ak ci duy",
                 "themes": [
@@ -1050,6 +1152,7 @@ window.authorsData = [
             },
             {
                 "id": "jiley_wax_it_def_na_wax_joj_xam_ko_war_na_kune",
+                "added": "2026-07-09",
                 "title": "Jiley wax it def na wax joj xam ko war na kune",
                 "excerpt": "Jiley wax it def na wax joj xam ko war na kune - Ta képp kuy réere wax jii yaa ngi mel ni gone",
                 "stanzaSize": 3,
@@ -1060,6 +1163,7 @@ window.authorsData = [
             },
             {
                 "id": "jooyal_ma_junni_bi_at",
+                "added": "2026-07-09",
                 "title": "Jooyal ma junni bi at",
                 "excerpt": "Jooyal ma junni bi at saa waa ji moo mata jooy",
                 "themes": [
@@ -1069,6 +1173,7 @@ window.authorsData = [
             },
             {
                 "id": "jubal_nga_nit_ñi_ta_kenn_xeexul_waxul_fitalul",
+                "added": "2026-07-09",
                 "title": "Jubal nga nit ñi ta kenn xeexul waxul fitalul",
                 "excerpt": "Jubal nga nit ñi ta kenn xeexul waxul fitalul - Xamal nga leen it ta kenn jàngul haraf laxasul",
                 "stanzaSize": 3,
@@ -1079,6 +1184,7 @@ window.authorsData = [
             },
             {
                 "id": "jugal_fa_ñépp_di_buxbuxloo",
+                "added": "2026-07-09",
                 "title": "Jugal fa ñépp di buxbuxloo",
                 "excerpt": "Jugal fa ñépp di buxbuxlooka soowe ta dem - Fa Yàlla nekk aki xejjam boo bëgee yaatu",
                 "themes": [
@@ -1088,6 +1194,7 @@ window.authorsData = [
             },
             {
                 "id": "jugal_ta_dem_ku_nar_a_dem_danala_jot",
+                "added": "2026-07-09",
                 "title": "Jugal ta dem, ku nar a dem danala jot",
                 "excerpt": "Jugal ta dem, ku nar a dem danala jot - Moo gën di waareeka xulooka woowu nit",
                 "stanzaSize": 3,
@@ -1098,6 +1205,7 @@ window.authorsData = [
             },
             {
                 "id": "julleek_a_màgg_ku_kàbbar_sànni_say_yoxo_nag",
+                "added": "2026-07-09",
                 "title": "Julleek a màgg ku kàbbar sànni say yoxo nag",
                 "excerpt": "Julleek a màgg ku kàbbar sànni say yoxo nag - Jàppul, yarul, def ca sam xel mépp jàkk xalam",
                 "stanzaSize": 3,
@@ -1108,6 +1216,7 @@ window.authorsData = [
             },
             {
                 "id": "jumaa_ji_bàmba_digal_mboolem_ñoñam_sog_a_dem",
+                "added": "2026-07-09",
                 "title": "Jumaa ji Bàmba digal mboolem ñoñam sog a dem",
                 "excerpt": "Jumaa ji Bàmba digal mboolem ñoñam sog a dem - Ku ca’y dem ak ku ca dul dem dee ca sant aka dem",
                 "stanzaSize": 3,
@@ -1118,6 +1227,7 @@ window.authorsData = [
             },
             {
                 "id": "jàppal_sa_dund_bi_dundal_lépp_ak_jëf_i_yiw",
+                "added": "2026-07-09",
                 "title": "Jàppal sa dund bi dundal lépp ak jëf i yiw",
                 "excerpt": "Jàppal sa dund bi dundal lépp ak jëf i yiw - Ta waxtu woo deful uw yiw, ray nga waxtu wa yaw",
                 "stanzaSize": 3,
@@ -1128,6 +1238,7 @@ window.authorsData = [
             },
             {
                 "id": "jàppal_sa_xol_bi_defar_ngir_xol_bi_moo_di_sa_kër",
+                "added": "2026-07-09",
                 "title": "Jàppal sa xol bi defar ngir xol bi moo di sa kër",
                 "excerpt": "Jàppal sa xol bi defar ngir xol bi moo di sa kër",
                 "themes": [
@@ -1137,6 +1248,7 @@ window.authorsData = [
             },
             {
                 "id": "jàppal_ñi_dee_defi_nawlee_ki_xarit_aki_kem",
+                "added": "2026-07-09",
                 "title": "Jàppal ñi dee defi nawlee ki xarit aki kem",
                 "excerpt": "Jàppal ñi dee defi nawleeki xarit aki kem - Ta boole ñiy dundu def niy want rekk ta jëf",
                 "themes": [
@@ -1146,6 +1258,7 @@ window.authorsData = [
             },
             {
                 "id": "jébbal_nu_yaw_suñu_boroom",
+                "added": "2026-07-09",
                 "title": "Jébbal nu yaw suñu Boroom",
                 "excerpt": "Jébbal nu yaw suñu Boroom - Woroom i koom ak seen i koom",
                 "stanzaSize": 4,
@@ -1156,6 +1269,7 @@ window.authorsData = [
             },
             {
                 "id": "ka_saytu_lépp_ta_bëggul_lëf_ku_topp_ci_moom",
+                "added": "2026-07-09",
                 "title": "Ka saytu lépp, ta bëggul lëf, ku topp ci moom",
                 "excerpt": "Ka saytu lépp, ta bëggul lëf, ku topp ci moom - Lo mën di bëgg aka wut, jombul nga am ko ci moom",
                 "stanzaSize": 3,
@@ -1166,6 +1280,7 @@ window.authorsData = [
             },
             {
                 "id": "ka_soxna_ak_njël_di_jaaxal_kooka_bokku_nu_man",
+                "added": "2026-07-09",
                 "title": "Ka soxna ak njël di jaaxal kooka bokku nu man",
                 "excerpt": "Ka soxna ak njël di jaaxal kooka bokku nu man - Man Baabakar la ma jaaxal kay du soxna du njël",
                 "stanzaSize": 3,
@@ -1176,6 +1291,7 @@ window.authorsData = [
             },
             {
                 "id": "ka_xas_ŋàbb_caabib_yàlla_yàl_na_nu_far_jubóo",
+                "added": "2026-07-09",
                 "title": "Ka xas ŋàbb caabi’b Yàlla Yàl na nu far jubóo",
                 "excerpt": "Ka xas ŋàbb caabi’b Yàlla Yàl na nu far jubóo - Ta Yàl na suñub diggante leer it ta neex a neex",
                 "stanzaSize": 3,
@@ -1186,6 +1302,7 @@ window.authorsData = [
             },
             {
                 "id": "koo_gis_da_lay_raas_a_key_wut_lef_ti_yaw_lumu_for",
+                "added": "2026-07-09",
                 "title": "Koo gis da lay raas a key wut lef ti yaw lumu for",
                 "excerpt": "Koo gis da lay raas akay wut lëf, ci yaw lumu for - Bu ken raasati bay for lëf ci yaw mii ti",
                 "themes": [
@@ -1195,6 +1312,7 @@ window.authorsData = [
             },
             {
                 "id": "koo_xamne_man_mi_maa_ko_tooñ",
+                "added": "2026-07-09",
                 "title": "Koo xamne man mi maa ko tooñ",
                 "excerpt": "Koo xamne man mii maa ko tooñ - Yàl na nu boole la mu tooñ",
                 "stanzaSize": 4,
@@ -1205,6 +1323,7 @@ window.authorsData = [
             },
             {
                 "id": "koo_xamni_neenab_murid_laa",
+                "added": "2026-07-09",
                 "title": "Koo xamni neenab murid laa",
                 "excerpt": "Koo xamni neenab murid laa mba mu fas ko na jog - Ta déglu wax jile may wax ndax mu làq i ngëram",
                 "themes": [
@@ -1214,6 +1333,7 @@ window.authorsData = [
             },
             {
                 "id": "kudul_yaw_bawul",
+                "added": "2026-07-09",
                 "title": "kudul yaw bawul",
                 "excerpt": "Kudul yaw bawul góor ak jigéen ak këram ne mes",
                 "themes": [
@@ -1223,6 +1343,7 @@ window.authorsData = [
             },
             {
                 "id": "kulay_jiiñatib_sang_akay_naw_sa_mbir",
+                "added": "2026-07-09",
                 "title": "Kulay jiiñati’b sang akay naw sa mbir",
                 "excerpt": "Kulay jiiñati’b sang akay naw sa mbir - Xamal yaw ne ab dof la doo kenn kat",
                 "themes": [
@@ -1232,6 +1353,7 @@ window.authorsData = [
             },
             {
                 "id": "ku_bëgg_a_am_gàncaxub_ndollen_bu_jub_bu_rafet",
+                "added": "2026-07-09",
                 "title": "Ku bëgg a am gàncaxub ndollen bu jub bu rafet",
                 "excerpt": "Ku bëgg a am gàncaxub ndollen bu jub bu rafet - Na ngay teral gaaya lay jiitoo’ka féete ca kaw",
                 "stanzaSize": 3,
@@ -1242,6 +1364,7 @@ window.authorsData = [
             },
             {
                 "id": "ku_dof_bay_ndamoo_baaya_mit_mbaa_ndayam",
+                "added": "2026-07-09",
                 "title": "Ku dof bay ndamoo baaya mit mbaa ndayam",
                 "excerpt": "Ku dof bay ndamoo baaya mit mbaa ndayam - Dofal bay ndamoo yaw sa Sëriñ beka gëm",
                 "themes": [
@@ -1251,6 +1374,7 @@ window.authorsData = [
             },
             {
                 "id": "ku_fiy_asar_sama_digg_ak_moom_akay_tilimal",
+                "added": "2026-07-09",
                 "title": "Ku fiy asar sama digg ak moom akay tilimal",
                 "excerpt": "Ku fiy asar sama digg ak moom akay tilimal - Man may defar sama digg ak yaw, di sant ak a tuub",
                 "themes": [
@@ -1260,6 +1384,7 @@ window.authorsData = [
             },
             {
                 "id": "ku_jëm_ci_ab_dëkk_xeebum_ngir_du_yegg_du_dem",
+                "added": "2026-07-09",
                 "title": "Ku jëm ci ab dëkk xeebum ngir du yegg du dem",
                 "excerpt": "Ku jëm ci ab dëkk xeebum ngir du yegg du dem - Yàllaa di dëkk ba sangay ngir ma, sóobuko dem",
                 "stanzaSize": 3,
@@ -1270,6 +1395,7 @@ window.authorsData = [
             },
             {
                 "id": "ku_toppatul_yàlla_yit_boum_deeti",
+                "added": "2026-07-09",
                 "title": "Ku toppatul Yàlla yit boum deeti …",
                 "excerpt": "Ku toppatul Yàlla yit bum deeti juk diko moy",
                 "themes": [
@@ -1279,6 +1405,7 @@ window.authorsData = [
             },
             {
                 "id": "ku_xëy_di_neexalu_nit_ngir",
+                "added": "2026-07-09",
                 "title": "Ku xëy di neexalu nit ngir",
                 "excerpt": "Ku xëy di neexalu nit ngir bëgg seeni ngëram - Xëyal di neexal Sëriñ Tuubaa te mokk ko yaw",
                 "stanzaSize": 3,
@@ -1289,6 +1416,7 @@ window.authorsData = [
             },
             {
                 "id": "képp_ku_séq_ub_jéego_bis",
+                "added": "2026-07-09",
                 "title": "Képp ku séq ub jéego bis",
                 "excerpt": "Képp ku séq ub jéego bis",
                 "themes": [
@@ -1298,6 +1426,7 @@ window.authorsData = [
             },
             {
                 "id": "laajal_ma_mbooleem_ña_am_xam_xam_ba_xam_lu_ñu_wax",
+                "added": "2026-07-09",
                 "title": "Laajal ma mbooleem ña am xam-xam ba xam lu ñu wax",
                 "excerpt": "Laajal ma mbooleem ña am xam-xam ba xam lu ñu wax - Ci waa ju ñuy woo te séq ub jéego wuy ji të ko ?",
                 "themes": [
@@ -1307,6 +1436,7 @@ window.authorsData = [
             },
             {
                 "id": "lar_ub_yàlla_bii_yaw_mii_na_ngay_ñàkke_lenn_lëf",
+                "added": "2026-07-09",
                 "title": "Lar ub Yàlla bii yaw mii na ngay ñàkke lenn lëf",
                 "excerpt": "Lar ub Yàlla bii yaw mii na ngay ñàkke lenn lëf - Ta sab sang gën mbooleem ñi gën ñépp, ñaani ko",
                 "themes": [
@@ -1316,6 +1446,7 @@ window.authorsData = [
             },
             {
                 "id": "la_mat_mbég_du_am_soxna_ak_fas_wu_suur",
+                "added": "2026-07-09",
                 "title": "La mat mbég, du am soxna ak fas wu suur",
                 "excerpt": "La mat mbég, du am soxna ak fas wu suur, - Du njébbal ludul dog du lekk it ba suur",
                 "stanzaSize": 3,
@@ -1326,6 +1457,7 @@ window.authorsData = [
             },
             {
                 "id": "la_ñu_defoon_ca_soppe_ya",
+                "added": "2026-07-09",
                 "title": "La ñu defoon ca soppe ya",
                 "excerpt": "La ñu defoon ca soppe ya - Ba ñu ni mes ca àll ya",
                 "themes": [
@@ -1335,6 +1467,7 @@ window.authorsData = [
             },
             {
                 "id": "ligeeyal_segn",
+                "added": "2026-07-09",
                 "title": "Ma jóg ligéey al Sëriñ Tuubaa mu tedd ma man...",
                 "excerpt": "Poème appelant à l'effort soutenu dans le travail pieux pour Serigne Touba, sous l'autorité du Calife désigné.",
                 "audio": null,
@@ -1345,6 +1478,7 @@ window.authorsData = [
             },
             {
                 "id": "ligéeyal_nga_yàlla_ligéeyal_jabeel",
+                "added": "2026-07-09",
                 "title": "Ligéeyal nga Yàlla, ligéeyal Jabeel",
                 "excerpt": "Ligéeyal nga Yàlla, ligéeyal Jabeel - Ligéeyal nga mbooleem ku am ay ngënéel",
                 "themes": [
@@ -1354,6 +1488,7 @@ window.authorsData = [
             },
             {
                 "id": "lii_tee_mu_taw_ñoo_ko_def_ngir_ñoo_deful_la_nu_war",
+                "added": "2026-07-09",
                 "title": "Lii tee mu taw ñoo ko def ngir ñoo deful la nu war",
                 "excerpt": "Lii tee mu taw ñoo ko def ngir ñoo deful la nu war - Ñoo wac u sas dem di soññeb añ da ñoo war a tuub",
                 "stanzaSize": 3,
@@ -1364,6 +1499,7 @@ window.authorsData = [
             },
             {
                 "id": "li_ngay_defal_yàlla_du_doy",
+                "added": "2026-07-09",
                 "title": "Li ngay defal Yàlla du doy",
                 "excerpt": "Li ngay defal Yàlla du doy - Ngir li mu lay defal du doy",
                 "stanzaSize": 4,
@@ -1374,6 +1510,7 @@ window.authorsData = [
             },
             {
                 "id": "li_tax_man_ma_jaaxal_samay_kem",
+                "added": "2026-07-09",
                 "title": "Li tax man ma jaaxal samay kem",
                 "excerpt": "Li tax man ma jaaxal samay kem damaa - demul woon ba ñiy dem ta far jiitu léen",
                 "themes": [
@@ -1383,6 +1520,7 @@ window.authorsData = [
             },
             {
                 "id": "li_xol_bi_yéene_ci_aw_yiw_yàlla_daal_a_ko_xam",
+                "added": "2026-07-09",
                 "title": "Li xol bi yéene ci aw yiw Yàlla daal a ko xam",
                 "excerpt": "Li xol bi yéene ci aw yiw Yàlla daal a ko xam - Moo man ni cas benne lii may bëgg yit nima am",
                 "themes": [
@@ -1392,6 +1530,7 @@ window.authorsData = [
             },
             {
                 "id": "ludul_ndigal_amul_njariñ",
+                "added": "2026-07-09",
                 "title": "Ludul ndigal amul njariñ",
                 "excerpt": "Ludul ndigal amul njariñ",
                 "themes": [
@@ -1402,6 +1541,7 @@ window.authorsData = [
             },
             {
                 "id": "ludul_sëriñ_bile_man_mii_sànni_naako_bu_wér",
+                "added": "2026-07-09",
                 "title": "Ludul Sëriñ bile man mii sànni naako bu wér",
                 "excerpt": "Ludul Sëriñ bile man mii sànni naako bu wér - Ludul Sëriñ bii du man koy deeti jàpp aka yor",
                 "stanzaSize": 3,
@@ -1412,6 +1552,7 @@ window.authorsData = [
             },
             {
                 "id": "luy_tee_nga_ñëw_nima_jaajëf_fàww_yaalna_ma_moy",
+                "added": "2026-07-09",
                 "title": "Luy tee nga ñëw nima jaajëf fàww Yaalna ma moy",
                 "excerpt": "Luy tee nga ñëw nima jaajëf fàww Yaalna ma moy - Luy tax nga jog ni ma jaajëf fàww Yaalna ma dal",
                 "stanzaSize": 3,
@@ -1422,6 +1563,7 @@ window.authorsData = [
             },
             {
                 "id": "lu_dul_ni_ñokket",
+                "added": "2026-07-09",
                 "title": "Lu dul ni ñokket",
                 "excerpt": "Lu dul ni ñokket Rekk ni waqet",
                 "themes": [
@@ -1432,6 +1574,7 @@ window.authorsData = [
             },
             {
                 "id": "lu_yàgg_yàgg_lu_baaxay_am_lu_sedd_xolay",
+                "added": "2026-07-09",
                 "title": "Lu yàgg yàgg lu baaxay am lu sedd xolay",
                 "excerpt": "Lu yàgg yàgg lu baaxay am lu sedd xolay - Am dëgg dëgg ak lu gën loo gis gënal nu lune",
                 "themes": [
@@ -1441,6 +1584,7 @@ window.authorsData = [
             },
             {
                 "id": "lu_yàlla_bind_amoo_ci_ndend",
+                "added": "2026-07-09",
                 "title": "Lu YÀLLA bind, amoo ci ndend",
                 "excerpt": "Lu YÀLLA bind, - Amoo ci ndend",
                 "stanzaSize": 4,
@@ -1451,6 +1595,7 @@ window.authorsData = [
             },
             {
                 "id": "làmboo_nga_lépp_njariñ_làmboo_nga_lépp_ngëram",
+                "added": "2026-07-09",
                 "title": "Làmboo nga lépp njariñ, làmboo nga lépp ngëram",
                 "excerpt": "Làmboo nga lépp njariñ, làmboo nga lépp ngëram - Làmboo nga lépp lu baax it, loo saful safuma",
                 "stanzaSize": 3,
@@ -1461,6 +1606,7 @@ window.authorsData = [
             },
             {
                 "id": "maa_bon_te_baax_ub_sëriñ",
+                "added": "2026-07-09",
                 "title": "Maa bon te baax ub Sëriñ *",
                 "excerpt": "Maa bon te baax ub Sëriñ nit ñépp ñépp a ma gën  Te maa fi gën ab Sëriñ saa mbon gi dootu ma lor",
                 "themes": [
@@ -1470,6 +1616,7 @@ window.authorsData = [
             },
             {
                 "id": "manoon_nga_maa_wacc_bañ_maa_ma_sàkk",
+                "added": "2026-07-09",
                 "title": "Manoon nga maa wacc bañ maa ma sàkk",
                 "excerpt": "Manoon nga maa wacc bañ maa sàkk, may ku amul - Manoon nga maa sàkk, defmab ceddo may ku gëmul",
                 "stanzaSize": 3,
@@ -1480,6 +1627,7 @@ window.authorsData = [
             },
             {
                 "id": "man_bàmba_doy_nama",
+                "added": "2026-07-09",
                 "title": "Man Bàmba doy nama",
                 "excerpt": "Man Bàmba doy nama, doyloo naa ko dootu ma fab - Téerée ki maxtumi ak ndomboy përëg di ko sol",
                 "themes": [
@@ -1489,6 +1637,7 @@ window.authorsData = [
             },
             {
                 "id": "man_jàpp_naa_sama_xol_bii_teg_fa_yàlla_bu_wér",
+                "added": "2026-07-09",
                 "title": "Man jàpp naa sama xol bii teg fa Yàlla bu wér",
                 "excerpt": "Man jàpp naa sama xol bii teg fa Yàlla bu wér - Fàww ak fa mbooleem ña koy mokkooka jaamu bu wér",
                 "stanzaSize": 3,
@@ -1499,6 +1648,7 @@ window.authorsData = [
             },
             {
                 "id": "man_mii_fasoowoon_a_dox_yaw_mii_nga_teg_ma_ca_kaw",
+                "added": "2026-07-09",
                 "title": "Man mii fasoowoon a dox yaw mii nga teg ma ca kaw",
                 "excerpt": "Man mii fasoowoon a dox yaw mii nga teg ma ca kaw - Sëriñ Yàl na nu fab nun népp teg nu ca kaw",
                 "stanzaSize": 3,
@@ -1509,6 +1659,7 @@ window.authorsData = [
             },
             {
                 "id": "man_xejju_yàlla_yi_daa_naa_sàkku_bokk_ci_ñoom",
+                "added": "2026-07-09",
                 "title": "Man xejju Yàlla yi daa naa sàkku bokk ci ñoom",
                 "excerpt": "Man xejju Yàlla yi daa naa sàkku bokk ci ñoom - Tay maa ngi sàkkoo di seen ub xaj su topp ci ñoom",
                 "stanzaSize": 3,
@@ -1519,6 +1670,7 @@ window.authorsData = [
             },
             {
                 "id": "maroon_naa_nga_bënnal_ma_teen_ub_cofeel",
+                "added": "2026-07-09",
                 "title": "Maroon naa nga bënnal ma teen ub cofeel",
                 "excerpt": "Maroon naa nga bënnal ma teen ub cofeel",
                 "audio": {
@@ -1532,6 +1684,7 @@ window.authorsData = [
             },
             {
                 "id": "maryama_yàlla_moo_la_móom",
+                "added": "2026-07-09",
                 "title": "Maryama Yàlla moo la móom",
                 "excerpt": "Maryama Yàlla moo la móom - Teg naa la fàww ci’b loxoom",
                 "stanzaSize": 4,
@@ -1542,6 +1695,7 @@ window.authorsData = [
             },
             {
                 "id": "masàmba_sëmbal_ci_géejug_bàmba_sangu_ba_set",
+                "added": "2026-07-09",
                 "title": "Masàmba sëmbal ci géejug Bàmba sangu ba set",
                 "excerpt": "Masàmba sëmbal ci géejug Bàmba sangu ba set",
                 "audio": {
@@ -1555,6 +1709,7 @@ window.authorsData = [
             },
             {
                 "id": "masàmba_xumma_fabul_jëm_kaw_li_kaw_ta_fexee",
+                "added": "2026-07-09",
                 "title": "Masàmba Xumma fabul jëm kaw li kaw ta fexee",
                 "excerpt": "Masàmba Xumma fabul jëm kaw li kaw ta fexee - Jot bépp waa ju la raw yaw mii ba jiitu ko far",
                 "stanzaSize": 3,
@@ -1565,6 +1720,7 @@ window.authorsData = [
             },
             {
                 "id": "ma_dimbali_koo_man_yàlla_ak_yonenam",
+                "added": "2026-07-09",
                 "title": "Ma dimbali koo man Yàlla ak Yonenam",
                 "excerpt": "Ma dimbali koo man Yàlla ak Yonenam ba tay - Ba sant Sëriñ Tuubaa ta ñaanal ko wépp yiw",
                 "themes": [
@@ -1574,6 +1730,7 @@ window.authorsData = [
             },
             {
                 "id": "ma_fab_fi_ay_xalimaaki_daa_ta_santati_la",
+                "added": "2026-07-09",
                 "title": "Ma fab fi ay xalimaaki daa ta santati la",
                 "excerpt": "la - Ma fab fi ay xalimaaki daa ta santati la",
                 "stanzaSize": 3,
@@ -1584,6 +1741,7 @@ window.authorsData = [
             },
             {
                 "id": "ma_fàtteleeti_waa_àddinaati_allaaxira",
+                "added": "2026-07-09",
                 "title": "Ma fàtteleeti waa àddinaati Allaaxira",
                 "excerpt": "Ma fàtteleeti waa àddinaati - Allaaxiraati ndaxte nu farlu",
                 "themes": [
@@ -1593,6 +1751,7 @@ window.authorsData = [
             },
             {
                 "id": "ma_fàtteleeti_waa_àddinaati_àjjana",
+                "added": "2026-07-09",
                 "title": "Ma fàtteleeti waa àddinaati Àjjana",
                 "excerpt": "Ma fàtteleeti waa àddinaati - Àjjana jee ti ndax xol yi dundu",
                 "themes": [
@@ -1602,6 +1761,7 @@ window.authorsData = [
             },
             {
                 "id": "ma_jox_fi_aaminatub_dénkam",
+                "added": "2026-07-09",
                 "title": "Ma jox fi Aaminatu’b dénkam",
                 "excerpt": "Ma jox fi Aaminatu’b dénkam bu sedd xolam - Ngir Yàlla ak Yonnenam ak Bàmba mii di magam",
                 "themes": [
@@ -1611,6 +1771,7 @@ window.authorsData = [
             },
             {
                 "id": "ma_jug_defal_saa_xarit_bii_nag_lu_ñépp_di_gis",
+                "added": "2026-07-09",
                 "title": "Ma jug defal saa xarit bii nag lu ñépp di gis",
                 "excerpt": "Ma jug defal saa xarit bii nag lu ñépp di gis - Ngir ab xarit ku ko am war koo defal lu ñu gis",
                 "themes": [
@@ -1620,6 +1781,7 @@ window.authorsData = [
             },
             {
                 "id": "ma_jug_feddalig_tuub_akub_cant_man",
+                "added": "2026-07-09",
                 "title": "Ma jug feddali’g tuub akub cant man",
                 "excerpt": "Ma jug feddali’g tuub akub cant man - Ku for dog bu say kem forul sant kay",
                 "themes": [
@@ -1629,6 +1791,7 @@ window.authorsData = [
             },
             {
                 "id": "ma_jug_man_ta_déeyaale_ak_sang_bi",
+                "added": "2026-07-09",
                 "title": "Ma jug man ta déeyaale ak sang bi",
                 "excerpt": "Ma jug man ta déeyaale ak sang bi - Ba dag yépp booloo ne xëndëŋ nelaw",
                 "themes": [
@@ -1638,6 +1801,7 @@ window.authorsData = [
             },
             {
                 "id": "ma_jug_sant_bàmbaati_ngir_mooma_may",
+                "added": "2026-07-09",
                 "title": "Ma jug sant Bàmbaati ngir mooma may",
                 "excerpt": "Ma jug sant Bàmbaati ngir mooma may - Lu saa xel dajoon ak lu saa xel dajul",
                 "stanzaSize": 3,
@@ -1648,6 +1812,7 @@ window.authorsData = [
             },
             {
                 "id": "ma_jug_way_fi_man_baabakar_way_wu_jub",
+                "added": "2026-07-09",
                 "title": "Ma jug way fi man Baabakar way wu jub",
                 "excerpt": "Ma jug way fi man Baabakar way wu jub - Sëriñ beeki bokkam akii taalibeem",
                 "stanzaSize": 3,
@@ -1658,6 +1823,7 @@ window.authorsData = [
             },
             {
                 "id": "ma_jóg_defal_gaayi_tindoodi",
+                "added": "2026-07-09",
                 "title": "Ma jóg defal gaayi Tindoodi",
                 "excerpt": "Ma jóg defal gaayi tindoodiy bëyit yu rafet",
                 "themes": [
@@ -1667,6 +1833,7 @@ window.authorsData = [
             },
             {
                 "id": "ma_jóg_man_ligéey_al_sëriñ_bàmba_mii",
+                "added": "2026-07-09",
                 "title": "Ma jóg man ligéey al Sëriñ Bàmba mii",
                 "excerpt": "Ma jóg man ligéey al Sëriñ Bàmba mii - Ligéey al Boroomam ba am lii mu am",
                 "themes": [
@@ -1676,6 +1843,7 @@ window.authorsData = [
             },
             {
                 "id": "ma_jóg_te_fàggul_jullit_ñi_yóbbal",
+                "added": "2026-07-09",
                 "title": "Ma jóg te fàggul jullit ñi yóbbal",
                 "excerpt": "Ma jóg te fàggul - Jullit ñi yóbbal",
                 "stanzaSize": 4,
@@ -1686,6 +1854,7 @@ window.authorsData = [
             },
             {
                 "id": "ma_jóg_wuti_ndëndum_cant_ak_galen_ub_ngëram",
+                "added": "2026-07-09",
                 "title": "Ma jóg wuti ndëndum cant ak galen ub ngëram",
                 "excerpt": "Ma jóg wuti ndëndum cant ak galenub ngëram - Ba tëggal Boroom Tuubaa ki xëy jox ma ab galan",
                 "stanzaSize": 3,
@@ -1696,6 +1865,7 @@ window.authorsData = [
             },
             {
                 "id": "ma_jóg_yafal_sama_fas_wi_genn_sax_jotagul",
+                "added": "2026-07-09",
                 "title": "Ma jóg yafal sama fas wi genn sax jotagul",
                 "excerpt": "Ma jóg yafal sama fas wi genn sax jotagul - Te bis ba may genne saa fas wi asal jotagul",
                 "themes": [
@@ -1705,6 +1875,7 @@ window.authorsData = [
             },
             {
                 "id": "ma_sant_bàmba_ki_xëy_teggil_ma_dég_yi_ma_jam",
+                "added": "2026-07-09",
                 "title": "Ma sant Bàmba ki xëy teggil ma dég yi ma jam",
                 "excerpt": "Ma sant Bàmba ki xëy teggil ma dég yi ma jam - Teggil ma lor yi ma dal fab saa mbébét ni ma am",
                 "stanzaSize": 3,
@@ -1715,6 +1886,7 @@ window.authorsData = [
             },
             {
                 "id": "ma_tagg_bàmba",
+                "added": "2026-07-09",
                 "title": "Ma tagg Bàmba",
                 "excerpt": "Ma tagg Bàmba - Ak wax i Bàmba",
                 "stanzaSize": 4,
@@ -1725,6 +1897,7 @@ window.authorsData = [
             },
             {
                 "id": "ma_tagg_sangu_sang_yi",
+                "added": "2026-07-09",
                 "title": "Ma tagg sangu sang yi",
                 "excerpt": "Ma tagg sangu sang yi - Te tagg jant ub jant yi",
                 "stanzaSize": 4,
@@ -1735,6 +1908,7 @@ window.authorsData = [
             },
             {
                 "id": "ma_wax_fi_ahmadu_kumbay_wax_ju_koy_tax_a_raw",
+                "added": "2026-07-09",
                 "title": "Ma wax fi Ahmadu Kumbay wax ju koy tax a raw",
                 "excerpt": "Ma wax fi Ahmadu Kumbay wax ju koy tax a raw Séytaane ak bakkan ak mbooleem lu dee fi ragal",
                 "audio": {
@@ -1748,6 +1922,7 @@ window.authorsData = [
             },
             {
                 "id": "ma_wax_fi_ahmadu_sekk_ub_dénk_tay_jile_nag",
+                "added": "2026-07-09",
                 "title": "Ma wax fi Ahmadu Sekk ub dénk tay jile nag",
                 "excerpt": "Ma wax fi Ahmadu Sekk ub dénk tay jile nag - Ndax Yàlla boole ñu jox aw yiw fegal ñu mbugal",
                 "stanzaSize": 3,
@@ -1758,6 +1933,7 @@ window.authorsData = [
             },
             {
                 "id": "ma_wax_fi_lëf_lul_dafay_leeral_diggante_murid",
+                "added": "2026-07-09",
                 "title": "Ma wax fi lëf lul dafay leeral diggante murid",
                 "excerpt": "Ma wax fi lëf lul dafay leeral diggante murid - Akub Sëriñ aki maasam ak kumuy gane ji",
                 "stanzaSize": 3,
@@ -1768,6 +1944,7 @@ window.authorsData = [
             },
             {
                 "id": "ma_way_ka_ñu_daa_yuuxook_a_naa_bu_mu_raw_mu_far",
+                "added": "2026-07-09",
                 "title": "Ma way ka ñu daa yuuxoo'k a naa bu mu raw, mu far",
                 "excerpt": "Ma way ka ñu daa yuuxoo'k a naa bu mu raw, mu far - Taxaw ba ñu ñëw nag wër ko kàpp mu dàq leen",
                 "stanzaSize": 3,
@@ -1778,6 +1955,7 @@ window.authorsData = [
             },
             {
                 "id": "ma_ñaanal_ki_xëy_jébbal_ma_mboleem_samay_mbébét",
+                "added": "2026-07-09",
                 "title": "Ma ñaanal ki xëy jébbal ma mboleem samay mbébét",
                 "excerpt": "Ma ñaanal ki xëy jébbal ma mboleem samay mbébét - Te defloo wuma’s lëf ,Yàlla na am lumu daa mbébét",
                 "stanzaSize": 3,
@@ -1788,6 +1966,7 @@ window.authorsData = [
             },
             {
                 "id": "mbooleem_ku_nekk_ci_kaw_suuf_sii_ta_yéene_ma_lëf",
+                "added": "2026-07-09",
                 "title": "Mbooleem ku nekk ci kaw suuf sii ta yéene ma lëf",
                 "excerpt": "Mbooleem ku nekk ci kaw suuf sii ta yéene ma lëf - Loolee mu yéene ci man mi lépp Yàlla na ko dal",
                 "themes": [
@@ -1797,6 +1976,7 @@ window.authorsData = [
             },
             {
                 "id": "mbooleem_ku_ŋëb_ci_sëriñ_bii_mbaa_mu_ŋëb_ci_kokam",
+                "added": "2026-07-09",
                 "title": "Mbooleem ku ŋëb ci Sëriñ bii mbaa mu ŋëb ci kokam",
                 "excerpt": "Mbooleem ku ŋëb ci Sëriñ bii mbaa mu ŋëb ci kokam - Yàl na’b xolam sedd mbooleem ay mbiram jag a jag",
                 "stanzaSize": 3,
@@ -1807,6 +1987,7 @@ window.authorsData = [
             },
             {
                 "id": "mbooloo_mi_ab_yeetee_ngi_nii_waa_juy_nelaw",
+                "added": "2026-07-09",
                 "title": "Mbooloo mi ab yeetee ngi nii, waa juy nelaw",
                 "excerpt": "Mbooloo mi ab yeetee ngi nii, waa juy nelaw - Na ko daaldi xam tay ndaxte yewwoo gën nelaw",
                 "stanzaSize": 8,
@@ -1817,6 +1998,7 @@ window.authorsData = [
             },
             {
                 "id": "mboolo_mi_tay_jii_la_kori",
+                "added": "2026-07-09",
                 "title": "Mboolo mi tay jii la kori",
                 "excerpt": "Mbooloo mi tay jii la kori - Nan sant Yàlla lu bari",
                 "stanzaSize": 4,
@@ -1827,6 +2009,7 @@ window.authorsData = [
             },
             {
                 "id": "meloy_bàmba",
+                "added": "2026-07-09",
                 "title": "Meloy Bàmba",
                 "excerpt": "Meloy Bàmba yaa ngii ku réere’y meloom",
                 "themes": [
@@ -1840,6 +2023,7 @@ window.authorsData = [
             },
             {
                 "id": "moo_waarekat_bile_yaw_miy_waare_waaru_nga_ndax",
+                "added": "2026-07-09",
                 "title": "Moo waarekat bile yaw miy waare waaru nga ndax ?",
                 "excerpt": "Moo waarekat bile yaw miy waare waaru nga ndax ? - Waaral sa bopp ba waaroo waaru jóg waare",
                 "stanzaSize": 3,
@@ -1850,6 +2034,7 @@ window.authorsData = [
             },
             {
                 "id": "moyul_lu_bon_kem_sa_kàttan_dab_ngëram_la_nga_mën",
+                "added": "2026-07-09",
                 "title": "Moyul lu bon kem sa kàttan, dab ngëram la nga mën",
                 "excerpt": "Moyul lu bon kem sa kàttan, dab ngëram la nga mën - Lu Yàlla def nag nga gis, doo gis ludul la mu def",
                 "stanzaSize": 3,
@@ -1860,6 +2045,7 @@ window.authorsData = [
             },
             {
                 "id": "mo_jaa_lu_deefi_defati",
+                "added": "2026-07-09",
                 "title": "Mo jaa lu deefi defati",
                 "excerpt": "Moo jaa lu deefi defati ? - Moo jaa lu deefi waxati ?",
                 "stanzaSize": 4,
@@ -1870,6 +2056,7 @@ window.authorsData = [
             },
             {
                 "id": "murid_bi_yaw_jeexalal_sag_dundu",
+                "added": "2026-07-09",
                 "title": "Murid bi yaw jeexalal sag dundu",
                 "excerpt": "Murid bi yaw jeexalal sag dundu",
                 "themes": [
@@ -1879,6 +2066,7 @@ window.authorsData = [
             },
             {
                 "id": "murid_bu_dàqee_yenentii_yëf_ñu_génn_xolam",
+                "added": "2026-07-09",
                 "title": "Murid bu dàqee yenentii yëf ñu génn xolam",
                 "excerpt": "Murid bu dàqee yenentii yëf ñu génn xolam - Mu tàbbi péeyub Boroomam ànd akub Sëriñam",
                 "stanzaSize": 3,
@@ -1889,6 +2077,7 @@ window.authorsData = [
             },
             {
                 "id": "murid_bu_itte_ja_daanoo_matul_a_waarati_sax",
+                "added": "2026-07-09",
                 "title": "Murid bu itte ja daanoo matul a waarati sax",
                 "excerpt": "Murid bu itte ja daanoo matla waarati sax - Ngir jom ja jee na, amul soxlaati far ci lu baax",
                 "stanzaSize": 8,
@@ -1899,6 +2088,7 @@ window.authorsData = [
             },
             {
                 "id": "murid_bu_nekkul_fa_sangam_bay_ligéey_aka_daw",
+                "added": "2026-07-09",
                 "title": "Murid bu nekkul fa sangam bay ligéey aka daw",
                 "excerpt": "Murid bu nekkul fa sangam bay ligéey aka daw - Demul àllarba joxeetul lëf, ku xam lumu doon",
                 "themes": [
@@ -1908,6 +2098,7 @@ window.authorsData = [
             },
             {
                 "id": "murid_bu_sab_sang_nekke_bis_fi_as_mbarabam",
+                "added": "2026-07-09",
                 "title": "Murid bu sab sang nekke bis fi as mbarabam",
                 "excerpt": "Murid bu sab sang nekke bis fi as mbarabam Bul dem ni jawwu ta diisoo woo ba nee fi ñëwal",
                 "themes": [
@@ -1917,6 +2108,7 @@ window.authorsData = [
             },
             {
                 "id": "murid_dafay_gaaw",
+                "added": "2026-07-09",
                 "title": "Murid dafay gaaw",
                 "excerpt": "Une pièce rythmée qui décrit avec ferveur et concision les attitudes d'empressement, d'humilité et de soumission du vrai mouride.",
                 "audio": null,
@@ -1927,6 +2119,7 @@ window.authorsData = [
             },
             {
                 "id": "murid_dëgg_bul_gaaw_a_wut_kër_muñal",
+                "added": "2026-07-09",
                 "title": "Murid dëgg bul gaaw a wut kër muñal",
                 "excerpt": "Murid dëgg bul gaaw a wut kër muñal - Ta wut itte ngir kër da fay kar Murid",
                 "themes": [
@@ -1936,6 +2129,7 @@ window.authorsData = [
             },
             {
                 "id": "murid_dëgg_bul_mer_te_bul_jàpp_mer_mer_ak_jàpp_mer_day_alak_ab_murid",
+                "added": "2026-07-09",
                 "title": "Murid dëgg bul mer te bul jàpp mer, Mer ak jàpp mer day alak ab murid",
                 "excerpt": "Murid dëgg bul mer te bul jàpp mer",
                 "audio": {
@@ -1949,6 +2143,7 @@ window.authorsData = [
             },
             {
                 "id": "murid_la_ko_war_tuub_ub_moyam_sant_ag_mayam",
+                "added": "2026-07-09",
                 "title": "Murid la ko war, tuub ub moyam, sant ag mayam",
                 "excerpt": "Murid la ko war, tuub ub moyam, sant ag mayam - Rafet njort, sax ci’g njub, ludul lii warul murid !",
                 "stanzaSize": 3,
@@ -1959,6 +2154,7 @@ window.authorsData = [
             },
             {
                 "id": "murit_boo_bëggee_raw_lu_bon_jot_ngëram",
+                "added": "2026-07-09",
                 "title": "Murit boo bëggee raw lu bon jot ngëram",
                 "excerpt": "Murit boo bëggee raw lu bon jot ngëram - Moyul denc i soxnaa ka denc iy alal",
                 "stanzaSize": 3,
@@ -1969,6 +2165,7 @@ window.authorsData = [
             },
             {
                 "id": "murit_dëgg_seeyal_ci_sab_sang_yaw",
+                "added": "2026-07-09",
                 "title": "Murit dëgg seeyal ci sab sang yaw",
                 "excerpt": "Murit dëgg seeyal ci sab sang yaw - Ndegam bëgg nga sab Sang xëy fab la naan",
                 "themes": [
@@ -1978,6 +2175,7 @@ window.authorsData = [
             },
             {
                 "id": "murit_moo_di_koo_xam_ne_bëggul_dara",
+                "added": "2026-07-09",
                 "title": "Murit moo di koo xam ne bëggul dara",
                 "excerpt": "Murit moo di koo xam ne bëggul dara - Sëriñ moo di koo xam ne ñàkkul dara",
                 "themes": [
@@ -1987,6 +2185,7 @@ window.authorsData = [
             },
             {
                 "id": "murit_saxaar_a_ngi_ni_seetal_mbiram_ta_xalam",
+                "added": "2026-07-09",
                 "title": "Murit saxaar a ngi ni seetal mbiram ta xalam",
                 "excerpt": "Murit saxaar a ngi ni seetal mbiram ta xalam - Nit yaa ngi daw di ca jëm ak seen i yëf di gëram",
                 "stanzaSize": 3,
@@ -1997,6 +2196,7 @@ window.authorsData = [
             },
             {
                 "id": "musal_nga_nu_biir_ak_biti_fal_nga_nu_door_a_dem",
+                "added": "2026-07-09",
                 "title": "Musal nga nu biir ak biti, fal nga nu door a dem",
                 "excerpt": "Musal nga nu biir ak biti, fal nga nu door a dem - Sa dem gii du lor, Jaajëf ! Ku wàcci añee ci des",
                 "themes": [
@@ -2006,6 +2206,7 @@ window.authorsData = [
             },
             {
                 "id": "musal_nu_falaŋ_ñu_dog_bu_duuf_ak_i_cantati",
+                "added": "2026-07-09",
                 "title": "Musal nu falaŋ ñu dog bu duuf ak i cantati",
                 "excerpt": "Musal nu falaŋ nu dog bu duuf ak i cantati - Ci bii jant fàww ak bépp jant bu fenkati",
                 "themes": [
@@ -2015,6 +2216,7 @@ window.authorsData = [
             },
             {
                 "id": "mustafaa_coxla",
+                "added": "2026-07-09",
                 "title": "Yaw Mustafaa boo amee as coxla",
                 "excerpt": "Appel au dévouement total et à l'action pour les besoins du guide, s'inscrivant dans l'exemplarité de l'œuvre du Cheikh.",
                 "audio": null,
@@ -2025,6 +2227,7 @@ window.authorsData = [
             },
             {
                 "id": "mustafaa_lew-naala",
+                "added": "2026-07-09",
                 "title": "Yaw Mustafaa mangi nii lew naala jënd nga ma !...........",
                 "excerpt": "Pacte d'allégeance et de fidélité absolue d'un disciple envers son guide spirituel, affirmant sa totale soumission.",
                 "audio": null,
@@ -2035,6 +2238,7 @@ window.authorsData = [
             },
             {
                 "id": "muñal_kem_li_ngay_muñ",
+                "added": "2026-07-09",
                 "title": "Muñal kem li ngay muñ",
                 "excerpt": "Muñal kem li ngay muñ la saw yiw di doy - Li ngay sàkku cig muñ nga koy laqqe kat",
                 "themes": [
@@ -2044,6 +2248,7 @@ window.authorsData = [
             },
             {
                 "id": "muñal_ta_def_ndànk",
+                "added": "2026-07-09",
                 "title": "Muñal ta def ndànk",
                 "excerpt": "Muñal te def ndànk bul yàkkamti lee nga doyal - Mësay mudul séwet ak waamee xaloo yami mbir",
                 "themes": [
@@ -2053,6 +2258,7 @@ window.authorsData = [
             },
             {
                 "id": "naa_jug_fexee_sant_cant_ug_xol_gu_rëy_gu_rafet",
+                "added": "2026-07-09",
                 "title": "Naa jug fexee sant cant ug xol gu rëy gu rafet",
                 "excerpt": "Naa jug fexee sant cant ug xol gu rëy gu rafet - Ku ag mayam rëy rafet cantam na rëy ta rafet",
                 "stanzaSize": 3,
@@ -2063,6 +2269,7 @@ window.authorsData = [
             },
             {
                 "id": "naa_jug_siyaare_ji_sëriñ",
+                "added": "2026-07-09",
                 "title": "Naa jug siyaare ji Sëriñ",
                 "excerpt": "Naa jug siyaare ji Sëriñ - Tuubaa ki am lu am njariñ",
                 "stanzaSize": 4,
@@ -2073,6 +2280,7 @@ window.authorsData = [
             },
             {
                 "id": "naa_jόg_ta_waare",
+                "added": "2026-07-09",
                 "title": "Naa jόg ta waare",
                 "excerpt": "Naa jόg ta waare",
                 "themes": [
@@ -2086,6 +2294,7 @@ window.authorsData = [
             },
             {
                 "id": "naa_tudd_fii_gaa_yu_am_ndam_yuy_waral_xol_a_tooy",
+                "added": "2026-07-09",
                 "title": "Naa tudd fii gaa yu am ndam yuy waral xol a tooy",
                 "excerpt": "Naa tudd fii gaa yu am ndam yuy waral xol a tooy - Ndax ñépp xemmeemu yiw xol yépp dund te tooy",
                 "stanzaSize": 3,
@@ -2096,6 +2305,7 @@ window.authorsData = [
             },
             {
                 "id": "nangul_a_féete_ñépp_suuf",
+                "added": "2026-07-09",
                 "title": "Nangul a féete ñépp suuf",
                 "excerpt": "Nangul a féete ñépp suuf - Kuy bañ a féete ku ne suuf",
                 "stanzaSize": 4,
@@ -2106,6 +2316,7 @@ window.authorsData = [
             },
             {
                 "id": "nañ_jàpp_tànk_yi_ak_làmmiñ_yi_jàpp_gu_tarr",
+                "added": "2026-07-09",
                 "title": "Nañ jàpp tànk yi ak làmmiñ yi, jàpp gu tarr",
                 "excerpt": "Nañ jàpp tànk yi ak làmmiñ yi, jàpp gu tarr",
                 "audio": {
@@ -2119,6 +2330,7 @@ window.authorsData = [
             },
             {
                 "id": "nañ_jéem_a_sant_gerëm_buur_ub_aras_ki_nu_jox",
+                "added": "2026-07-09",
                 "title": "Nañ jéem a sant gërëm buur ub aras ki nu jox",
                 "excerpt": "Nañ jéem a sant gërëm buur ub aras ki nu jox - Xéewal yu toll ni suufam sii nu gis ni xasar",
                 "stanzaSize": 3,
@@ -2129,6 +2341,7 @@ window.authorsData = [
             },
             {
                 "id": "nañ_nég_ba_dem_àjjanay_maareeka",
+                "added": "2026-07-09",
                 "title": "Nañ nég ba dem àjjanay maareeka",
                 "excerpt": "Nañ nég ba dem àjjanay maareeka noppalu ndax - Falay bànneex aki xéewal ak mbébét di dajee",
                 "themes": [
@@ -2138,6 +2351,7 @@ window.authorsData = [
             },
             {
                 "id": "nañ_yeesal_ug_tuub_ak_ub_njébbal_ak_ug_bàyyiku",
+                "added": "2026-07-09",
                 "title": "Nañ yeesal ug tuub ak ub njébbal ak ug bàyyiku",
                 "excerpt": "Nañ yeesal ug tuub ak ub njébbal ak ug bàyyiku - Ta kat Sëriñ bii ludul def lii ma wax safu ko",
                 "stanzaSize": 3,
@@ -2148,6 +2362,7 @@ window.authorsData = [
             },
             {
                 "id": "ndaxam_bàmba_yaa_jar_di_sonnal",
+                "added": "2026-07-09",
                 "title": "Ndaxam Bàmba yaa jar di sonnal",
                 "excerpt": "Ndaxam Bàmba yaa jar di sonnal ba dee - Ludul jóg ligéeyal la xaw nay araam",
                 "themes": [
@@ -2157,6 +2372,7 @@ window.authorsData = [
             },
             {
                 "id": "ndaxam_gaayi_koo_xam_ne_bàmmeel_a_koy",
+                "added": "2026-07-09",
                 "title": "Ndaxam gaayi koo xam ne bàmmeel a koy",
                 "excerpt": "Ndaxam gaayi koo xam ne bàmmeel a koy - Xaloo mujje senn’as cagar doy na ko",
                 "stanzaSize": 3,
@@ -2167,6 +2383,7 @@ window.authorsData = [
             },
             {
                 "id": "ndaxam_gaayi_may_siis_akay_dox_di_bañ",
+                "added": "2026-07-09",
                 "title": "Ndaxam gaayi may siis akay dox di bañ",
                 "excerpt": "Ndaxam gaayi may siis akay dox di bañ - La ñiy bañ ci man mii du man mii ko def",
                 "stanzaSize": 3,
@@ -2177,6 +2394,7 @@ window.authorsData = [
             },
             {
                 "id": "ndaxam_lëf_a_ngii_xew_loo_xamni_gaayi_dee_ko_gën",
+                "added": "2026-07-09",
                 "title": "Ndaxam lëf a ngii xew loo xamni gaayi dee ko gën",
                 "excerpt": "Ndaxam lëf a ngii xew loo xamni gaayi dee ko gën ! - Ta Yàlla na ñu loolee moy ta moy bépp taalibe",
                 "themes": [
@@ -2186,6 +2404,7 @@ window.authorsData = [
             },
             {
                 "id": "ndaxam_murid",
+                "added": "2026-07-09",
                 "title": "Ndaxam ab Murid",
                 "excerpt": "Une méditation profonde sur la condition et les devoirs spirituels et moraux d'un disciple mouride (Murid), insistant sur le renoncement et le dévouement.",
                 "audio": null,
@@ -2196,6 +2415,7 @@ window.authorsData = [
             },
             {
                 "id": "ndegam_awma_ndam_boppam",
+                "added": "2026-07-09",
                 "title": "Ndegam awma ndam boppam",
                 "excerpt": "Ndegam awma ndam boppam samab sang amna ndam - Ndegam manke naa moo xam samab sang mankiwul",
                 "themes": [
@@ -2205,6 +2425,7 @@ window.authorsData = [
             },
             {
                 "id": "ndegam_gaa_ya_bay_daal_a_xal_seeta_añ",
+                "added": "2026-07-09",
                 "title": "Ndegam gaa ya bay daal a xal seeta añ",
                 "excerpt": "añ, - Ndegam gaa ya bay daal a xal seeta añ,",
                 "themes": [
@@ -2214,6 +2435,7 @@ window.authorsData = [
             },
             {
                 "id": "ndegam_ndey_ak_murit_ak_soxnaa_ngi_xëy_di_tawat",
+                "added": "2026-07-09",
                 "title": "Ndegam ndey ak murit ak soxnaa ngi xëy di tawat",
                 "excerpt": "Ndegam ndey ak murit ak soxnaa ngi xëy di tawat - Ta Bàmba mii di gëram, seen ub tawat du ma saf",
                 "themes": [
@@ -2223,6 +2445,7 @@ window.authorsData = [
             },
             {
                 "id": "ngirum_sëriñ_bile_jàpp_ug_njàmburay_la_ci_war",
+                "added": "2026-07-09",
                 "title": "Ngirum Sëriñ bile jàpp ug njàmburay la ci war",
                 "excerpt": "Ngirum Sëriñ bile jàpp ug njàmburay la ci war - Koo xamni kii jàppu ci’g njàmbur du mucc ci lor",
                 "stanzaSize": 3,
@@ -2233,6 +2456,7 @@ window.authorsData = [
             },
             {
                 "id": "ngëneeli_àdduna_ak_alaaxira_ngi_fi_yaw",
+                "added": "2026-07-09",
                 "title": "Ngëneeli Àdduna ak Alaaxira ngi fi yaw",
                 "excerpt": "Ngënéeli àdduna ak allaaxira ngi fi yaw - Ku bëgg a jituy moroomam te mu fekk sila",
                 "stanzaSize": 8,
@@ -2243,6 +2467,7 @@ window.authorsData = [
             },
             {
                 "id": "nit_ñaa_ngi_wer_àddinakay_jaab_a_kay_wuti_yëf",
+                "added": "2026-07-09",
                 "title": "Nit ñaa ngi wer àddina'kay jaab a kay wuti yëf",
                 "excerpt": "Nit ñaa ngi wer àddina'kay jaab a kay wuti yëf - Bàmbaa ngi jekki di wut Yàllaa'ka wut ngëraman",
                 "stanzaSize": 8,
@@ -2253,6 +2478,7 @@ window.authorsData = [
             },
             {
                 "id": "nit_ñi_nga_gis_jaru_ñoo_waxal_jaru_ñoo_defal",
+                "added": "2026-07-09",
                 "title": "Nit ñi nga gis jaru ñoo waxal jaru ñoo defal",
                 "excerpt": "Nit ñii nga gis, jaru ñoo waxal, jaru ñoo defal - Loo man di def, yaw dee ko def ngir Yàlla daal",
                 "themes": [
@@ -2262,6 +2488,7 @@ window.authorsData = [
             },
             {
                 "id": "ni_xam_xam_jafee_kug_jur_ku_xëy_boole_yépp_am",
+                "added": "2026-07-09",
                 "title": "Ni xam-xam jafee kug jur ku xëy boole yépp am",
                 "excerpt": "Ni xam-xam jafee kug jur ku xëy boole yépp am - Te jàngoo ligéeyoo yal na ngay santkat bu rëy",
                 "stanzaSize": 3,
@@ -2272,6 +2499,7 @@ window.authorsData = [
             },
             {
                 "id": "njaaréem_a_di_dig_dex",
+                "added": "2026-07-09",
                 "title": "Njaaréem a di dig dex",
                 "excerpt": "Njaaréem a di dig dex, ku sàggan sànku fàww ta lab - Ta ñàkk nag sab ligéey ak Yàlla, alku ji far",
                 "themes": [
@@ -2281,6 +2509,7 @@ window.authorsData = [
             },
             {
                 "id": "njegam_bëgg_nga_sag_murid_jag_te_wér",
+                "added": "2026-07-09",
                 "title": "Njegam bëgg nga sag murid jag te wér",
                 "excerpt": "Njegam bëgg yaw nga sag murid jag te wér - Moyul marsandiis ak jigéen ak pexeem",
                 "stanzaSize": 3,
@@ -2291,6 +2520,7 @@ window.authorsData = [
             },
             {
                 "id": "njàccaar_a_ngii_silmaxaa_ngi_gàddu_seeni_fetal",
+                "added": "2026-07-09",
                 "title": "Njàccaar a ngii silmaxaa ngi gàddu seeni fetal",
                 "excerpt": "Njàccaar a ngii, silmaxaa ngii, gàddu seen i fetal - Di téq akay moy akay jam, jàpp rek a ware",
                 "themes": [
@@ -2300,6 +2530,7 @@ window.authorsData = [
             },
             {
                 "id": "nun_gaayi_ley_dundu_nañ_jug_léegi_sàkku_yóbbal",
+                "added": "2026-07-09",
                 "title": "Nun gaayi ley dundu nañ jug léegi sàkku yóbbal",
                 "excerpt": "Nun gaayi ley dundu nañ jug léegi sàkku yóbbal - Suñ mbokk yaa ngi fi sëg yii naa ku ñuy saraxal",
                 "themes": [
@@ -2309,6 +2540,7 @@ window.authorsData = [
             },
             {
                 "id": "nëbbal_tawat_yi_ne_fi_yaw",
+                "added": "2026-07-09",
                 "title": "Nëbbal tawat yi ne fi yaw",
                 "excerpt": "Nëbbal tawat yi ne fi yaw - Te génne cant yi fi yaw",
                 "stanzaSize": 4,
@@ -2319,6 +2551,7 @@ window.authorsData = [
             },
             {
                 "id": "pexem_yàlla_mo_gën_pexem",
+                "added": "2026-07-09",
                 "title": "Pexem Yàlla mo gën pexem",
                 "excerpt": "Pexem Yàlla moo gën pexem nit ndaxam - Fa Yàllay fexee yàqkat yeggu fa",
                 "themes": [
@@ -2328,6 +2561,7 @@ window.authorsData = [
             },
             {
                 "id": "réeray_waral_nit_a_bon_réer_ay_waral_nit_a_bew",
+                "added": "2026-07-09",
                 "title": "Réeray waral nit a bon réer ay waral nit a bew",
                 "excerpt": "Réeray waral nit a bon réer ay waral nit a bew - Ku saw yaram maxe say gët suulu doo tala mer",
                 "themes": [
@@ -2337,6 +2571,7 @@ window.authorsData = [
             },
             {
                 "id": "rëy_ug_bon_du_tee_man_ma_jug_jëm_ci_yaw",
+                "added": "2026-07-09",
                 "title": "Rëy ug bon du tee man ma jug jëm ci yaw",
                 "excerpt": "Rëy ug bon du tee man ma jug jëm ci yaw - Nde yaw dongu laa am ci ab jublukaay",
                 "stanzaSize": 3,
@@ -2347,6 +2582,7 @@ window.authorsData = [
             },
             {
                 "id": "saa_bon_gu_rëy_gi_ma_xam_ak_saa_ayib_gi_ma_yëg",
+                "added": "2026-07-09",
                 "title": "Saa bon gu rëy gi ma xam ak saa ayib gi ma yëg",
                 "excerpt": "Saa bon gu rëy gi ma xam ak saa ayib gi ma yëg - Ak saa tilim gi ma gis doynaa xalaat aka wax",
                 "stanzaSize": 3,
@@ -2357,6 +2593,7 @@ window.authorsData = [
             },
             {
                 "id": "saañal_sa_nopp_yi_tay_noppeeka_gëmm_di_wéy",
+                "added": "2026-07-09",
                 "title": "Saañal sa nopp yi tay noppeeka gëmm di wéy",
                 "excerpt": "Saañal sa nopp yi tay noppeeka gëmm di wéy - Bul déglu, bul wax ta bul xooleeti ngir maa ngi",
                 "stanzaSize": 3,
@@ -2367,6 +2604,7 @@ window.authorsData = [
             },
             {
                 "id": "sab_sang_yaw_buko_muñ_saa",
+                "added": "2026-07-09",
                 "title": "Sab sang yaw buko muñ saa",
                 "excerpt": "Sab sang yaw buko muñ saa donte muñ na la yit - Muñ muñ lu sab sàngga bon day wañi sas ndoole",
                 "themes": [
@@ -2376,6 +2614,7 @@ window.authorsData = [
             },
             {
                 "id": "salamun_hãlaykum_mbàkke",
+                "added": "2026-07-09",
                 "title": "Salamun hãlaykum Mbàkke",
                 "excerpt": "Salamun hãlaykum Mbàkke sab gewal lay nuyoo - Ku réere’w turam nag Baabakar moo di aw turam",
                 "themes": [
@@ -2385,6 +2624,7 @@ window.authorsData = [
             },
             {
                 "id": "sama_jëmm",
+                "added": "2026-07-09",
                 "title": "Sama jëmm a ngii",
                 "excerpt": "Une déclaration d'abandon de soi au Prophète Mouhammad, érigé en modèle de salut et de guidance.",
                 "audio": null,
@@ -2395,6 +2635,7 @@ window.authorsData = [
             },
             {
                 "id": "sarax_nga_ña_daa_yalwaani_ñépp_ba_koo_ci_gis",
+                "added": "2026-07-09",
                 "title": "Sarax nga ña daa yalwaani ñépp ba koo ci gis",
                 "excerpt": "Sarax nga ña daa yalwaani ñépp ba koo ci gis - Mi ngiy saraxeekay sant, Yàlla na la Yàlla fay",
                 "stanzaSize": 3,
@@ -2405,6 +2646,7 @@ window.authorsData = [
             },
             {
                 "id": "sarax_nu_mbalaanum_cant_ak_suturaaku_yiw",
+                "added": "2026-07-09",
                 "title": "Sarax nu mbalaanum cant ak suturaaku yiw",
                 "excerpt": "Sarax nu mbalaanum cant ak suturaaku yiw - Te bole ca mbubb as ndollen ak tubayas ngëram",
                 "themes": [
@@ -2414,6 +2656,7 @@ window.authorsData = [
             },
             {
                 "id": "saxaar_ug_ngërëm_gaa_ngi_nii_tey_fi_nun",
+                "added": "2026-07-09",
                 "title": "Saxaar ug ngërëm gaa ngi nii tey fi nun",
                 "excerpt": "Saxaar ug ngërëm gaa ngi nii tey fi nun - Ku bëggul lu dul dem na jóg ñaani paas",
                 "themes": [
@@ -2423,6 +2666,7 @@ window.authorsData = [
             },
             {
                 "id": "saxal_nu_ci_péeyib_yàlla_xejjal_nu_fàww_nag",
+                "added": "2026-07-09",
                 "title": "Saxal nu ci péeyib Yàlla xejjal nu fàww nag",
                 "excerpt": "Saxal nu ci péeyib Yàlla xejjal nu fàww nag - Te fàggul nu fàww sañ-sañ’ak fan wu guddu lool",
                 "themes": [
@@ -2432,6 +2676,7 @@ window.authorsData = [
             },
             {
                 "id": "sa_benn_kaasub_kafe_daa_dàkk_ab_komiseer",
+                "added": "2026-07-09",
                 "title": "Sa benn kaasub kafe daa dàkk ab komiseer",
                 "excerpt": "Sa benn kaasub kafe daa dàq ab komiseer - Ak ub komàndaŋ akay follee’ka sànk aka tëj",
                 "themes": [
@@ -2441,6 +2686,7 @@ window.authorsData = [
             },
             {
                 "id": "sa_jëf_ju_baaxul_bu_muy_tax",
+                "added": "2026-07-09",
                 "title": "Sa jëf ju baaxul bu muy tax",
                 "excerpt": "Sa jëf ju baaxul bu muy tax yaw nga naagu ngëram - Sa jëf ju baax it bu muy tax yaw sa xel dal a dal",
                 "themes": [
@@ -2450,6 +2696,7 @@ window.authorsData = [
             },
             {
                 "id": "sa_jëmm_ji_lee_tax_ay_du_ñëw",
+                "added": "2026-07-09",
                 "title": "Sa jëmm ji lee tax ay du ñëw",
                 "excerpt": "Sa jëmm ji lee tax ay du ñëw Yàlla yaw la rus - Rusul ku la moy Yaw donga tee nu gisug mbugël",
                 "themes": [
@@ -2459,6 +2706,7 @@ window.authorsData = [
             },
             {
                 "id": "sa_mbind_daa_na_waral",
+                "added": "2026-07-09",
                 "title": "Sa mbind daa na waral",
                 "excerpt": "Sa mbind daa na waral",
                 "themes": [
@@ -2472,6 +2720,7 @@ window.authorsData = [
             },
             {
                 "id": "sa_wax_ji_suuxal_na_mbooleem_wax_ju_nit_mësa_wax",
+                "added": "2026-07-09",
                 "title": "Sa wax ji suuxal na mbooleem wax ju nit mësa wax",
                 "excerpt": "Sa wax ji suuxal na mbooleem wax ju nit mës a wax - Sa jëf ji suuxal na mbooleem jëf ju nit mësa jëf",
                 "stanzaSize": 3,
@@ -2482,6 +2731,7 @@ window.authorsData = [
             },
             {
                 "id": "sa_xol_bi_génné_ci_soxnaaki_murid_aki_kër",
+                "added": "2026-07-09",
                 "title": "Sa xol bi génné ci soxnaaki murid aki kër",
                 "excerpt": "Sa xol bi génne ci soxnaaki murid aki kër - Ak doom akii alal ak mbooleem lu koy tilimal",
                 "stanzaSize": 3,
@@ -2492,6 +2742,7 @@ window.authorsData = [
             },
             {
                 "id": "sheex_i_gànnaar_ak_i_kajoor",
+                "added": "2026-07-09",
                 "title": "Sheex i gànnaar ak i kajoor",
                 "excerpt": "Sheex i gànnaar ak i kajoor",
                 "themes": [
@@ -2501,6 +2752,7 @@ window.authorsData = [
             },
             {
                 "id": "soppal_ka_def_al_jànnay_firdawsi_moo_gën_a_war",
+                "added": "2026-07-09",
                 "title": "Soppal ka def Al Jànnay firdawsi moo gën a war",
                 "excerpt": "Soppal ka def Al Jànnay firdawsi moo gën a war - Ka sàkk añ moo gënub añ sopp koo gën a war",
                 "themes": [
@@ -2510,6 +2762,7 @@ window.authorsData = [
             },
             {
                 "id": "suñu_digg_ak_àjjana_yàl_nay_àjjana",
+                "added": "2026-07-09",
                 "title": "Suñu digg ak Àjjana Yàl nay Àjjana",
                 "excerpt": "Suñu digg ak Àjjana Yàl nay Àjjana - Àjjana Yàlla nañ ca duggak Àjjana",
                 "themes": [
@@ -2519,6 +2772,7 @@ window.authorsData = [
             },
             {
                 "id": "sànnil_sa_sang_big",
+                "added": "2026-07-09",
                 "title": "Sànnil sa sang bi’g",
                 "excerpt": "Sànnil sa sang bi’g cofeel - Moom it mu sànnila’g cofeel",
                 "stanzaSize": 4,
@@ -2529,6 +2783,7 @@ window.authorsData = [
             },
             {
                 "id": "séytaane_moo_bon_bu_seeroo_ab_murid_di_dawal",
+                "added": "2026-07-09",
                 "title": "Séytaane moo bon, bu seeroo ab murid di dawal",
                 "excerpt": "Séytaane moo bon, bu seeroo ab murid di dawal - Sangam ba, bay bëgg a am jaajëf mu yàqaliko",
                 "themes": [
@@ -2538,6 +2793,7 @@ window.authorsData = [
             },
             {
                 "id": "sëriñ_abdul_ahad",
+                "added": "2026-07-09",
                 "title": "Sëriñ Abdul Ahad",
                 "excerpt": "Abdul Ahad yal na saw fan gudd Mbàkke nga wér - Te sax ci jàmm aku yiw ak jaamu Yàlla gu wér !",
                 "themes": [
@@ -2547,6 +2803,7 @@ window.authorsData = [
             },
             {
                 "id": "sëriñ_baa_ngi_nii_tay_di_tàllal_loxoom",
+                "added": "2026-07-09",
                 "title": "Sëriñ baa ngi nii tay di tàllal loxoom",
                 "excerpt": "Sëriñ baa ngi nii tay di tàllal loxoom - Jugal jox ko ngir lee mu delloo loxoom",
                 "themes": [
@@ -2556,6 +2813,7 @@ window.authorsData = [
             },
             {
                 "id": "sëriñ_baa_ngi_yonne_ndaw_ci_nun",
+                "added": "2026-07-09",
                 "title": "Sëriñ baa ngi yonne ndaw ci nun",
                 "excerpt": "Sëriñ baa ngi yonne ndaw ci nun booleekoo’ki mbég - Bu ndaw loola yegsee ñépp ñee nu, nu waaru bég",
                 "themes": [
@@ -2565,6 +2823,7 @@ window.authorsData = [
             },
             {
                 "id": "sëriñ_baa_ngi_ànd_ak_nun_di_xool_aka_sàmm_daal",
+                "added": "2026-07-09",
                 "title": "Sëriñ baa ngi ànd ak nun di xool aka sàmm daal",
                 "excerpt": "Sëriñ baa ngi ànd ak nun di xool aka sàmm daal - Ku jëm ci nun ak loo xamni neexul mu femm daal",
                 "stanzaSize": 3,
@@ -2575,6 +2834,7 @@ window.authorsData = [
             },
             {
                 "id": "sëriñ_bee_di_saa_koor_ak_samag_julli_fàwwu_man",
+                "added": "2026-07-09",
                 "title": "Sëriñ bee di saa koor ak samag julli fàwwu man",
                 "excerpt": "Sëriñ bee di saa koor ak samag julli fàwwu man - Su ñuy woor ak ay julleek a wird ma ŋëb ko man",
                 "stanzaSize": 3,
@@ -2585,6 +2845,7 @@ window.authorsData = [
             },
             {
                 "id": "sëriñ_bee_matub_sang",
+                "added": "2026-07-09",
                 "title": "Sëriñ bee matub sang",
                 "excerpt": "Sëriñ bee matub sang",
                 "themes": [
@@ -2594,6 +2855,7 @@ window.authorsData = [
             },
             {
                 "id": "sëriñ_bee_ne_fii_moo_nekk_fépp",
+                "added": "2026-07-09",
                 "title": "Sëriñ bee ne fii, moo nekk fépp",
                 "excerpt": "Sëriñ bee ne fii, moo nekk fépp te moo nu yor - Lu jag mooma loo gis mooma moo tee nu déglu ko",
                 "themes": [
@@ -2603,6 +2865,7 @@ window.authorsData = [
             },
             {
                 "id": "sëriñ_bile_ak_mbooleem_ñi_njëkkoon_a_ŋëb_ci_moom",
+                "added": "2026-07-09",
                 "title": "Sëriñ bile ak mbooleem ñi njëkkoon a ŋëb ci moom",
                 "excerpt": "Sëriñ bile ak mbooleem ñi njëkkoon a ŋëb ci moom - Asal du ñu maasum kenn, ñoo gën ku nekk ñoom",
                 "themes": [
@@ -2612,6 +2875,7 @@ window.authorsData = [
             },
             {
                 "id": "sëriñ_bi_aaye_na_jëw_yonen_ba_aaye_na_jëw",
+                "added": "2026-07-09",
                 "title": "Sëriñ bi aaye na jëw yonen ba aaye na jëw",
                 "excerpt": "Sëriñ bi aaye na jëw yonen ba aaye na jëw",
                 "audio": {
@@ -2625,6 +2889,7 @@ window.authorsData = [
             },
             {
                 "id": "sëriñ_bi_ak_bàrkeb_dibéer_dimanche",
+                "added": "2026-07-09",
                 "title": "Sëriñ bi ak bàrkeb \"Dibéer\" (dimanche)",
                 "excerpt": "Sëriñ bi ak bàrkeb \"Dibéer\" (dimanche), - Na suñu àdduna ji leer,",
                 "stanzaSize": 4,
@@ -2635,6 +2900,7 @@ window.authorsData = [
             },
             {
                 "id": "sëriñ_bi_bokkoo_ci_say_wax_jëf_la_moo_gën_i_wax",
+                "added": "2026-07-09",
                 "title": "Sëriñ bi bokkoo ci say wax jëf la moo gën i wax",
                 "excerpt": "Sëriñ bi bokkoo ci say wax jëf la moo gën i wax - Ta jépp wax joo waxul ay wax la maa lako wax",
                 "themes": [
@@ -2644,6 +2910,7 @@ window.authorsData = [
             },
             {
                 "id": "sëriñ_bi_bégal_sab_xol_na_sedd_nga_sant_yaw",
+                "added": "2026-07-09",
                 "title": "Sëriñ bi bégal sab xol na sedd nga sant yaw",
                 "excerpt": "Sëriñ bi bégal sab xol na sedd nga sant yaw - Ku Yàlla bégal day bég te Yàlla bégal na la",
                 "themes": [
@@ -2653,6 +2920,7 @@ window.authorsData = [
             },
             {
                 "id": "sëriñ_bi_doy_ngama_doyloo_naala_it_ci_lune",
+                "added": "2026-07-09",
                 "title": "Sëriñ bi doy ngama doyloo naala it ci lune",
                 "excerpt": "Sëriñ bi doy ngama doyloo naala it ci lune - Fegal nu wopp aki dee fàww ak ñu bon fu ñu ne",
                 "stanzaSize": 3,
@@ -2663,6 +2931,7 @@ window.authorsData = [
             },
             {
                 "id": "sëriñ_bi_dëgg_na_mbooleem_fan_yi_gudd",
+                "added": "2026-07-09",
                 "title": "Sëriñ bi dëgg na mbooleem fan yi gudd",
                 "excerpt": "Sëriñ bi dëgg na mbooleem fan yi gudd ta mbooleem - Lépp lëf lu nu ñaan it nangu ak lu nu bay",
                 "stanzaSize": 3,
@@ -2673,6 +2942,7 @@ window.authorsData = [
             },
             {
                 "id": "sëriñ_bi_fas_naala_yéene_sant_dëgg_fi_nja",
+                "added": "2026-07-09",
                 "title": "Sëriñ bi fas naala yéene sant dëgg fi nja",
                 "excerpt": "Sëriñ bi fas naala yéene sant dëgg fi nja - Ak fépp, cant gu dootul dog ba àjjana ja",
                 "themes": [
@@ -2682,6 +2952,7 @@ window.authorsData = [
             },
             {
                 "id": "sëriñ_bi_gaa_yaa_ngi_rëbi",
+                "added": "2026-07-09",
                 "title": "Sëriñ bi gaa yaa ngi rëbi",
                 "excerpt": "Sëriñ bi gaa yaa ngi rëbi - Jigéen a kay dox di rëbi",
                 "stanzaSize": 4,
@@ -2692,6 +2963,7 @@ window.authorsData = [
             },
             {
                 "id": "sëriñ_bi_gaa_yi_ne_fi_nun",
+                "added": "2026-07-09",
                 "title": "Sëriñ bi gaa yi ne fi nun",
                 "excerpt": "Sëriñ bi gaa yi ne fi nun - Ngir fas ne lëf ne na fi nun",
                 "stanzaSize": 4,
@@ -2702,6 +2974,7 @@ window.authorsData = [
             },
             {
                 "id": "sëriñ_bi_ku_nekk_ak_nun_nag_di_muñ_ba_xol_ba_jeex",
+                "added": "2026-07-09",
                 "title": "Sëriñ bi ku nekk ak nun nag di muñ ba xol ba jeex",
                 "excerpt": "Sëriñ bi ku nekk ak nun nag di muñ ba xol ba jeex - Mu xëy yewwi boppam, dem, musal ko ci jépp lor",
                 "themes": [
@@ -2711,6 +2984,7 @@ window.authorsData = [
             },
             {
                 "id": "sëriñ_bi_maa_ngii_saa_mbàttu_saa_ngii",
+                "added": "2026-07-09",
                 "title": "Sëriñ bi maa ngii, Saa mbàttu saa ngii",
                 "excerpt": "Sëriñ bi maa ngii - Saa mbàttu saa ngii",
                 "stanzaSize": 4,
@@ -2721,6 +2995,7 @@ window.authorsData = [
             },
             {
                 "id": "sëriñ_bi_man_bu_ma_santee_sant_bay_bëg_a_ba",
+                "added": "2026-07-09",
                 "title": "Sëriñ bi man bu ma santee sant bay bëg a ba",
                 "excerpt": "Sëriñ bi man bu ma santee sant bay bëg a ba - Ngay jàppi yëf di ma jox yaw mii te doo xam a ba",
                 "stanzaSize": 3,
@@ -2731,6 +3006,7 @@ window.authorsData = [
             },
             {
                 "id": "sëriñ_bi_man_yaa_ma_gën",
+                "added": "2026-07-09",
                 "title": "Sëriñ bi man yaa ma gën",
                 "excerpt": "Sëriñ bi man yaa ma gën - Yaa gën ba gën ka ma gën",
                 "stanzaSize": 4,
@@ -2741,6 +3017,7 @@ window.authorsData = [
             },
             {
                 "id": "sëriñ_bi_may_nga_nu_ñu_baax",
+                "added": "2026-07-09",
                 "title": "Sëriñ bi may nga nu ñu baax",
                 "excerpt": "Sëriñ bi may nga nu ñu baax - Mbàkke ta may nga nu yu baax",
                 "stanzaSize": 4,
@@ -2751,6 +3028,7 @@ window.authorsData = [
             },
             {
                 "id": "sëriñ_bi_ndab_laa_ta_lu_tilim_laa",
+                "added": "2026-07-09",
                 "title": "Sëriñ bi ndab laa ta lu tilim laa",
                 "excerpt": "Sëriñ bi ndab laa - ta lu tilim laa",
                 "stanzaSize": 4,
@@ -2761,6 +3039,7 @@ window.authorsData = [
             },
             {
                 "id": "sëriñ_bi_ngir_yàlla_ak_yonnen_ba_tay_gantandul",
+                "added": "2026-07-09",
                 "title": "Sëriñ bi ngir Yàlla ak Yonnen ba tay gantandul",
                 "excerpt": "Sëriñ bi ngir Yàlla ak Yonnen ba tay gantandul - Sa gaa yi lay dab a dab tay néew a néew i kàttan",
                 "stanzaSize": 3,
@@ -2771,6 +3050,7 @@ window.authorsData = [
             },
             {
                 "id": "sëriñ_bi_nun_becceg_bu_jot",
+                "added": "2026-07-09",
                 "title": "Sëriñ bi nun bëccëg bu jot",
                 "excerpt": "Bàccal ñu yaw ngërëm mu rot - Bàccal ñu yit bàrke mu rot",
                 "stanzaSize": 4,
@@ -2781,6 +3061,7 @@ window.authorsData = [
             },
             {
                 "id": "sëriñ_bi_nun_yaa_nu_rokkas_yaa_nu_roofat_u_yiw",
+                "added": "2026-07-09",
                 "title": "Sëriñ bi nun yaa nu rokkas yaa nu roofat u yiw",
                 "excerpt": "Sëriñ bi nun yaa nu rokkas yaa nu roofat u yiw - Yaa tee nu haf yaa nu tee xëy daanu, yaa gën a baax",
                 "stanzaSize": 3,
@@ -2791,6 +3072,7 @@ window.authorsData = [
             },
             {
                 "id": "sëriñ_bi_nëbb_nga_saa_mbon_gii_ba_dee_fi_ma_jox",
+                "added": "2026-07-09",
                 "title": "Sëriñ bi nëbb nga saa mbon gii ba dee fi ma jox",
                 "excerpt": "Sëriñ bi nëbb nga saa bon gii ba dee fi ma jox - Nëbbal bon ug nit ku may jox lëf ba dee fi ko jox",
                 "themes": [
@@ -2800,6 +3082,7 @@ window.authorsData = [
             },
             {
                 "id": "sëriñ_bi_sab_lar_bu_yakaarul_ludul_yaw_a_ngii",
+                "added": "2026-07-09",
                 "title": "Sëriñ bi sa’b lar bu yakaarul ludul yaw a ngii",
                 "excerpt": "Sëriñ bi sa’b lar bu yakaarul ludul yaw a ngii - Amul xamul mënul it tay bëgg nag sa ngëram",
                 "stanzaSize": 3,
@@ -2810,6 +3093,7 @@ window.authorsData = [
             },
             {
                 "id": "sëriñ_bi_sab_soppe_may_koy_mbegte_fàww_aki_peñ",
+                "added": "2026-07-09",
                 "title": "Sëriñ bi sab soppe may koy mbegte fàww aki peñ",
                 "excerpt": "Sëriñ bi sab soppe may ko’y mbégte fàww ak i peñ - Mbooleem ku lay noonu may ko’y rëkk fàww aki njoñ",
                 "themes": [
@@ -2819,6 +3103,7 @@ window.authorsData = [
             },
             {
                 "id": "sëriñ_bi_sa_digg_ak_yàlla_raw_nam_xel_ak_xalam",
+                "added": "2026-07-09",
                 "title": "Sëriñ bi sa digg ak Yàlla raw nam xel ak xalam",
                 "excerpt": "Sëriñ bi sa digg ak Yàlla raw nam xel ak xalam - Te raw njort, man seenub diggante damaa ëlëm",
                 "stanzaSize": 3,
@@ -2829,6 +3114,7 @@ window.authorsData = [
             },
             {
                 "id": "sëriñ_bi_tay_amoo_moroom_fi_nit_ñi_ak_fa_sa_boroom",
+                "added": "2026-07-09",
                 "title": "Sëriñ bi tay amoo moroom, fi nit ñi ak fa sa Boroom",
                 "excerpt": "Sëriñ bi tay amoo moroom, - Fi nit ñi ak fa sa Boroom,",
                 "stanzaSize": 4,
@@ -2839,6 +3125,7 @@ window.authorsData = [
             },
             {
                 "id": "sëriñ_bi_tay_maa_ngi_nile",
+                "added": "2026-07-09",
                 "title": "Sëriñ bi tay maa ngi nile",
                 "excerpt": "Sëriñ bi tay maa ngi nile - Samab xol it mingi nile",
                 "stanzaSize": 4,
@@ -2849,6 +3136,7 @@ window.authorsData = [
             },
             {
                 "id": "sëriñ_bi_yaa_baax",
+                "added": "2026-07-09",
                 "title": "Sëriñ bi yaa baax",
                 "excerpt": "Sëriñ bi yaa baax - Yaa yeému yaa jeex",
                 "stanzaSize": 4,
@@ -2859,6 +3147,7 @@ window.authorsData = [
             },
             {
                 "id": "sëriñ_bi_yaa_gën_a_am_yërmànde_may_nga_nu_xaat",
+                "added": "2026-07-09",
                 "title": "Sëriñ bi yaa gën a am yërmànde may nga nu xaat",
                 "excerpt": "Sëriñ bi yaa gën a am yërmànde may nga nu xaat - Am ndox mu doy, ku la xas am wenn yiw du ko faat",
                 "stanzaSize": 3,
@@ -2869,6 +3158,7 @@ window.authorsData = [
             },
             {
                 "id": "sëriñ_bi_yaa_mat_a_jubóol",
+                "added": "2026-07-09",
                 "title": "Sëriñ bi yaa mat a jubóol",
                 "excerpt": "Sëriñ bi yaa mat a jubóol - Yaa mat a sopp mat a yool",
                 "stanzaSize": 4,
@@ -2879,6 +3169,7 @@ window.authorsData = [
             },
             {
                 "id": "sëriñ_bi_yaa_nu_fayal_taal_ub_tawat_ba_mu_fay",
+                "added": "2026-07-09",
                 "title": "Sëriñ bi yaa nu fayal taal ub tawat ba mu fay",
                 "excerpt": "Sëriñ bi yaa nu fayal taal ub tawat ba mu fay",
                 "themes": [
@@ -2888,6 +3179,7 @@ window.authorsData = [
             },
             {
                 "id": "sëriñ_bi_yaw_ki_amey_xarbaax_aki_kemaan",
+                "added": "2026-07-09",
                 "title": "Sëriñ bi yaw ki ame’y xarbaax aki kemaan",
                 "excerpt": "Sëriñ bi yaw ki ame’y xarbaax aki kemaan - Sarax nu dëggati ay xarbaax aki kemaan",
                 "stanzaSize": 3,
@@ -2898,6 +3190,7 @@ window.authorsData = [
             },
             {
                 "id": "sëriñ_bi_yaw_ki_ma_may_loo_xamne_kenn_amu_ko",
+                "added": "2026-07-09",
                 "title": "Sëriñ bi yaw ki ma may loo xamne kenn amu ko",
                 "excerpt": "Sëriñ bi yaw ki ma may loo xamne kenn amu ko - Saw tag war na ma war goo xamne kenn xamu ko",
                 "themes": [
@@ -2907,6 +3200,7 @@ window.authorsData = [
             },
             {
                 "id": "sëriñ_bi_yaw_mii",
+                "added": "2026-07-09",
                 "title": "Sëriñ bi yaw mii",
                 "excerpt": "Sëriñ bi yaw mii - Sarax ma man mii",
                 "stanzaSize": 4,
@@ -2917,6 +3211,7 @@ window.authorsData = [
             },
             {
                 "id": "sëriñ_bi_yaw_mile_tabe",
+                "added": "2026-07-09",
                 "title": "Sëriñ bi yaw mile tabe",
                 "excerpt": "Sëriñ bi yaw mile tabe - Ba jiitu mbooleem ku tabe",
                 "stanzaSize": 4,
@@ -2927,6 +3222,7 @@ window.authorsData = [
             },
             {
                 "id": "sëriñ_bi_yaw_nanga_nu_may_ngir_yàlla",
+                "added": "2026-07-09",
                 "title": "Sëriñ bi yaw nanga nu may, Ngir Yàlla",
                 "excerpt": "Sëriñ bi yaw na nga nu may - Ngir Yàlla ak Yonnen ba tay",
                 "stanzaSize": 4,
@@ -2937,6 +3233,7 @@ window.authorsData = [
             },
             {
                 "id": "sëriñ_bi_yaw_yaa_war_a_sant_yàlla",
+                "added": "2026-07-09",
                 "title": "Sëriñ bi yaw yaa war a sant Yàlla",
                 "excerpt": "Sëriñ bi yaw yaa war a sant Yàlla - Ta yaw li tax nga war a sant Yàlla",
                 "themes": [
@@ -2946,6 +3243,7 @@ window.authorsData = [
             },
             {
                 "id": "sëriñ_bi_yee_ma_ta_may_ma_ag_farlu_waxtu_wu_jot",
+                "added": "2026-07-09",
                 "title": "Sëriñ bi yee ma ta may ma ag farlu waxtu wu jot",
                 "excerpt": "Sëriñ bi yee ma ta may ma’g farlu waxtu wu jot - Musal ma ci’y nelaw ak càggan kobas ma ma wéy",
                 "themes": [
@@ -2955,6 +3253,7 @@ window.authorsData = [
             },
             {
                 "id": "sëriñ_bi_yiw_wu_nu_xamul",
+                "added": "2026-07-09",
                 "title": "Sëriñ bi yiw wu nu xamul",
                 "excerpt": "Sëriñ bi yiw wu nu xamul",
                 "themes": [
@@ -2964,6 +3263,7 @@ window.authorsData = [
             },
             {
                 "id": "sëriñ_bu_nekk_yàl_na_bég",
+                "added": "2026-07-09",
                 "title": "Sëriñ bu nekk Yàl na bég",
                 "excerpt": "Sëriñ bu nekk Yàl na bég - Murit bu nekk Yàl na bég",
                 "themes": [
@@ -2973,6 +3273,7 @@ window.authorsData = [
             },
             {
                 "id": "sëriñ_day_woote_ibliis_di_woote",
+                "added": "2026-07-09",
                 "title": "Sëriñ day woote Ibliis di woote …",
                 "excerpt": "Sëriñ day woote Ibliis di woote …",
                 "themes": [
@@ -2982,6 +3283,7 @@ window.authorsData = [
             },
             {
                 "id": "sëriñ_masàmba_mbàkke",
+                "added": "2026-07-09",
                 "title": "Sëriñ Masàmba Mbàkke",
                 "excerpt": "Xarit bulay jariñookay lor asal jafe na - Xarit bulay may junnée-kay jariñ jafe na",
                 "themes": [
@@ -2991,6 +3293,7 @@ window.authorsData = [
             },
             {
                 "id": "sëriñ_ndaam_abdu_rahmaan_lo",
+                "added": "2026-07-09",
                 "title": "Sëriñ Ndaam Abdu Rahmaan LO",
                 "excerpt": "Sëriñ Ndaame, tay ji ma sàkkul la lëf - Ci Yonnen bi ak Yàlla ak Bàmba nag",
                 "themes": [
@@ -3000,6 +3303,7 @@ window.authorsData = [
             },
             {
                 "id": "sóobul_ngirum_àjjanay_waaxooka_lagg_aka_daw",
+                "added": "2026-07-09",
                 "title": "Sóobul ngirum Àjjanay waaxooka lagg aka daw",
                 "excerpt": "Sóobul ngirum Àjjanay waaxooka lagg aka daw - Ba tàbbi firdawsi biir ak biti door a taxaw",
                 "stanzaSize": 3,
@@ -3010,6 +3314,7 @@ window.authorsData = [
             },
             {
                 "id": "taqool_akum_njàpp_ak_tuub_ak_sikar_su_bari",
+                "added": "2026-07-09",
                 "title": "Taqool akum njàpp ak tuub ak sikar su bari",
                 "excerpt": "Taqool akum njàpp ak tuub ak sikar su bari - Tay damm sab seet akay daw gaayi tay lu bari",
                 "themes": [
@@ -3019,6 +3324,7 @@ window.authorsData = [
             },
             {
                 "id": "tawat_ja_deñ_na",
+                "added": "2026-07-09",
                 "title": "Tawat ja deñ na",
                 "excerpt": "Tawat ja deñ na - Coono ba wéy na",
                 "stanzaSize": 4,
@@ -3029,6 +3335,7 @@ window.authorsData = [
             },
             {
                 "id": "tawat_naa_samag_bon_ci_yaw_miy_fajal",
+                "added": "2026-07-09",
                 "title": "Tawat naa samag bon ci yaw miy fajal",
                 "excerpt": "Tawat naa samag bon ci yaw miy fajal - Nit ug bon, jugal faj ma yaa faj kune",
                 "stanzaSize": 3,
@@ -3039,6 +3346,7 @@ window.authorsData = [
             },
             {
                 "id": "tay_marsàndis_um_ngëram_maa_ngii_di_wékke_ni_xus",
+                "added": "2026-07-09",
                 "title": "Tay marsàndis um ngëram maa ngii di wékke ni xus",
                 "excerpt": "Tay marsàndis um ngëram maa ngii di wékké ni xus - Ku bëgg a jënd na indi’g njëg gu rëy gu rafet",
                 "themes": [
@@ -3048,6 +3356,7 @@ window.authorsData = [
             },
             {
                 "id": "tee_ngeen_a_far_muñ_sëriñ_baa_ngii_ñëw_ak_lu_rafet",
+                "added": "2026-07-09",
                 "title": "Tee ngeen a far muñ Sëriñ baa ngii ñëw ak lu rafet",
                 "excerpt": "Tee ngeen a far muñ Sëriñ baa ngii ñëw ak lu rafet - Bu ndey ñëwee, jooyi doomam dakk, léegi mu ñëw",
                 "stanzaSize": 3,
@@ -3058,6 +3367,7 @@ window.authorsData = [
             },
             {
                 "id": "toolub_sëriñ_baa_ngi_nii_yoolub_ku_koy_bay_a_ngii",
+                "added": "2026-07-09",
                 "title": "Toolub Sëriñ baa ngi nii yoolub ku koy bay a ngii",
                 "excerpt": "Toolub Sëriñ baa ngi nii yoolub ku koy bay a ngii - Toolam bi moo ndigal yoolam bi moo di ngëram",
                 "stanzaSize": 3,
@@ -3068,6 +3378,7 @@ window.authorsData = [
             },
             {
                 "id": "waajal_nga_gaayi_ta_waajoo_yaa_ka_doy_keemaan",
+                "added": "2026-07-09",
                 "title": "Waajal nga gaayi ta waajoo yaa ka doy keemaan",
                 "excerpt": "Waajal nga gaayi ta waajoo yaa ka doy keemaan - Fooral nga gaayi ta fooroo yaa ka doy keemaan",
                 "themes": [
@@ -3077,6 +3388,7 @@ window.authorsData = [
             },
             {
                 "id": "waa_jii_rusal_gaa_yi_xëy_jëm_àll_ngir_sa_ndigal",
+                "added": "2026-07-09",
                 "title": "Waa jii rusal gaa yi xëy jëm àll ngir sa ndigal",
                 "excerpt": "Waa jii rusal gaa yi xëy jëm àll ngir sa ndigal - Nga xëy di fëgg sa lal bii yaw di waaj a nelaw",
                 "stanzaSize": 3,
@@ -3087,6 +3399,7 @@ window.authorsData = [
             },
             {
                 "id": "weeru_koor",
+                "added": "2026-07-09",
                 "title": "Weeru Koor",
                 "excerpt": "Mbooloo mi gan ñëw na tay nun ñépp nan ko dalal Yaatal ko jublu ko ak mbég may ko yitte ju rëy",
                 "audio": {
@@ -3100,6 +3413,7 @@ window.authorsData = [
             },
             {
                 "id": "wut_leen_a_wut_bàrke_tay_muñ_wépp_tiis_ak_u_naaj",
+                "added": "2026-07-09",
                 "title": "Wut leen a wut bàrke tay muñ wépp tiis ak u naaj",
                 "excerpt": "Wut leen a wut bàrke tay muñ wépp tiis ak u naaj - Ab xol bu seddee boroomam fàtte tiis ak u naaj",
                 "themes": [
@@ -3109,6 +3423,7 @@ window.authorsData = [
             },
             {
                 "id": "wërsëg_njariñ_bàrke_mbooloo_gàmmu_daal_a_ko_am",
+                "added": "2026-07-09",
                 "title": "Wërsëg, njariñ, bàrke, mbooloo, Gàmmu daal a ko am",
                 "excerpt": "Wërsëg, njariñ, bàrke, mbooloo, Gàmmu daal a ko am - Màggal ko yaw, def ci loo man lépp, gan la gu baax",
                 "stanzaSize": 3,
@@ -3119,6 +3434,7 @@ window.authorsData = [
             },
             {
                 "id": "xalaase_ñoo_ngoogu_tay_yéeneeka_lott_ci_jëf",
+                "added": "2026-07-09",
                 "title": "Xalaase ñoo ngoogu tay yéeneeka lott ci jëf",
                 "excerpt": "Xalaase ñoo ngoogu tay yéeneeka lott ci jëf - Li ngay teere ngi, li ngay diglee ngi, dimbali nu",
                 "themes": [
@@ -3128,6 +3444,7 @@ window.authorsData = [
             },
             {
                 "id": "xamal_ni_taalibe_diineemay_gëm_ub_sëriñam",
+                "added": "2026-07-09",
                 "title": "Xamal ni taalibe diineemay gëm ub sëriñam",
                 "excerpt": "Xamal ni taalibe diineemay gëm ub sëriñam - Jox ko’g juram ak mbiram doyloo ko aw ndigalam",
                 "stanzaSize": 3,
@@ -3138,6 +3455,7 @@ window.authorsData = [
             },
             {
                 "id": "xamal_ni_yàlla_bu_tijjee_bunt_ken_du_ko_tëj",
+                "added": "2026-07-09",
                 "title": "Xamal ni Yàlla bu tijjee bunt ken du ko tëj",
                 "excerpt": "Xamal ni Yàlla bu tijjee bunt ken du ko tëj - Ta moo la tijjil asal buntub ngëram gëramal",
                 "stanzaSize": 3,
@@ -3148,6 +3466,7 @@ window.authorsData = [
             },
             {
                 "id": "xamal_say_ayib_te_far_say_ayib",
+                "added": "2026-07-09",
                 "title": "Xamal say ayib te far say ayib",
                 "excerpt": "Xamal say ayib te far say ayib - Te lii rekk a dig xam ludul lii du ag xam",
                 "themes": [
@@ -3157,6 +3476,7 @@ window.authorsData = [
             },
             {
                 "id": "xam_naa_ci_yaw_lu_ma_saf_am_naa_ci_yaw_lu_ma_saf",
+                "added": "2026-07-09",
                 "title": "Xam naa ci Yaw lu ma saf, am naa ci Yaw lu ma saf",
                 "excerpt": "Xam naa ci yaw lu ma saf, am naa ci yaw lu ma saf - Mos naa ci yaw lu ma saf, ŋëb naa la dootu ma ba",
                 "themes": [
@@ -3166,6 +3486,7 @@ window.authorsData = [
             },
             {
                 "id": "xam_naa_ne_ag_ñàkk_a_maandoo_bon_te_lëf_jaru_ko",
+                "added": "2026-07-09",
                 "title": "Xam naa ne ag ñàkk a maandoo bon te lëf jaru ko",
                 "excerpt": "Xam naa ne ag ñàkk a maandoo bon te lëf jaru ko",
                 "audio": {
@@ -3179,6 +3500,7 @@ window.authorsData = [
             },
             {
                 "id": "xarit_bul_tàmmal_yaw_sa_bopp_uw_lëjal",
+                "added": "2026-07-09",
                 "title": "Xarit bul tàmmal yaw sa bopp uw lëjal",
                 "excerpt": "Xarit bul tàmmal yaw sa bopp uw lëjal",
                 "themes": [
@@ -3188,6 +3510,7 @@ window.authorsData = [
             },
             {
                 "id": "xarit_defal_bàyyig_tawat_ak_sa_bakkan_muy_sag_tawat",
+                "added": "2026-07-09",
                 "title": "Xarit defal bàyyi’g tawat ak sa bakkan muy sag tawat",
                 "excerpt": "Xarit defal bàyyi’g tawat ak sa bakkan muy sag tawat - Bàyyi’g tawat doyna’g tawat doyloo ko wëllis di tawat",
                 "stanzaSize": 3,
@@ -3198,6 +3521,7 @@ window.authorsData = [
             },
             {
                 "id": "xarit_dëgg",
+                "added": "2026-07-09",
                 "title": "Xarit dëgg",
                 "excerpt": "Xarit dëgg bul gaddul ub tànk (1fr) nit - Ku gaddul nit ub taŋk gadduy loram",
                 "themes": [
@@ -3207,6 +3531,7 @@ window.authorsData = [
             },
             {
                 "id": "xarit_dëgg_yaw_bul_defub_tëddkat",
+                "added": "2026-07-09",
                 "title": "Xarit dëgg yaw bul defub tëddkat",
                 "excerpt": "Xarit dëgg yaw bul def ub tëddkat",
                 "themes": [
@@ -3216,6 +3541,7 @@ window.authorsData = [
             },
             {
                 "id": "xarit_dëgg_yewwul_ba_yewwuy_jariñ",
+                "added": "2026-07-09",
                 "title": "Xarit dëgg yewwul ba yewwuy jariñ",
                 "excerpt": "Xarit dëgg yewwul ba yewwuy jariñ",
                 "audio": {
@@ -3229,6 +3555,7 @@ window.authorsData = [
             },
             {
                 "id": "xarit_feddalil_gëm_feddalig_laxasaayati",
+                "added": "2026-07-09",
                 "title": "Xarit feddalil gëm feddali’g laxasaayati",
                 "excerpt": "Xarit feddalil gëm feddali’g laxasaayati - Ta dëddu ñi lay suxlooka suufooka ñormati",
                 "stanzaSize": 3,
@@ -3239,6 +3566,7 @@ window.authorsData = [
             },
             {
                 "id": "xarit_nit_ñi",
+                "added": "2026-07-09",
                 "title": "Xarit nit ñi",
                 "excerpt": "Xarit nit ñi ken mën la tax ñii gëram - Té ken man la tée ñii goreedeeka jëw",
                 "themes": [
@@ -3248,6 +3576,7 @@ window.authorsData = [
             },
             {
                 "id": "xarit_sëriñ_jëkër",
+                "added": "2026-07-09",
                 "title": "Xarit, Sëriñ, Jëkër",
                 "excerpt": "Xarit da lay xaral us lëf ciy yëfam ne la am",
                 "themes": [
@@ -3257,6 +3586,7 @@ window.authorsData = [
             },
             {
                 "id": "xarit_xarit_bala_ngaa_yeddaate_yaw_na_nga_nég",
+                "added": "2026-07-09",
                 "title": "Xarit xarit bala ngaa yeddaate yaw na nga nég",
                 "excerpt": "Xarit xarit bala ngaa yeddaate yaw na nga nég - Ba xam fanuy jaaye ay jëf, jëf ju fay xala jar",
                 "themes": [
@@ -3266,6 +3596,7 @@ window.authorsData = [
             },
             {
                 "id": "xarit_yàlla_yombul_te_moo_am_njariñ",
+                "added": "2026-07-09",
                 "title": "Xarit Yàlla yombul te moo am njariñ",
                 "excerpt": "Xarit Yàlla yombul te moo am njariñ - Wutil Yàlla yaw mii ba dee baa nga am",
                 "themes": [
@@ -3275,6 +3606,7 @@ window.authorsData = [
             },
             {
                 "id": "xastee_fi_xew_aki_fen",
+                "added": "2026-07-09",
                 "title": "Xastee fi xew aki fen",
                 "excerpt": "Xastee fi xew aki fen, ku mer di wax sa ayib, - Buy bég di wax lu la saf, loo xam ne lii gëmu ko",
                 "themes": [
@@ -3284,6 +3616,7 @@ window.authorsData = [
             },
             {
                 "id": "xëy_naa_la_gaawu_di_sàkkub_wallu_gaawe_ma_yaw",
+                "added": "2026-07-09",
                 "title": "Xëy naa la gaawu di sàkku’b wallu gaawe ma yaw",
                 "excerpt": "Xëy naa la gaawu di sàkku’b wallu gaawe ma yaw - Ni gaawe ag wallu wallul nag ci man suñu giir",
                 "stanzaSize": 3,
@@ -3294,6 +3627,7 @@ window.authorsData = [
             },
             {
                 "id": "yaaw_mii_murid_yi_la_wër",
+                "added": "2026-07-09",
                 "title": "Yaaw mii murid yi la wër",
                 "excerpt": "Yaw mii murid yi la wër, seetal ayib yi la wër - Tay ittewo ag setam, boo sàggane assaru",
                 "themes": [
@@ -3303,6 +3637,7 @@ window.authorsData = [
             },
             {
                 "id": "yaa_baaxi_benne_ta_sax_cay_wéy_di_wéy_aka_wéy",
+                "added": "2026-07-09",
                 "title": "Yaa baaxi benne ta sax cay wéy di wéy aka wéy",
                 "excerpt": "Yaa baaxi benne ta sax cay wéy di wéy aka wéy - Doo wéy ba wéy mukku, yaw yaa neexa way mat a way",
                 "stanzaSize": 3,
@@ -3313,6 +3648,7 @@ window.authorsData = [
             },
             {
                 "id": "yaa_denc_yaw_ndaw_sa",
+                "added": "2026-07-09",
                 "title": "Yaa denc yaw ndaw sa",
                 "excerpt": "Yaa denc yaw ndaw sa say kem daa ngorook a jamoo - Muy tog akay yakk, ngay mosleek a mos, sooyoo !",
                 "themes": [
@@ -3322,6 +3658,7 @@ window.authorsData = [
             },
             {
                 "id": "yaa_gën",
+                "added": "2026-07-09",
                 "title": "Sëriñ bi yaa gën alal..",
                 "excerpt": "Poème de louanges et d'allégeance exclusive soulignant la supériorité des richesses spirituelles sur les biens matériels.",
                 "audio": {
@@ -3335,6 +3672,7 @@ window.authorsData = [
             },
             {
                 "id": "yaa_gën_alal_gën_u_nit_fab_naala_wettalikoo",
+                "added": "2026-07-09",
                 "title": "Yaa gën alal gën u nit, fab naala wettalikoo",
                 "excerpt": "Yaa gën alal gën u nit, fab naala wettalikoo - Fab naala mottalikoo, amnaala, dootuma bon",
                 "stanzaSize": 3,
@@ -3345,6 +3683,7 @@ window.authorsData = [
             },
             {
                 "id": "yaa_gën_ci_aajo_kudul_yaw_ken_melul_ni_nga_mel",
+                "added": "2026-07-09",
                 "title": "Yaa gën ci aajo kudul yaw ken melul ni nga mel",
                 "excerpt": "Yaa gën ci aajo kudul yaw ken melul ni nga mel - Doo jàpp aajoy segël muy jëm ëlëg di forox",
                 "stanzaSize": 3,
@@ -3355,6 +3694,7 @@ window.authorsData = [
             },
             {
                 "id": "yaa_gën_luñuy_bëgg",
+                "added": "2026-07-09",
                 "title": "Yaa gën luñuy bëgg",
                 "excerpt": "Yaa gën luñuy bëgg aka wut - Yaa gën luñuy dox di mbébét",
                 "stanzaSize": 4,
@@ -3365,6 +3705,7 @@ window.authorsData = [
             },
             {
                 "id": "yaa_xam_ta_yaa_am_ta_yaa_dib_tab_xañoo_ñi_la_moy",
+                "added": "2026-07-09",
                 "title": "Yaa xam ta yaa am, ta yaa di’b tab, xañoo ñi la moy",
                 "excerpt": "Yaa xam ta yaa am, ta yaa di’b tab, xañoo ñi la moy - Xañoo ñi lay topp, waccoo kenn, ñépp nga may",
                 "themes": [
@@ -3374,6 +3715,7 @@ window.authorsData = [
             },
             {
                 "id": "yal_na_nu_far_tawat_gu_am",
+                "added": "2026-07-09",
                 "title": "Yal na nu far tawat gu am",
                 "excerpt": "Yal na nu far tawat gu am - Te feg tawat gu nar am",
                 "stanzaSize": 4,
@@ -3384,6 +3726,7 @@ window.authorsData = [
             },
             {
                 "id": "yaw_abdu_xaadr_laxasul",
+                "added": "2026-07-09",
                 "title": "Yaw Abdu Xaadr laxasul",
                 "excerpt": "Yaw Abdu Xaadir laxasul te aw a aw yoonu ndigal - Tey wattu pakk bu la fél ngir pakk yee gën a bari",
                 "themes": [
@@ -3393,6 +3736,7 @@ window.authorsData = [
             },
             {
                 "id": "yaw_ahmadul_xaali_déglul_nag_ma_wax_la_yaw_it",
+                "added": "2026-07-09",
                 "title": "Yaw ahmadul Xaali déglul nag ma wax la yaw it",
                 "excerpt": "Yaw ahmadul Xaali déglul nag ma wax la yaw it - Loo xamne lii boo ko toppee jub ta yëkkati ku",
                 "stanzaSize": 3,
@@ -3403,6 +3747,7 @@ window.authorsData = [
             },
             {
                 "id": "yaw_bàmba_dàqul_nub_murid_boo_xamne_day",
+                "added": "2026-07-09",
                 "title": "Yaw Bàmba dàqul nu’b murid boo xamne day",
                 "excerpt": "Yaw Bàmba dàqul nu’b murid boo xamne day - Dem kër jigéen aka bañ ligéey aka dox di kaf",
                 "stanzaSize": 3,
@@ -3413,6 +3758,7 @@ window.authorsData = [
             },
             {
                 "id": "yaw_foo_dajeeteek_u_nit_jàppal_sa_bopp_bu_wér",
+                "added": "2026-07-09",
                 "title": "Yaw foo dajeeteek u nit jàppal sa bopp bu wér",
                 "excerpt": "Yaw foo dajeeteek u nit jàppal sa bopp bu wér",
                 "themes": [
@@ -3422,6 +3768,7 @@ window.authorsData = [
             },
             {
                 "id": "yaw_ibra_xujja_wutal_ab_yar_ta_not_sa_bakkan",
+                "added": "2026-07-09",
                 "title": "Yaw Ibra xujja wutal ab yar ta not sa bakkan",
                 "excerpt": "Yaw Ibra xujja wutal ab yar ta not sa bakkan - Te daaldi xàjjiku daw ndax Yàlla Mbàkke nga raw",
                 "stanzaSize": 3,
@@ -3432,6 +3779,7 @@ window.authorsData = [
             },
             {
                 "id": "yaw_ki_nu_bind_ciy_nelaw",
+                "added": "2026-07-09",
                 "title": "Yaw ki nu bind ciy nelaw",
                 "excerpt": "Yaw ki nu bind ciy nelaw - Ba manuñoo ñàkk a nelaw",
                 "stanzaSize": 4,
@@ -3442,6 +3790,7 @@ window.authorsData = [
             },
             {
                 "id": "yaw_mii_di_sàkku_ngëram_luy_wéy_di_wéy_laxasul",
+                "added": "2026-07-09",
                 "title": "Yaw mii di sàkku ngëram luy wéy di wéy laxasul",
                 "excerpt": "Yaw mii di sàkku ngëram luy wéy di wéy laxasul - Ta sànni àdduna mii daa sànk waaju xamul",
                 "themes": [
@@ -3451,6 +3800,7 @@ window.authorsData = [
             },
             {
                 "id": "yaw_mii_fasoo_jot_ci_buur",
+                "added": "2026-07-09",
                 "title": "Yaw mii fasoo jot ci Buur",
                 "excerpt": "Yaw mii fasoo jot ci Buur ak xol ba Yàl na nga am - Xel ak ngor ak wollaréekub yar bu baax aku fit",
                 "themes": [
@@ -3460,6 +3810,7 @@ window.authorsData = [
             },
             {
                 "id": "yaw_miy_ligéeyal_ku_bëggul_lëf_sa_xel_bumu_dal",
+                "added": "2026-07-09",
                 "title": "Yaw miy ligéeyal ku bëggul lëf sa xel bumu dal",
                 "excerpt": "Yaw miy ligéeyal ku bëggul lëf sa xel bumu dal - Loo def def uw yiw mu mën laa sànni sànni sa jëf",
                 "stanzaSize": 3,
@@ -3470,6 +3821,7 @@ window.authorsData = [
             },
             {
                 "id": "yaw_miy_nelaw_te_xamoo_say_mbir_nangay_nelawe",
+                "added": "2026-07-09",
                 "title": "Yaw miy nelaw te xamoo say mbir nangay nelawe?",
                 "excerpt": "Yaw miy nelaw te xamoo say mbir nangay nelawe?",
                 "audio": {
@@ -3483,6 +3835,7 @@ window.authorsData = [
             },
             {
                 "id": "yaw_mustafaa_awma",
+                "added": "2026-07-09",
                 "title": "Yaw Mustafaa awma sag pay",
                 "excerpt": "Hommage et prière pour Serigne Moustapha Mbacké (le premier calife), saluant son rôle unificateur et sa dévotion au service de son père.",
                 "audio": null,
@@ -3493,6 +3846,7 @@ window.authorsData = [
             },
             {
                 "id": "yaw_ngën_ji_képp_kuy_ligéey",
+                "added": "2026-07-09",
                 "title": "Yaw ngën ji képp kuy ligéey",
                 "excerpt": "Yaw ngën ji képp kuy ligéey - Te gën ku nekk ab ligéey",
                 "stanzaSize": 4,
@@ -3503,6 +3857,7 @@ window.authorsData = [
             },
             {
                 "id": "yaw_ngën_ji_wéttalu_bët_tay_ngën_ji_wéttalu_xol",
+                "added": "2026-07-09",
                 "title": "Yaw ngën ji wéttalu bët tay ngën ji wéttalu xol",
                 "excerpt": "Yaw ngën ji wéttalu bët tay ngën ji wéttalu xol - Nekkal di wéttalu saa bët fàww ak sama xol",
                 "stanzaSize": 3,
@@ -3513,6 +3868,7 @@ window.authorsData = [
             },
             {
                 "id": "yaw_rekk_a_am_solo_aa_cam_jox_ma_sab_loxo_man",
+                "added": "2026-07-09",
                 "title": "Yaw rekk a am solo, aa cam jox ma sab loxo man",
                 "excerpt": "Yaw rekk a am solo, aa cam jox ma sab loxo man - Nu ànd wéy, ku la am sottal na yaa di ngañaay",
                 "stanzaSize": 3,
@@ -3523,6 +3879,7 @@ window.authorsData = [
             },
             {
                 "id": "yaw_xaali_xàllal_sa_digg_ak_yàlla_xàll_wu_set",
+                "added": "2026-07-09",
                 "title": "Yaw xaali xàllal sa digg ak Yàlla xàll wu set",
                 "excerpt": "Yaw xaali xàllal sa digg ak Yàlla xàll wu set - Wu jub ta yaa, aw ca nag ngir Yàlla aw gu rafet",
                 "themes": [
@@ -3532,6 +3889,7 @@ window.authorsData = [
             },
             {
                 "id": "yaw_yeete_kat_bile_yewwul_yaa_ngi_yeete_ba_far",
+                "added": "2026-07-09",
                 "title": "Yaw yeete kat bile, yewwul yaa ngi yeete ba far",
                 "excerpt": "Yaw yeete kat bile, yewwul yaa ngi yeete ba far - Dolliy nelaw ngir da ngaa nar kenn dootu nelaw",
                 "themes": [
@@ -3541,6 +3899,7 @@ window.authorsData = [
             },
             {
                 "id": "yaw_ŋoy_ci_yàlla_ak_ub_yonnentam_a_la_jig",
+                "added": "2026-07-09",
                 "title": "Yaw ŋoy ci Yàlla ak ub Yonnentam a la jig",
                 "excerpt": "Yaw ŋoy ci Yàlla ak ub Yonnentam a la jig - Nun ŋoy ci Yaw dong ak doyloo la rek a ñu jig",
                 "themes": [
@@ -3550,6 +3909,7 @@ window.authorsData = [
             },
             {
                 "id": "yàllaa_di_géej_ug_njariñ_goo_xam_ne_kenn_du_ko_as",
+                "added": "2026-07-09",
                 "title": "Yàllaa di géej ug njariñ goo xam ne kenn du ko as",
                 "excerpt": "Yàllaa di géej ug njariñ goo xam ne kenn du ko as",
                 "themes": [
@@ -3559,6 +3919,7 @@ window.authorsData = [
             },
             {
                 "id": "yàllaa_la_may_dund_akub_wér_may_ko_jaamu_wér",
+                "added": "2026-07-09",
                 "title": "Yàllaa la may dund akub wér may ko jaamu wér",
                 "excerpt": "Yàllaa la may dund akub wér may ko jaamu wér - Mbaa sax nga fay ko boram, boo dul may it war a fay",
                 "themes": [
@@ -3568,6 +3929,7 @@ window.authorsData = [
             },
             {
                 "id": "yàllaa_ñu_jox_ki_fi_sut",
+                "added": "2026-07-09",
                 "title": "Yàllaa ñu jox ki fi sut",
                 "excerpt": "Yàllaa nu jox ki fi sut, Yàllaa nu jox ki fi gën - Yàllaa nu jox ngir ngënéelam mbër mi fiy ubale",
                 "themes": [
@@ -3577,6 +3939,7 @@ window.authorsData = [
             },
             {
                 "id": "yàllante_may_xaj_su_ànd_ak_xejji_yàlla_ya_ndax",
+                "added": "2026-07-09",
                 "title": "Yàllante may xaj su ànd ak xejji Yàlla ya ndax",
                 "excerpt": "Yàllante may xaj su ànd ak xejji Yàlla ya ndax - Bu ñiy desal woo ma naa ‘éy éy’ te naa ma ‘xuri’",
                 "stanzaSize": 3,
@@ -3587,6 +3950,7 @@ window.authorsData = [
             },
             {
                 "id": "yàllante_tay_jile_may_suukar_nga_def_ma_kafe",
+                "added": "2026-07-09",
                 "title": "Yàllante tay jile may suukar, nga def ma kafe",
                 "excerpt": "Yàllante tay jile may suukar, nga def ma kafe - Mbaa sax ma nekk di sag ruu fàww tay sa yaram",
                 "themes": [
@@ -3596,6 +3960,7 @@ window.authorsData = [
             },
             {
                 "id": "yàlla_li_muy_def_sotti_na",
+                "added": "2026-07-09",
                 "title": "Yàlla li muy def sotti na",
                 "excerpt": "Yalla li muy def sotti na - Te lu mu dul def sotti na",
                 "stanzaSize": 4,
@@ -3606,6 +3971,7 @@ window.authorsData = [
             },
             {
                 "id": "yàlla_na_nu_yees_a_yees_a_yees",
+                "added": "2026-07-09",
                 "title": "Yàlla na nu yees a yees a yees",
                 "excerpt": "Yàl na nu yees a yees a yees - Te am ngëram lu yees a yees",
                 "stanzaSize": 4,
@@ -3616,6 +3982,7 @@ window.authorsData = [
             },
             {
                 "id": "yàlla_nii_cas_yermandeem_ak_xewalam_ni_ma_am",
+                "added": "2026-07-09",
                 "title": "Yàlla nii cas yermandeem ak xewalam ni ma am",
                 "excerpt": "Yàllaa ni cas yërmandeem ak xéewalam ni ma am - Yàl naani cas mbégam ak cantam gu rëy ni ko am !",
                 "themes": [
@@ -3625,6 +3992,7 @@ window.authorsData = [
             },
             {
                 "id": "yàl_naa_gëram_yàlla_ak_yonnen_ba_sant_sëriñ",
+                "added": "2026-07-09",
                 "title": "Yàl naa gëram Yàlla ak Yonnen ba sant Sëriñ",
                 "excerpt": "Yàl naa gëram Yàlla ak Yonnen ba sant Sëriñ - Tuubaa gëram ko ta doyloo fàww li nu ma may",
                 "stanzaSize": 3,
@@ -3635,6 +4003,7 @@ window.authorsData = [
             },
             {
                 "id": "yàl_na_nu_am_gëm_gu_wér_ak_jëf_ju_rafet",
+                "added": "2026-07-09",
                 "title": "Yàl na nu am gëm gu wér ak jëf ju rafet",
                 "excerpt": "Yàl na nu am gëm gu wér ak jëf ju rafet - Ak ngëram ak bàrke ta am mujj gu rafet",
                 "stanzaSize": 3,
@@ -3645,6 +4014,7 @@ window.authorsData = [
             },
             {
                 "id": "yàl_na_nu_waxtuy_juróom_daaldi_waxal_suñu_borooom",
+                "added": "2026-07-09",
                 "title": "Yàl na nu waxtuy juróom daaldi waxal suñu Borooom",
                 "excerpt": "Yàl na nu waxtuy juróom daaldi waxal suñu Borooom - Mu may nu ci’g baaxam juróom yoo xamne sedd nanu xol",
                 "stanzaSize": 3,
@@ -3655,6 +4025,7 @@ window.authorsData = [
             },
             {
                 "id": "yàl_na_nu_wuute_fàww_layoo_ba",
+                "added": "2026-07-09",
                 "title": "Yàl na nu wuute fàww layoo ba",
                 "excerpt": "Yàl na nu wuute fàww layoo ba - Te bañ a wuute mukk nuyóo ba",
                 "themes": [
@@ -3664,6 +4035,7 @@ window.authorsData = [
             },
             {
                 "id": "àddina_bëgg_na_laa_fab_waaye_yaw_nanga_bañ",
+                "added": "2026-07-09",
                 "title": "Àddina bëgg na laa fab waaye yaw nanga bañ",
                 "excerpt": "Àddina bëgg na laa fab waaye yaw nanga bañ",
                 "audio": {
@@ -3677,6 +4049,7 @@ window.authorsData = [
             },
             {
                 "id": "àddina_loo_ci_gis_it_day_wéy_nde_lëf_du_fi_sax",
+                "added": "2026-07-09",
                 "title": "Àddina loo ci gis it day wéy nde lëf du fi sax",
                 "excerpt": "Àddina loo ci gis it day wéy nde lëf du fi sax - Mootax lu neex ak lu neexul lépp sàmm ca ngor",
                 "themes": [
@@ -3686,6 +4059,7 @@ window.authorsData = [
             },
             {
                 "id": "àddina_moo_di_kër_ug_séytaane",
+                "added": "2026-07-09",
                 "title": "Àddina moo di kër ug séytaane",
                 "excerpt": "Àddina moo di kër ug séytaane maa la ko wax - Bis bo xëyee jekki ngir daw lor ñu fekk si la",
                 "themes": [
@@ -3695,6 +4069,7 @@ window.authorsData = [
             },
             {
                 "id": "àddina_moo_mën_a_nax_ndaw_nax_na_jopp_ku_xam",
+                "added": "2026-07-09",
                 "title": "Àddina moo mën a nax ndaw nax na jopp ku xam",
                 "excerpt": "Àddina moo mën a nax ndaw nax na jopp ku xam",
                 "audio": {
@@ -3708,6 +4083,7 @@ window.authorsData = [
             },
             {
                 "id": "àddina_yaw_waxal_ak_say_far_yu_bon_yi_la_nob",
+                "added": "2026-07-09",
                 "title": "Àddina yaw waxal ak say far yu bon yi la nob",
                 "excerpt": "Àddina yaw waxal ak say far yu bon yi la nob - Yëgal ne man mile firdawsee di ndaw si ma nob",
                 "themes": [
@@ -3717,6 +4093,7 @@ window.authorsData = [
             },
             {
                 "id": "àjjana_jaa_ngii",
+                "added": "2026-07-09",
                 "title": "Àjjana jaa ngii",
                 "excerpt": "Àjjana jaa ngii - Fu tedd faa ngii",
                 "stanzaSize": 4,
@@ -3727,6 +4104,7 @@ window.authorsData = [
             },
             {
                 "id": "ñaanal_sëriñ_mbay",
+                "added": "2026-07-09",
                 "title": "Ñaanal Sëriñ Mbay",
                 "excerpt": "Yal na nu fab mbay - Fàww ak ndamal mbay",
                 "stanzaSize": 4,
@@ -3737,6 +4115,7 @@ window.authorsData = [
             },
             {
                 "id": "ña_jebbaloon_yàlla_ak_yonent_ba_seeni_bakkan",
+                "added": "2026-07-09",
                 "title": "Ña jebbaloon Yàlla ak Yonent ba seeni bakkan",
                 "excerpt": "Ña jébbaloon Yalla ak Yonent ba seen i bakkan - Ak seeni jur raw nan ug ñakk ak lu dee si ragal",
                 "themes": [
@@ -3758,6 +4137,7 @@ window.authorsData = [
         "poems": [
             {
                 "id": "1_seex_fàllu",
+                "added": "2026-07-09",
                 "title": "Seex Fàllu",
                 "excerpt": "Wolofal Sëriñ Fàllu Mbàkke -Buur Yàlla tekkina medaayi Daamo  Takkal ko doom ja moo di seen imaamo",
                 "audio": {
@@ -3771,6 +4151,7 @@ window.authorsData = [
             },
             {
                 "id": "Boroomam",
+                "added": "2026-08-08",
                 "title": "Boroomam",
                 "excerpt": "Tàgg Sëriñ bi",
                 "audio": {
@@ -3784,6 +4165,7 @@ window.authorsData = [
             },
             {
                 "id": "bàkk_wi_sëriñ_fàllu",
+                "added": "2026-07-09",
                 "title": "Bàkk wi- Sëriñ Fàllu",
                 "excerpt": "Dégluleen tay ma bàkkati mbër",
                 "themes": [
@@ -3794,6 +4176,7 @@ window.authorsData = [
             },
             {
                 "id": "faahilun",
+                "added": "2026-08-08",
                 "title": "Bàkk Sëñ Mòodu Mustafaa",
                 "excerpt": "Faahilun Mufaahalatun",
                 "audio": null,
@@ -3805,6 +4188,7 @@ window.authorsData = [
             },
             {
                 "id": "huqal_bukaau_maarsiyya_sëñ_mòodu_mustafaa",
+                "added": "2026-07-09",
                 "title": "Huqal bukaa'u ( Maarsiyya Sëñ Mòodu Mustafaa)",
                 "excerpt": "Huqal bukaa’u  Xaaba rajaa u",
                 "audio": {
@@ -3819,6 +4203,7 @@ window.authorsData = [
             },
             {
                 "id": "jazaau_shakoor_geej",
+                "added": "2026-07-09",
                 "title": "Jazaa'u shakoor géej gi",
                 "excerpt": "Un chef-d'œuvre hagiographique retraçant l'exil maritime de Cheikh Ahmadou Bamba au Gabon, ses épreuves, ses victoires spirituelles et l'établissement des fondements du mouridisme.",
                 "audio": {
@@ -3832,6 +4217,7 @@ window.authorsData = [
             },
             {
                 "id": "jogal_muusa",
+                "added": "2026-07-09",
                 "title": "Jógal waa ji Muusaa",
                 "excerpt": "Une puissante exhortation spirituelle et introspective où l'auteur s'adresse à lui-même pour raviver sa ferveur, chanter les louanges de Cheikh Ahmadou Bamba et rappeler les exigences de la voie de la rectitude.",
                 "themes": [
@@ -3841,6 +4227,7 @@ window.authorsData = [
             },
             {
                 "id": "jooyi_wolof",
+                "added": "2026-08-08",
                 "title": "Jooyi wolof",
                 "excerpt": "Màrsiya Sëriñ bi",
                 "audio": {
@@ -3855,6 +4242,7 @@ window.authorsData = [
             },
             {
                 "id": "magal_yi",
+                "added": "2026-07-09",
                 "title": "Wolofal Maggal yi",
                 "excerpt": "Un recueil hagiographique d'envergure majeure structuré en chapitres, dédié à la sacralisation des temps forts de l'Islam et de l'histoire du mouridisme.",
                 "audio": {
@@ -3869,6 +4257,7 @@ window.authorsData = [
             },
             {
                 "id": "marsiya_masamba",
+                "added": "2026-07-09",
                 "title": "Marsiya Seex Ma-Sàmba Mbàkke",
                 "excerpt": "Une élégie funèbre (Maarsiya) poignante dédiée à Serigne Massamba Mbacké, frère et dévoué calligraphe de Cheikh Ahmadou Bamba, célébrant son rappel à Dieu et ses œuvres grandioses pour le mouridisme.",
                 "audio": {
@@ -3882,6 +4271,7 @@ window.authorsData = [
             },
             {
                 "id": "marsiya_seex_ndaam",
+                "added": "2026-07-09",
                 "title": "Maarsiya Seex Ndaam",
                 "excerpt": "Une élégie funèbre et un hommage vibrant rendu à Serigne Abdu Rahmane Lô (Seex Ndaam), éminent maître coranique de la communauté mouride.",
                 "audio": {
@@ -3895,6 +4285,7 @@ window.authorsData = [
             },
             {
                 "id": "marsiyya_seex_ibra_faal",
+                "added": "2026-07-10",
                 "title": "Marsiyya Seex Ibra Faal",
                 "excerpt": "àddina ndax day bëgg a jeex - am gaa yu baax yeey bëgg a jeex",
                 "stanzaSize": 4,
@@ -3906,6 +4297,7 @@ window.authorsData = [
             },
             {
                 "id": "matlabul_haajaati",
+                "added": "2026-08-08",
                 "title": "Matlabul Haajaati",
                 "excerpt": "Wolofal ci Sëriñ bi ak njabootam",
                 "audio": {
@@ -3919,6 +4311,7 @@ window.authorsData = [
             },
             {
                 "id": "mk_baarzan",
+                "added": "2026-07-09",
                 "title": "Baarzan",
                 "excerpt": "Ab leeral : Amna bunt yu nu indiwul ngir li ñu nekk ci làkkum araab.",
                 "audio": {
@@ -3932,6 +4325,7 @@ window.authorsData = [
             },
             {
                 "id": "mk_marsiya_ceerno",
+                "added": "2026-07-09",
                 "title": "Maarsiya Maam Ceerno",
                 "excerpt": "Une élégie funèbre poignante et historique dédiée à Thierno Birahim Mbacké (Maam Ceerno), bras droit de Cheikh Ahmadou Bamba, célébrant ses vertus et son héritage spirituel.",
                 "audio": {
@@ -3945,6 +4339,7 @@ window.authorsData = [
             },
             {
                 "id": "mk_ndenkane_fallu",
+                "added": "2026-07-09",
                 "title": "Ndenkaane Sëriñ Fàllu",
                 "excerpt": "Mboolem muriy yi nekk fii ak ya fa Xaay...",
                 "audio": {
@@ -3959,6 +4354,7 @@ window.authorsData = [
             },
             {
                 "id": "njuuj_njaaj",
+                "added": "2026-07-09",
                 "title": "Njuuj Njaaj",
                 "excerpt": "Wolofal Sëriñ Tuuba",
                 "themes": [
@@ -3969,6 +4365,7 @@ window.authorsData = [
             },
             {
                 "id": "sangub_jigeen",
+                "added": "2026-08-08",
                 "title": "Sangub jigéen ñi",
                 "excerpt": "Wolofal Soxna Jaara Buso la boo xamni Sëriñ Muusaa Ka ak Soxna Ami Seex bint Seexul Xadiim ñoo ko bokk bind",
                 "audio": {
@@ -3982,6 +4379,7 @@ window.authorsData = [
             },
             {
                 "id": "soxna_may",
+                "added": "2026-07-09",
                 "title": "Ma def bëyit yii Soxna May",
                 "excerpt": "Un poème de dévotion et d'hommage dédié à Sokhna Maymouna Mbacké, célébrant sa lignée sainte et implorant des bénédictions sur elle.",
                 "audio": {
@@ -3996,6 +4394,7 @@ window.authorsData = [
             },
             {
                 "id": "wolofal_jumaa_ji",
+                "added": "2026-07-09",
                 "title": "Wolofal Jumaa Ji",
                 "excerpt": "Un poème qui retrace la construction de la grande mosquée de Touba",
                 "audio": {
@@ -4009,6 +4408,7 @@ window.authorsData = [
             },
             {
                 "id": "xarnu_bi",
+                "added": "2026-08-08",
                 "title": "Xarnu bi",
                 "excerpt": "Xarnu bi.",
                 "audio": null,
@@ -4020,6 +4420,7 @@ window.authorsData = [
             },
             {
                 "id": "Yaasin",
+                "added": "2026-08-08",
                 "title": "Yaasin",
                 "excerpt": "Tàgg Yonnen bi ASWS",
                 "audio": {
@@ -4045,6 +4446,7 @@ window.authorsData = [
         "poems": [
             {
                 "id": "marsiya_soxna_xadi_mbakke",
+                "added": "2026-07-09",
                 "title": "Marsiya Soxna Xadi Mbàkke",
                 "excerpt": "Bismil ilaahi ma def tay ay bëyit si mbirum - Bintul Xaddimi rasuululaahi moo waare",
                 "audio": {
@@ -4058,6 +4460,7 @@ window.authorsData = [
             },
             {
                 "id": "marsiyya_soxna_joob_mbakke",
+                "added": "2026-07-09",
                 "title": "Marsiyya Soxna Joob Mbàkke",
                 "excerpt": "Ma ñëw fi def marsiyab koo xamni kii gisumab - Kemam si rakk yi ak magg yi ak ñi di maasam",
                 "audio": {
@@ -4071,6 +4474,7 @@ window.authorsData = [
             },
             {
                 "id": "maymuunatul_bintul_xadiim",
+                "added": "2026-07-09",
                 "title": "Maymuunatul bintul Xadiim",
                 "excerpt": "Maymuunatul bintul Xadiim - War na la foo toll di jéem",
                 "stanzaSize": 4,
@@ -4085,6 +4489,7 @@ window.authorsData = [
             },
             {
                 "id": "ramadaan",
+                "added": "2026-07-09",
                 "title": "Ramadaan",
                 "excerpt": "Un poème sur le mois béni de Ramadan composé par Sokhna Maymuuna Mbacké Al Kubra.",
                 "themes": [
@@ -4094,6 +4499,7 @@ window.authorsData = [
             },
             {
                 "id": "siyaare_naawel_ak_poroxaan",
+                "added": "2026-07-09",
                 "title": "Siyaare Naawel ak Poroxaan",
                 "excerpt": "Alhamdu wa shukru mahal lilaahi - Alal Xadiimi wa Rasuulilaahi",
                 "audio": {
@@ -4107,6 +4513,7 @@ window.authorsData = [
             },
             {
                 "id": "siyaare_naawel_ak_poroxaan_bis",
+                "added": "2026-07-09",
                 "title": "Siyaare Naawel ak Poroxaan bis",
                 "excerpt": "Bismil ilaahi noo ngi santaat Yàlla - Cant gu rëy goo xamni am na yilla",
                 "audio": {
@@ -4120,6 +4527,7 @@ window.authorsData = [
             },
             {
                 "id": "tawfeex",
+                "added": "2026-07-09",
                 "title": "Tawfeex",
                 "excerpt": "Sëriñ bi yaa ma taxa jug - Su ma tëdee nga di ma rog",
                 "stanzaSize": 4,
@@ -4134,6 +4542,7 @@ window.authorsData = [
             },
             {
                 "id": "weeru_gammu",
+                "added": "2026-07-09",
                 "title": "Weeru Gàmmu",
                 "excerpt": "Bismil ilaahi waxal alhamdulilaahi - Fi shahri mawlidihil muhtaari Yallaahu",
                 "audio": {
@@ -4147,6 +4556,7 @@ window.authorsData = [
             },
             {
                 "id": "weeru_gammu_bis",
+                "added": "2026-07-09",
                 "title": "Weeru Gàmmu bis",
                 "excerpt": "Bismil ilaahi ma way man weeru gàmmu wi ndax - Sëriñ bi dàbbali saab ñag sëkk të ruurma",
                 "audio": {
@@ -4160,6 +4570,7 @@ window.authorsData = [
             },
             {
                 "id": "weeru_koor_ak_serign_tuuba",
+                "added": "2026-07-09",
                 "title": "Weeru koor ak Sëriñ Tuuba",
                 "excerpt": "Bismil ilaahi ci barkep Seexuna mi nu gën - Tey Xaadimal Mustafal Muxtaari xeetali nu",
                 "audio": {
