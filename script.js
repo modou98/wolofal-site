@@ -86,6 +86,8 @@ const app = {
             // Si un poème était affiché en attente de son texte, on le re-rend
             if (app.state.currentView === 'reader') {
                 app.render('reader', app.state.currentPoemId);
+            } else if (app.state.currentView === 'home' && !app.state.searchQuery) {
+                app.fillHomeVerse();
             }
         } catch (e) {
             console.error('Impossible de charger le texte des poèmes :', e);
@@ -541,17 +543,308 @@ const app = {
                     <a href="/apropos" onclick="app.navigate('about'); return false;">En savoir plus &rarr;</a>
                 </div>
 
+                ${app.homeStatsHtml()}
+                ${app.homeResumeHtml()}
+                <div id="home-verse"></div>
+                ${app.homeThemesHtml()}
                 ${app.homeNewPoemsHtml()}
 
                 <div class="authors-grid">
                     ${authorsHtml || '<p style="text-align:center; grid-column: 1/-1;">Aucun résultat trouvé.</p>'}
                 </div>
 
+                ${app.homeFavsHtml()}
                 <div id="home-videos"></div>
             `;
             app.initReveal(container);
+            app.initCounters(container);
+            if (app.state.contentLoaded) app.fillHomeVerse();
             app.fillHomeVideos();
         }
+    },
+
+    // ---------- Aides communes (poèmes, stockage local, partage) ----------
+
+    allPoems: () => {
+        const all = [];
+        authorsData.forEach(author => author.poems.forEach(poem => all.push({ poem, author })));
+        return all;
+    },
+
+    hashStr: (s) => {
+        let h = 0;
+        for (let i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) >>> 0;
+        return h;
+    },
+
+    store: {
+        get: (key, fallback) => {
+            try {
+                const raw = localStorage.getItem(key);
+                return raw === null ? fallback : JSON.parse(raw);
+            } catch (e) { return fallback; }
+        },
+        set: (key, value) => {
+            try { localStorage.setItem(key, JSON.stringify(value)); } catch (e) { /* stockage indisponible */ }
+        }
+    },
+
+    poemUrl: (poemId) => `https://wolofalyi.com${app.routeToPath('reader', poemId)}`,
+
+    // Carte compacte d'un poème (rangées "nouveautés", "favoris", "à lire aussi")
+    poemMiniCard: (poem, author, badge) => {
+        const esc = app.videosEsc;
+        return `
+            <a class="new-poem-card" href="${app.routeToPath('reader', poem.id)}" onclick="app.navigate('reader', '${poem.id}'); return false;">
+                <span class="new-poem-badge">${esc(badge)}</span>
+                <span class="new-poem-title">${esc(poem.title)}</span>
+                <span class="new-poem-author">${esc(author.name)}</span>
+                ${poem.excerpt ? `<span class="new-poem-excerpt">${esc(poem.excerpt)}</span>` : ''}
+            </a>`;
+    },
+
+    // Strophes d'un poème, découpées comme à l'affichage (voir parsePoemContent)
+    poemStanzas: (poem) => {
+        const size = poem.stanzaSize || 2;
+        const stanzas = [];
+        let cur = [];
+        const flush = () => {
+            if (!cur.length) return;
+            if (size > 0 && cur.length % size === 0) {
+                for (let i = 0; i < cur.length; i += size) stanzas.push(cur.slice(i, i + size));
+            } else {
+                stanzas.push(cur);
+            }
+            cur = [];
+        };
+        for (const line of (poem.content || '').split('\n')) {
+            const t = line.trim();
+            if (t === '' || t.startsWith('## ')) flush();
+            else cur.push(t);
+        }
+        flush();
+        return stanzas;
+    },
+
+    // ---------- Accueil : compteurs, reprise de lecture, vers du jour, thèmes, favoris ----------
+
+    homeStatsHtml: () => {
+        const poems = authorsData.reduce((n, a) => n + a.poems.length, 0);
+        const manuscripts = (window.manuscriptsData || []).length;
+        const tile = (n, label) => `<div class="stat"><span class="stat-num" data-count="${n}">${n}</span><span class="stat-label">${label}</span></div>`;
+        return `<div class="home-stats reveal">
+            ${tile(poems, 'poèmes')}
+            ${tile(authorsData.length, 'auteurs')}
+            ${manuscripts ? tile(manuscripts, 'manuscrits') : ''}
+        </div>`;
+    },
+
+    // Anime les nombres de .stat-num de 0 à leur valeur quand ils deviennent visibles
+    initCounters: (root) => {
+        const nums = root.querySelectorAll('.stat-num[data-count]');
+        const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (reduce || !('IntersectionObserver' in window)) return;
+        const run = (el) => {
+            const target = parseInt(el.dataset.count, 10);
+            const start = performance.now();
+            const dur = 1300;
+            const tick = (now) => {
+                const p = Math.min(1, (now - start) / dur);
+                el.textContent = Math.round(target * (1 - Math.pow(1 - p, 3))).toLocaleString('fr-FR');
+                if (p < 1) requestAnimationFrame(tick);
+            };
+            requestAnimationFrame(tick);
+        };
+        const io = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    run(entry.target);
+                    io.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.6 });
+        nums.forEach(el => { el.textContent = '0'; io.observe(el); });
+    },
+
+    homeResumeHtml: () => {
+        const last = app.store.get('wolofal_last', null);
+        if (!last) return '';
+        const { author, poem } = app.findAuthorAndPoemById(last.id);
+        if (!poem) return '';
+        const esc = app.videosEsc;
+        return `<a class="resume-card reveal" href="${app.routeToPath('reader', poem.id)}" onclick="app.navigate('reader', '${poem.id}'); return false;">
+            <span class="resume-label">Reprendre ma lecture</span>
+            <span class="resume-title">${esc(poem.title)} <span class="resume-author">— ${esc(author.name)}</span></span>
+            <span class="resume-go">&rarr;</span>
+        </a>`;
+    },
+
+    // Poème + strophe du jour : même choix pour tous les visiteurs, change à minuit
+    verseOfDay: () => {
+        const all = app.allPoems().filter(({ poem }) => poem.content).sort((a, b) => a.poem.id.localeCompare(b.poem.id));
+        if (!all.length) return null;
+        const d = new Date();
+        const day = Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 86400000);
+        for (let k = 0; k < all.length; k++) {
+            const pick = all[(day * 7919 + k) % all.length];
+            const stanzas = app.poemStanzas(pick.poem).filter(s => {
+                const len = s.join(' ').length;
+                return s.length >= 2 && s.length <= 6 && len >= 30 && len <= 320;
+            });
+            if (stanzas.length) return { ...pick, lines: stanzas[day % stanzas.length] };
+        }
+        return null;
+    },
+
+    fillHomeVerse: () => {
+        const slot = document.getElementById('home-verse');
+        if (!slot) return;
+        const v = app.verseOfDay();
+        if (!v) return;
+        const esc = app.videosEsc;
+        app.state.verseOfDay = v;
+        slot.innerHTML = `<section class="home-verse reveal">
+            <span class="home-verse-label">Vers du jour</span>
+            <blockquote class="home-verse-text">${v.lines.map(esc).join('<br>')}</blockquote>
+            <div class="home-verse-src">— ${esc(v.poem.title)}, ${esc(v.author.name)}</div>
+            <div class="home-verse-actions">
+                <a class="verse-btn" href="${app.routeToPath('reader', v.poem.id)}" onclick="app.navigate('reader', '${v.poem.id}'); return false;">Lire le poème &rarr;</a>
+                <button class="verse-btn verse-wa" onclick="app.shareVerseOfDay()">${app.waIcon} Partager</button>
+            </div>
+        </section>`;
+        app.initReveal(slot);
+    },
+
+    shareVerseOfDay: () => {
+        const v = app.state.verseOfDay;
+        if (v) app.shareOnWhatsApp(v.poem.id, v.lines.join('\n'));
+    },
+
+    homeThemesHtml: () => {
+        const counts = app.countPoemsByTheme();
+        const top = (window.themesData || [])
+            .map(t => ({ t, n: counts[t.name] || 0 }))
+            .filter(x => x.n > 0)
+            .sort((a, b) => b.n - a.n)
+            .slice(0, 6);
+        if (!top.length) return '';
+        const esc = app.videosEsc;
+        const pills = top.map(({ t, n }) => `<a class="theme-pill" href="${app.routeToPath('theme', t.id)}" onclick="app.navigate('theme', '${t.id}'); return false;">${esc(t.name.split(' (')[0])} <span class="theme-pill-count">${n}</span></a>`).join('');
+        return `<div class="home-themes reveal">
+            <span class="home-themes-label">Parcourir par thème</span>
+            <div class="theme-pills">${pills}<a class="theme-pill theme-pill-all" href="/themes" onclick="app.navigate('themes'); return false;">Tous les thèmes &rarr;</a></div>
+        </div>`;
+    },
+
+    homeFavsHtml: () => {
+        const favs = app.getFavs();
+        const cards = favs.map(id => app.findAuthorAndPoemById(id)).filter(x => x.poem)
+            .map(({ poem, author }) => app.poemMiniCard(poem, author, '♥ Favori')).join('');
+        if (!cards) return '';
+        return `<div class="reveal">${app.videoRow('Mes favoris', cards)}</div>`;
+    },
+
+    // ---------- Favoris, partage, poème au hasard ----------
+
+    getFavs: () => app.store.get('wolofal_favs', []),
+
+    toggleFav: (poemId, btn) => {
+        let favs = app.getFavs();
+        if (favs.includes(poemId)) favs = favs.filter(id => id !== poemId);
+        else favs.unshift(poemId);
+        app.store.set('wolofal_favs', favs);
+        if (btn) app.paintFavButton(btn, favs.includes(poemId));
+    },
+
+    paintFavButton: (btn, isFav) => {
+        btn.classList.toggle('is-fav', isFav);
+        btn.innerHTML = isFav ? '♥ Dans mes favoris' : '♡ Ajouter aux favoris';
+        btn.setAttribute('aria-pressed', isFav ? 'true' : 'false');
+    },
+
+    waIcon: '<svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.8-.7-1.4-1.6-1.6-1.9-.2-.3 0-.4.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15l-1.4 5 5.2-1.4A10 10 0 1 0 12 2z"/></svg>',
+
+    // Ouvre WhatsApp avec le texte (strophe éventuelle) + titre, auteur et lien du poème
+    shareOnWhatsApp: (poemId, text) => {
+        const { author, poem } = app.findAuthorAndPoemById(poemId);
+        if (!poem) return;
+        const msg = (text ? `« ${text} »\n\n` : '') + `${poem.title} — ${author.name}\n${app.poemUrl(poemId)}`;
+        window.open('https://wa.me/?text=' + encodeURIComponent(msg), '_blank', 'noopener');
+    },
+
+    shareStanza: (btn) => {
+        const el = btn.closest('.poem-stanza');
+        if (!el) return;
+        const clone = el.cloneNode(true);
+        clone.querySelectorAll('.stanza-share').forEach(n => n.remove());
+        clone.querySelectorAll('br').forEach(br => br.replaceWith('\n'));
+        app.shareOnWhatsApp(app.state.currentPoemId, clone.textContent.trim());
+    },
+
+    copyPoemLink: (poemId, btn) => {
+        const url = app.poemUrl(poemId);
+        const done = () => {
+            if (!btn) return;
+            const old = btn.innerHTML;
+            btn.innerHTML = '✓ Lien copié';
+            setTimeout(() => { btn.innerHTML = old; }, 1800);
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(url).then(done, () => window.prompt('Copiez ce lien :', url));
+        } else {
+            window.prompt('Copiez ce lien :', url);
+        }
+    },
+
+    randomPoem: () => {
+        const all = app.allPoems().filter(({ poem }) => poem.id !== app.state.currentPoemId);
+        if (!all.length) return;
+        const { poem } = all[Math.floor(Math.random() * all.length)];
+        app.navigate('reader', poem.id);
+    },
+
+    // ---------- Page poème : "À lire aussi" et vidéo liée ----------
+
+    relatedPoemsHtml: (poem, author) => {
+        const themes = poem.themes || [];
+        let pool = app.allPoems().filter(x => x.poem.id !== poem.id && (x.poem.themes || []).some(t => themes.includes(t)));
+        // ordre pseudo-aléatoire mais stable pour un poème donné
+        const rank = (x) => app.hashStr(x.poem.id + '|' + poem.id);
+        pool.sort((a, b) => rank(a) - rank(b));
+        let picks = pool.slice(0, 3);
+        if (picks.length < 3) {
+            const same = author.poems.filter(p => p.id !== poem.id && !picks.some(x => x.poem.id === p.id))
+                .map(p => ({ poem: p, author })).sort((a, b) => rank(a) - rank(b));
+            picks = picks.concat(same).slice(0, 3);
+        }
+        const idx = author.poems.findIndex(p => p.id === poem.id);
+        const next = author.poems.length > 1 ? author.poems[(idx + 1) % author.poems.length] : null;
+        const esc = app.videosEsc;
+        return `
+            <section class="related">
+                <h3 class="related-title">À lire aussi</h3>
+                <div class="related-grid">
+                    ${picks.map(x => app.poemMiniCard(x.poem, x.author, (x.poem.themes || [])[0] ? x.poem.themes[0].split(' (')[0] : 'Poème')).join('')}
+                </div>
+                ${next ? `<a class="related-next" href="${app.routeToPath('reader', next.id)}" onclick="app.navigate('reader', '${next.id}'); return false;">Poème suivant de ${esc(author.name)} : <strong>${esc(next.title)}</strong> &rarr;</a>` : ''}
+            </section>`;
+    },
+
+    // Cherche dans les vidéos de la chaîne celle dont le titre contient celui du poème
+    fillPoemVideo: async (poem) => {
+        const norm = (s) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+        const title = norm(poem.title);
+        if (title.length < 14) return;
+        let data;
+        try { data = await app.loadVideosData(); } catch (e) { return; }
+        const seen = new Map();
+        (data.videos || []).forEach(v => seen.set(v.id, v));
+        (data.playlists || []).forEach(pl => (pl.videos || []).forEach(v => seen.set(v.id, v)));
+        const audioStr = JSON.stringify(poem.audio || '');
+        const match = [...seen.values()].find(v => norm(v.title).includes(title) && !audioStr.includes(v.id));
+        const slot = document.getElementById('poem-video');
+        if (!match || !slot || app.state.currentPoemId !== poem.id) return;
+        slot.innerHTML = `<div class="poem-video"><h4>▶ Vidéo de la chaîne</h4>${app.videoCard(match)}</div>`;
     },
 
     // Rangée "Derniers poèmes ajoutés" (date d'ajout calculée par build_data.py)
@@ -565,14 +858,7 @@ const app = {
         const latest = all.slice(0, 10);
         if (!latest.length) return '';
         const fmt = (iso) => new Date(iso + 'T00:00:00').toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
-        const esc = app.videosEsc;
-        const cards = latest.map(({ poem, author }) => `
-            <a class="new-poem-card" href="${app.routeToPath('reader', poem.id)}" onclick="app.navigate('reader', '${poem.id}'); return false;">
-                <span class="new-poem-badge">Nouveau · ${fmt(poem.added)}</span>
-                <span class="new-poem-title">${esc(poem.title)}</span>
-                <span class="new-poem-author">${esc(author.name)}</span>
-                ${poem.excerpt ? `<span class="new-poem-excerpt">${esc(poem.excerpt)}</span>` : ''}
-            </a>`).join('');
+        const cards = latest.map(({ poem, author }) => app.poemMiniCard(poem, author, `Nouveau · ${fmt(poem.added)}`)).join('');
         return `<div class="reveal">${app.videoRow('Derniers poèmes ajoutés', cards)}</div>`;
     },
 
@@ -593,6 +879,13 @@ const app = {
         const links = `${stats}<a class="vrow-all" href="/videos" onclick="app.navigate('videos'); return false;">Toutes les vidéos &rarr;</a>`;
         slot.innerHTML = `<div class="reveal">${app.videoRow('Dernières vidéos', data.videos.slice(0, 10).map(v => app.videoCard(v)).join(''), links)}</div>`;
         app.initReveal(slot);
+
+        // Compteur "vidéos" ajouté aux chiffres clés une fois la chaîne connue
+        const statsEl = document.querySelector('.home-stats');
+        if (statsEl && /^\d+$/.test(String(ch.videoCount || '')) && !statsEl.querySelector('[data-yt]')) {
+            statsEl.insertAdjacentHTML('beforeend', `<div class="stat" data-yt="1"><span class="stat-num" data-count="${ch.videoCount}">${ch.videoCount}</span><span class="stat-label">vidéos</span></div>`);
+            app.initCounters(statsEl);
+        }
     },
 
     // Animation d'apparition au défilement (désactivée si l'utilisateur réduit les animations)
@@ -1202,6 +1495,11 @@ const app = {
                         <div class="reader-header" style="margin-bottom:2rem; text-align:left;">
                             <h1 class="reader-title" style="font-size:2.5rem;">${poem.title}</h1>
                             <div class="reader-author">par ${author.name}</div>
+                            <div class="reader-actions">
+                                <button class="ctrl-btn fav-btn" onclick="app.toggleFav('${poem.id}', this)">♡ Ajouter aux favoris</button>
+                                <button class="ctrl-btn wa-btn" onclick="app.shareOnWhatsApp('${poem.id}')">${app.waIcon} WhatsApp</button>
+                                <button class="ctrl-btn" onclick="app.copyPoemLink('${poem.id}', this)">🔗 Copier le lien</button>
+                            </div>
                         </div>
                         
                         <div class="archive-info" style="margin-bottom:2rem; font-size:0.95rem; color:var(--text-color); opacity:0.8; line-height:1.6;">
@@ -1213,7 +1511,9 @@ const app = {
                         ${tocHtml}
 
                         ${poem.audio ? app.renderAudio(poem.audio) : ''}
-                        
+
+                        <div id="poem-video"></div>
+
                         ${poem.manuscript ? `
                         <div class="manuscript-placeholder">
                             ${manuscriptIsPdf ? `
@@ -1256,10 +1556,18 @@ const app = {
                                 &uarr; Remonter en haut
                             </button>
                         </div>
+
+                        ${app.relatedPoemsHtml(poem, author)}
                     </div>
                 </div>
             </div>
         `;
+
+        // Favori, reprise de lecture et vidéo liée
+        const favBtn = container.querySelector('.fav-btn');
+        if (favBtn) app.paintFavButton(favBtn, app.getFavs().includes(poem.id));
+        app.store.set('wolofal_last', { id: poem.id, t: Date.now() });
+        app.fillPoemVideo(poem);
 
         const query = app.state.searchQuery;
         if (query && app.state.totalHighlights > 0) {
@@ -1482,15 +1790,16 @@ const app = {
         // Un paragraphe (lignes non vides consécutives) n'est redécoupé par StanzaSize
         // que si ça tombe juste (multiple exact) : sinon on le garde entier, pour ne
         // pas casser une strophe irrégulière déjà délimitée par des lignes vides.
+        const shareBtn = `<button class="stanza-share" onclick="app.shareStanza(this)" title="Partager cette strophe sur WhatsApp" aria-label="Partager cette strophe sur WhatsApp">${app.waIcon}</button>`;
         function flushStanza() {
             if (currentStanzaLines.length === 0) return;
             if (stanzaSize > 0 && currentStanzaLines.length % stanzaSize === 0) {
                 for (let i = 0; i < currentStanzaLines.length; i += stanzaSize) {
                     const chunk = currentStanzaLines.slice(i, i + stanzaSize);
-                    parsedContent += `<div class="poem-stanza">${chunk.join('<br>')}</div>`;
+                    parsedContent += `<div class="poem-stanza">${chunk.join('<br>')}${shareBtn}</div>`;
                 }
             } else {
-                parsedContent += `<div class="poem-stanza">${currentStanzaLines.join('<br>')}</div>`;
+                parsedContent += `<div class="poem-stanza">${currentStanzaLines.join('<br>')}${shareBtn}</div>`;
             }
             currentStanzaLines = [];
         }
