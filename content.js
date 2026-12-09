@@ -5316,6 +5316,20 @@ window.authorsData = [
                 "slug": "marsiya-maam-faati-mbàkke"
             },
             {
+                "id": "ndenkaane_soxna_may",
+                "title": "Ndenkaane Soxna May",
+                "excerpt": "Déglul ma denk la nga dolikoo ko - Koo man a doon deel dollikoo ka yokku",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/-pvEgZfY0dE"
+                },
+                "themes": [
+                    "Diggante Sëriñ ak Taalibéem (Relation entre le taalibe et son Sëriñ)",
+                    "Yar (Éducation)"
+                ],
+                "slug": "ndenkaane-soxna-may"
+            },
+            {
                 "id": "ndenkaanu_seex_mustafaa",
                 "added": "2026-12-10",
                 "title": "Ndenkaanu Seex Mustafaa",
@@ -5332,6 +5346,7 @@ window.authorsData = [
             },
             {
                 "id": "sant_seex_fàllu",
+                "added": "2026-12-10",
                 "title": "Sant Seex Fàllu",
                 "excerpt": "Te sant Seexu Fàllu Mbàkke defna - Jaloore yoo xam ni ngëneelam rëy na",
                 "audio": {
