@@ -5316,6 +5316,20 @@ window.authorsData = [
                 "slug": "marsiya-maam-faati-mbàkke"
             },
             {
+                "id": "ndenkaanu_seex_mustafaa",
+                "title": "Ndenkaanu Seex Mustafaa",
+                "excerpt": "Man Soxna May Bintul Xadiimil Mustafaa - May bëgg bind la ma seexu Mustafaa",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/E_GjU7NAcsE"
+                },
+                "themes": [
+                    "Diggante Sëriñ ak Taalibéem (Relation entre le taalibe et son Sëriñ)",
+                    "Jaamu Yàlla (Adoration, zikr, julli, koor, sarax, gàmmu...)"
+                ],
+                "slug": "ndenkaanu-seex-mustafaa"
+            },
+            {
                 "id": "sant_serigne_bi",
                 "added": "2026-12-09",
                 "title": "Sant Serigne bi",

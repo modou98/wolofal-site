@@ -38,7 +38,7 @@ Musiiba yeek balaa yi nañ ci mucc
 Nook sunu njaboot gii bu nu kenn di mocc
 
 Mootax ba maa ngi dellu sant Yàlla
-Moom mi ma sopplo ku xam ka Yàlla
+Moom mi ma sopploo ku xam ka Yàlla
 
 Gëm Yàlla ak bëgg donoy Rasuulu
 Luma masa am moom la, ñoom laa woolu
