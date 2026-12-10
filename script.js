@@ -564,16 +564,17 @@ const app = {
                     <p>Découvrez les voix qui ont façonné la littérature Wolofal.</p>
                 </div>
 
+                ${app.homeNewPoemsHtml()}
+                ${app.homeResumeHtml()}
+                <div id="home-verse"></div>
+
                 <div class="home-intro">
                     <p>Wolofal yi est une archive numérique dédiée à la poésie religieuse en Wolofal (l'écriture ajami du wolof), transmise par les grandes figures du mouridisme. Le site rassemble textes, manuscrits originaux et enregistrements audio pour préserver et transmettre ce patrimoine.</p>
                     <a href="/apropos" onclick="app.navigate('about'); return false;">En savoir plus &rarr;</a>
                 </div>
 
                 ${app.homeStatsHtml()}
-                ${app.homeResumeHtml()}
-                <div id="home-verse"></div>
                 ${app.homeThemesHtml()}
-                ${app.homeNewPoemsHtml()}
 
                 <div class="authors-grid">
                     ${authorsHtml || '<p style="text-align:center; grid-column: 1/-1;">Aucun résultat trouvé.</p>'}
@@ -871,6 +872,7 @@ const app = {
         const slot = document.getElementById('poem-video');
         if (!match || !slot || app.state.currentPoemId !== poem.id) return;
         slot.innerHTML = `<div class="poem-video"><h4>▶ Vidéo de la chaîne</h4>${app.videoCard(match)}</div>`;
+        const fold = slot.closest('.media-fold'); if (fold) fold.classList.add('has-media');
     },
 
     // Rangée "Derniers poèmes ajoutés" (date d'ajout calculée par build_data.py)
@@ -1541,6 +1543,8 @@ const app = {
                         
                         ${tocHtml}
 
+                        <details class="media-fold${(poem.audio || poem.manuscript) ? ' has-media' : ''}">
+                        <summary>▶ Écouter, voir la vidéo ou le manuscrit</summary>
                         ${poem.audio ? app.renderAudio(poem.audio) : ''}
 
                         <div id="poem-video"></div>
@@ -1572,6 +1576,7 @@ const app = {
                                 `}
                         </div>
                         ` : ''}
+                        </details>
                     </div>
                     
                     <div class="archive-text-pane" style="scroll-behavior: smooth;">
@@ -1599,6 +1604,9 @@ const app = {
         if (favBtn) app.paintFavButton(favBtn, app.getFavs().includes(poem.id));
         app.store.set('wolofal_last', { id: poem.id, t: Date.now() });
         app.fillPoemVideo(poem);
+        // Médias : repliés sur téléphone (le poème doit être visible sans défiler), ouverts sur grand écran
+        const mediaFold = container.querySelector('.media-fold');
+        if (mediaFold) mediaFold.open = window.matchMedia('(min-width: 769px)').matches;
 
         const query = app.state.searchQuery;
         if (query && app.state.totalHighlights > 0) {
