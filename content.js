@@ -4864,6 +4864,33 @@ window.authorsData = [
                 "slug": "jazaau-shakoor-géej-gi"
             },
             {
+                "id": "jazaa_u_shakoor_jéeri_ji",
+                "title": "Jazaa'u shakoor jéeri ji",
+                "excerpt": "Yéen murit Muusa Kallamulaahi - Ne mi ngi dellu tuub li wajhilaahi",
+                "audio": [
+                    {
+                        "label": "Partie 1 (Vidéo)",
+                        "url": "https://youtu.be/Kz3EIBJz4fQ",
+                        "type": "youtube"
+                    },
+                    {
+                        "label": "Partie 2 (Vidéo)",
+                        "url": "https://youtu.be/H_uzw8IXHQM",
+                        "type": "youtube"
+                    },
+                    {
+                        "label": "Partie 3 (Vidéo)",
+                        "url": "https://youtu.be/p8MMLp6nbWM",
+                        "type": "youtube"
+                    }
+                ],
+                "themes": [
+                    "Sëriñ bi",
+                    "Taarix"
+                ],
+                "slug": "jazaau-shakoor-jéeri-ji"
+            },
+            {
                 "id": "jogal_muusa",
                 "added": "2026-07-09",
                 "title": "Jógal waa ji Muusaa",
@@ -5067,6 +5094,15 @@ window.authorsData = [
                 ],
                 "stanzaSize": 4,
                 "slug": "ma-def-bëyit-yii-soxna-may"
+            },
+            {
+                "id": "waa_ji_muusaa_bul_fàtte_waa_ja_fa_tuubaa",
+                "title": "Waa ji Muusaa bul fàtte waa ja fa Tuubaa",
+                "excerpt": "Waa ji Muusaa bul fàtte waa ja fa Tuubaa - Moo la tee faatu moo la tee yalwaani",
+                "themes": [
+                    "Diggante Sëriñ ak Taalibéem (Relation entre le taalibe et son Sëriñ)"
+                ],
+                "slug": "waa-ji-muusaa-bul-fàtte-waa-ja-fa-tuubaa"
             },
             {
                 "id": "wolofal_jumaa_ji",
@@ -5317,6 +5353,7 @@ window.authorsData = [
             },
             {
                 "id": "ndenkaane_soxna_may",
+                "added": "2026-12-10",
                 "title": "Ndenkaane Soxna May",
                 "excerpt": "Déglul ma denk la nga dolikoo ko - Koo man a doon deel dollikoo ka yokku",
                 "audio": {

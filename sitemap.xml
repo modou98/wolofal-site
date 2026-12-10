@@ -2276,6 +2276,11 @@
         <priority>0.5</priority>
     </url>
     <url>
+        <loc>https://wolofalyi.com/serigne-moussa-ka/jazaau-shakoor-j%C3%A9eri-ji</loc>
+        <changefreq>yearly</changefreq>
+        <priority>0.5</priority>
+    </url>
+    <url>
         <loc>https://wolofalyi.com/serigne-moussa-ka/j%C3%B3gal-waa-ji-muusaa</loc>
         <changefreq>yearly</changefreq>
         <priority>0.5</priority>
@@ -2347,6 +2352,11 @@
     </url>
     <url>
         <loc>https://wolofalyi.com/serigne-moussa-ka/ma-def-b%C3%AByit-yii-soxna-may</loc>
+        <changefreq>yearly</changefreq>
+        <priority>0.5</priority>
+    </url>
+    <url>
+        <loc>https://wolofalyi.com/serigne-moussa-ka/waa-ji-muusaa-bul-f%C3%A0tte-waa-ja-fa-tuubaa</loc>
         <changefreq>yearly</changefreq>
         <priority>0.5</priority>
     </url>
