@@ -15,7 +15,7 @@ const SHELL_URLS = [
     '/script.js?v=14',
     '/content.js?v=14',
     '/manifest.json',
-    '/assets/logo_wolofal_3d.png?v=1',
+    '/assets/logo_smj.png?v=1',
     '/assets/icons/icon-192.png',
     '/assets/icons/icon-512.png'
 ];
