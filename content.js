@@ -180,9 +180,8 @@ window.authorsData = [
                 "slug": "njàmme-gòor-nga-jaajëfe-waay"
             },
             {
-                "id": "saadikh_dafay_nangoo_xalam",
-                "added": "2026-12-09",
-                "title": "Saadikh dafay nangoo xalam",
+                "id": "saadix_dafay_nangoo_xalam",
+                "title": "Saadix dafay nangoo xalam",
                 "excerpt": "Saadix da fay nangoo xalam, dëkkal lu baax ci am xelam. - Tey rafetal yéeney xolam, bu dee sikkar xolam xalam.",
                 "audio": {
                     "type": "youtube",
@@ -191,7 +190,7 @@ window.authorsData = [
                 "themes": [
                     "Jaamu Yàlla (Adoration, zikr, julli, koor, sarax, gàmmu...)"
                 ],
-                "slug": "saadikh-dafay-nangoo-xalam"
+                "slug": "saadix-dafay-nangoo-xalam"
             },
             {
                 "id": "santaane",

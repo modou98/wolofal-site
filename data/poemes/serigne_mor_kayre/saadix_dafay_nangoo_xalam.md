@@ -1,4 +1,4 @@
-Title: Saadikh dafay nangoo xalam
+Title: Saadix dafay nangoo xalam
 Excerpt: Saadix da fay nangoo xalam, dëkkal lu baax ci am xelam. - Tey rafetal yéeney xolam, bu dee sikkar xolam xalam.
 Audio: https://youtu.be/TiNpVW_FAaI
 Theme: Jaamu Yàlla (Adoration, zikr, julli, koor, sarax, gàmmu...)

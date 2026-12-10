@@ -495,6 +495,10 @@ def generate_prerender(authors, poem_contents, themes=(), manuscripts=()):
     # _redirects : regles 200 (rewrite, URL inchangee) puis repli SPA. Pour les slugs
     # accentues on ecrit la forme brute ET la forme encodee (selon ce que Netlify compare).
     lines = ['# Genere par build_data.py : pages pre-rendues (_pre/) puis repli SPA.']
+    # Anciennes adresses (titre corrige) : redirection permanente vers la nouvelle
+    LEGACY_REDIRECTS = [('/serigne-mor-kayre/saadikh-dafay-nangoo-xalam', '/serigne-mor-kayre/saadix-dafay-nangoo-xalam')]
+    for old, new in LEGACY_REDIRECTS:
+        lines.append(f'{old}  {new}  301!')
     for raw, enc, target in rules:
         status = '200!' if raw == '/' else '200'   # '/' : index.html existe, il faut forcer
         lines.append(f'{raw}  {target}  {status}')
