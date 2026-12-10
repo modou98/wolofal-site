@@ -1821,7 +1821,8 @@ const app = {
         // Un paragraphe (lignes non vides consécutives) n'est redécoupé par StanzaSize
         // que si ça tombe juste (multiple exact) : sinon on le garde entier, pour ne
         // pas casser une strophe irrégulière déjà délimitée par des lignes vides.
-        const shareBtn = `<button class="stanza-share" onclick="app.shareStanza(this)" title="Partager cette strophe sur WhatsApp" aria-label="Partager cette strophe sur WhatsApp">${app.waIcon}</button>`;
+        // Pas de bouton de partage sur chaque strophe (trop charge) : le partage se fait au niveau du poème
+        const shareBtn = '';
         function flushStanza() {
             if (currentStanzaLines.length === 0) return;
             if (stanzaSize > 0 && currentStanzaLines.length % stanzaSize === 0) {

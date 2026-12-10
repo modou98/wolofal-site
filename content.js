@@ -4865,6 +4865,7 @@ window.authorsData = [
             },
             {
                 "id": "jazaa_u_shakoor_jéeri_ji",
+                "added": "2026-12-10",
                 "title": "Jazaa'u shakoor jéeri ji",
                 "excerpt": "Yéen murit Muusa Kallamulaahi - Ne mi ngi dellu tuub li wajhilaahi",
                 "audio": [
@@ -5097,6 +5098,7 @@ window.authorsData = [
             },
             {
                 "id": "waa_ji_muusaa_bul_fàtte_waa_ja_fa_tuubaa",
+                "added": "2026-12-10",
                 "title": "Waa ji Muusaa bul fàtte waa ja fa Tuubaa",
                 "excerpt": "Waa ji Muusaa bul fàtte waa ja fa Tuubaa - Moo la tee faatu moo la tee yalwaani",
                 "themes": [
