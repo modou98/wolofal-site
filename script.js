@@ -463,7 +463,23 @@ const app = {
         el.textContent = JSON.stringify(data);
     },
 
+    // Statistiques de visites (GoatCounter, sans cookie). Le site change de page sans
+    // recharger : on compte chaque nouveau chemin a la main (no_onload dans index.html).
+    // Un re-rendu du meme chemin (ex. apres chargement du texte) n'est pas recompte.
+    trackView: () => {
+        const path = window.location.pathname;
+        if (app.state.lastTrackedPath === path) return;
+        app.state.lastTrackedPath = path;
+        const send = () => {
+            const gc = window.goatcounter;
+            if (gc && gc.count) gc.count({ path, title: document.title });
+        };
+        if (window.goatcounter && window.goatcounter.count) send();
+        else window.addEventListener('load', send, { once: true });
+    },
+
     render: (view, param = null) => {
+        setTimeout(app.trackView, 0); // apres que le titre de la page soit a jour
         app.state.currentView = view;
         app.state.lastRenderedPath = window.location.pathname;
         const container = document.getElementById('app');
