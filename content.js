@@ -80,6 +80,7 @@ window.authorsData = [
             },
             {
                 "id": "xasida_hikaaya",
+                "added": "2026-12-11",
                 "title": "Xasida Hikaaya",
                 "excerpt": "Hikaayab meloy taar ya mooy dundi cër - Hikaayab meloy gaa ya mooy toj xëtar",
                 "themes": [
@@ -5657,6 +5658,7 @@ window.authorsData = [
             },
             {
                 "id": "muhaddamaatu_wolofal",
+                "added": "2026-12-11",
                 "title": "Muhaddamaatu Wolofal",
                 "excerpt": "Ma jóg man te fas yéenee liggéeyal Sëriñ Tuubaa - Ku xam Yàlla gëm Yonnen liggéeyal Sëriñ Tuubaa",
                 "audio": {
@@ -5817,7 +5819,30 @@ window.authorsData = [
                 "slug": "ma-def-bëyit-yii-soxna-may"
             },
             {
+                "id": "sëriñ_bi_noo_ngi_lay_dagaan",
+                "title": "Sëriñ bi noo ngi lay dagaan",
+                "excerpt": "Sëriñ bi noo ngi lay dagaan - Te di la xaaraan ak a ñaan",
+                "audio": [
+                    {
+                        "label": "Sëriñ Khadim Gueye (Vidéo)",
+                        "url": "https://youtu.be/G8128HskL6U",
+                        "type": "youtube"
+                    },
+                    {
+                        "label": "Sëriñ Ibrahima Lo (Vidéo)",
+                        "url": "https://youtu.be/RxZpNAwk0Cc",
+                        "type": "youtube"
+                    }
+                ],
+                "themes": [
+                    "Sëriñ bi",
+                    "Jaamu Yàlla (Adoration, zikr, julli, koor, sarax, gàmmu...)"
+                ],
+                "slug": "sëriñ-bi-noo-ngi-lay-dagaan"
+            },
+            {
                 "id": "taxmis_su_ngeen_déglu_woon",
+                "added": "2026-12-11",
                 "title": "Taxmis (Su ngeen déglu woon)",
                 "excerpt": "Su ngéen déglu woon tay jii nu laabiire gaa yu baax - Yi naa ay wolof baaxul te rëy day sewal ku baax",
                 "audio": {
@@ -5894,6 +5919,7 @@ window.authorsData = [
             },
             {
                 "id": "yaw_soxna_maymuunatu",
+                "added": "2026-12-11",
                 "title": "Yaw Soxna Maymuunatu",
                 "excerpt": "Yaw Soxna Maymuunatu man Muusal kaliim -Tay maa ngi ñaan nga tiim sa maas gii bil xadiim",
                 "audio": {
@@ -5988,6 +6014,7 @@ window.authorsData = [
             },
             {
                 "id": "sa_xaritub_xol_bi_di_shëhru_ramadaan",
+                "added": "2026-12-11",
                 "title": "Sa xaritub xol bi di shëhru ramadaan",
                 "excerpt": "Bismi ilaahi ya lëzii laa rabbaa - Siwaahuwal muhtaaril abdul xibba",
                 "audio": {
