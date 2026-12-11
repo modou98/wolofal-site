@@ -77,6 +77,8 @@ const app = {
 
         app.loadContents();
 
+        app.setupInstallButton();
+
         // Enregistre le service worker (PWA) : rend le site installable et
         // relancable instantanement. N'echoue pas silencieusement le reste de
         // l'app si le navigateur ne le supporte pas ou si ca rate.
@@ -87,6 +89,46 @@ const app = {
                 });
             });
         }
+    },
+
+    // Bouton "Installer l'appli" dans le pied de page (PWA).
+    // Android/Chrome : declenche l'invite d'installation native.
+    // iPhone/iPad (Safari) : pas d'invite possible, on affiche la marche a suivre.
+    // Rien n'est affiche si l'appli est deja installee (mode standalone).
+    setupInstallButton: () => {
+        const footer = document.querySelector('footer');
+        if (!footer) return;
+        const standalone = window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
+        if (standalone) return;
+
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'install-btn';
+        btn.hidden = true;
+        btn.textContent = '📲 Installer l\'appli';
+        footer.appendChild(btn);
+
+        let deferredPrompt = null;
+        window.addEventListener('beforeinstallprompt', (e) => {
+            e.preventDefault();
+            deferredPrompt = e;
+            btn.hidden = false;
+        });
+        btn.addEventListener('click', async () => {
+            if (deferredPrompt) {
+                deferredPrompt.prompt();
+                await deferredPrompt.userChoice;
+                deferredPrompt = null;
+                btn.hidden = true;
+            } else {
+                alert('Pour installer l\'appli : touchez le bouton Partager de Safari, puis « Sur l\'écran d\'accueil ».');
+            }
+        });
+        window.addEventListener('appinstalled', () => { btn.hidden = true; });
+
+        const ua = navigator.userAgent;
+        const isIOS = /iPad|iPhone|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+        if (isIOS) btn.hidden = false;
     },
 
     // Charge le texte des poèmes en arrière-plan et le fusionne dans authorsData.

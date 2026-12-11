@@ -1,13 +1,13 @@
-// Service worker "app shell" : rend le site installable et relançable
-// instantanément (PWA), mais ne met PAS en cache le texte des poèmes
-// (data/poemes_content.json) de façon agressive : il faut du réseau pour lire
-// un poème. Seule la coquille (HTML/CSS/JS/icônes) fonctionne hors-ligne.
+// Service worker : rend le site installable (PWA) et lisible hors-ligne.
+// Coquille (HTML/CSS/JS/icônes) ET texte des poèmes (data/poemes_content.json)
+// sont gardés en cache pour la lecture hors-ligne ; les vidéos YouTube et les
+// manuscrits externes demandent toujours une connexion.
 //
-// Strategie reseau-d'abord partout (sauf /data/, jamais mis en cache) : les
+// Strategie reseau-d'abord partout : les
 // visiteurs en ligne ont toujours la derniere version, le cache ne sert que
 // de repli hors-ligne. Pas besoin de bumper CACHE_NAME a chaque modif de
 // script.js/style.css pour eviter une version perimee.
-const CACHE_NAME = 'wolofal-shell-v2';
+const CACHE_NAME = 'wolofal-shell-v3';
 const SHELL_URLS = [
     '/',
     '/index.html',
@@ -15,6 +15,7 @@ const SHELL_URLS = [
     '/script.js?v=14',
     '/content.js?v=14',
     '/manifest.json',
+    '/data/poemes_content.json',
     '/assets/logo_smj.png?v=1',
     '/assets/icons/icon-192.png',
     '/assets/icons/icon-512.png'
@@ -53,9 +54,19 @@ self.addEventListener('fetch', (event) => {
         return;
     }
 
-    // Ne jamais mettre en cache les donnees (texte des poemes, JSON) : toujours
-    // le reseau, conformement au choix "coquille seule" (pas de lecture hors-ligne).
+    // Donnees (texte des poemes, JSON) : reseau d'abord (toujours la derniere
+    // version en ligne), copie en cache pour la lecture hors-ligne. Le cache est
+    // rafraichi a chaque reponse reseau reussie.
     if (url.pathname.startsWith('/data/')) {
+        event.respondWith(
+            fetch(request).then((response) => {
+                if (response.ok) {
+                    const clone = response.clone();
+                    caches.open(CACHE_NAME).then((cache) => cache.put(request, clone));
+                }
+                return response;
+            }).catch(() => caches.match(request, { ignoreSearch: true }))
+        );
         return;
     }
 
@@ -70,6 +81,6 @@ self.addEventListener('fetch', (event) => {
                 caches.open(CACHE_NAME).then((cache) => cache.put(request, clone));
             }
             return response;
-        }).catch(() => caches.match(request))
+        }).catch(() => caches.match(request, { ignoreSearch: true }))
     );
 });

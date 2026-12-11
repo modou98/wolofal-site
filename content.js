@@ -5820,6 +5820,7 @@ window.authorsData = [
             },
             {
                 "id": "sëriñ_bi_noo_ngi_lay_dagaan",
+                "added": "2026-12-11",
                 "title": "Sëriñ bi noo ngi lay dagaan",
                 "excerpt": "Sëriñ bi noo ngi lay dagaan - Te di la xaaraan ak a ñaan",
                 "audio": [

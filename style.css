@@ -413,6 +413,21 @@ footer {
     margin-top: 4rem;
 }
 
+.install-btn {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.6rem 1.2rem;
+    border: 1px solid var(--accent-color);
+    border-radius: 999px;
+    background: transparent;
+    color: var(--accent-text);
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+.install-btn:hover { background: var(--accent-color); color: #fff; }
+.install-btn[hidden] { display: none; }
+
 /* Partner banner (Murid Mind) */
 .partner-banner {
     display: flex;
