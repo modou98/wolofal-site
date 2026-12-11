@@ -181,6 +181,7 @@ window.authorsData = [
             },
             {
                 "id": "saadix_dafay_nangoo_xalam",
+                "added": "2026-12-10",
                 "title": "Saadix dafay nangoo xalam",
                 "excerpt": "Saadix da fay nangoo xalam, dëkkal lu baax ci am xelam. - Tey rafetal yéeney xolam, bu dee sikkar xolam xalam.",
                 "audio": {
