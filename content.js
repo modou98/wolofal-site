@@ -10,6 +10,48 @@ window.authorsData = [
         "slug": "cheikh-samba-diarra-mbaye",
         "poems": [
             {
+                "id": "gànnaar",
+                "title": "Gànnaar",
+                "excerpt": "Ba Seex kawee gaa ña cig mbaax ak ci diine ak it - Mu bëbëlug tabe fii muy yol ba Gànnaaraa",
+                "audio": [
+                    {
+                        "label": "Partie 1 (Vidéo)",
+                        "url": "https://youtu.be/f4NmC2hH-eE",
+                        "type": "youtube"
+                    },
+                    {
+                        "label": "Partie 2 (Vidéo)",
+                        "url": "https://youtu.be/nTnRtoEyfYk",
+                        "type": "youtube"
+                    },
+                    {
+                        "label": "Partie 3 (Vidéo)",
+                        "url": "https://youtu.be/wEHAmeY2-uU",
+                        "type": "youtube"
+                    },
+                    {
+                        "label": "Partie 4 (Vidéo)",
+                        "url": "https://youtu.be/ugOmSd957m4",
+                        "type": "youtube"
+                    },
+                    {
+                        "label": "Partie 5 (Vidéo)",
+                        "url": "https://youtu.be/qzUsuuesdb0",
+                        "type": "youtube"
+                    },
+                    {
+                        "label": "Partie 6 (Vidéo)",
+                        "url": "https://youtu.be/PvNyx0QZTGE",
+                        "type": "youtube"
+                    }
+                ],
+                "themes": [
+                    "Taarix",
+                    "Sëriñ bi"
+                ],
+                "slug": "gànnaar"
+            },
+            {
                 "id": "jazboul_majzoob",
                 "added": "2026-07-09",
                 "title": "Jazboul Majzoob",
@@ -643,6 +685,7 @@ window.authorsData = [
             },
             {
                 "id": "bu_lëf_desul_lu_dul_di_wax",
+                "added": "2026-12-11",
                 "title": "Bu lëf desul lu dul di wax",
                 "excerpt": "Bu lëf desul lu dul di wax - ñépp di waj wajee ka wax",
                 "audio": {
@@ -1281,6 +1324,7 @@ window.authorsData = [
             },
             {
                 "id": "jigeen_balaa_baax_nangoo_dem_dàgga",
+                "added": "2026-12-11",
                 "title": "Jigeen balaa baax nangoo dem dàgga",
                 "excerpt": "Jigeen balaa baax nangoo dem dàgga tey rooti - Tey togg jox sëriñam balaa tilim foooti",
                 "audio": {
@@ -2225,6 +2269,7 @@ window.authorsData = [
             },
             {
                 "id": "ma_tagg_bàmba_ak_waxi_bàmba_ak_jëfi_bàmba",
+                "added": "2026-12-11",
                 "title": "Ma tagg Bàmba ak waxi Bàmba ak jëfi Bàmba",
                 "excerpt": "Ma tag Bàmba - Ak wax i Bàmba",
                 "audio": {
@@ -2591,6 +2636,7 @@ window.authorsData = [
             },
             {
                 "id": "murit_lu_ko_war",
+                "added": "2026-12-11",
                 "title": "Murit lu ko war",
                 "excerpt": "Murit luko war, tuubuk moyam, sant ag mayam - Rafet njort, sax cik njub lu dul lii warul murit !",
                 "audio": {
@@ -2903,6 +2949,7 @@ window.authorsData = [
             },
             {
                 "id": "ndenkaane_muhammadu_gueye",
+                "added": "2026-12-11",
                 "title": "Ndenkaane Muhammadu Gueye",
                 "excerpt": "ma jog defal saa xarit bii nak lu ñépp di gis - ngir ab xarit ku ko am war ko defal lu ñu gis",
                 "audio": {
@@ -3178,6 +3225,7 @@ window.authorsData = [
             },
             {
                 "id": "sa_baaya_ngay_bég_ci_yaw_mustafaa",
+                "added": "2026-12-11",
                 "title": "Sa baaya ngay bég ci yaw Mustafaa",
                 "excerpt": "\"Rafet nga jëf, rafetub xol, Yàlla yal na la fay - Te may la, wis la ba ndab loo am ni dell'aku yiw",
                 "audio": {
@@ -3259,6 +3307,7 @@ window.authorsData = [
             },
             {
                 "id": "seereel_fasoo_namaa_jub",
+                "added": "2026-12-11",
                 "title": "Seereel ! Fasoo namaa jub",
                 "excerpt": "Seereel ! - fasoo nama jub",
                 "audio": {
@@ -5018,6 +5067,7 @@ window.authorsData = [
             },
             {
                 "id": "maam_soxna_jaara_buso",
+                "added": "2026-12-11",
                 "title": "Maam Soxna Jaara Buso",
                 "excerpt": "Xerawlu leen nu sant Soxna Jaara - Ngir moo nu may li tax nu sampi daara",
                 "audio": {

@@ -111,6 +111,11 @@
         <priority>0.7</priority>
     </url>
     <url>
+        <loc>https://wolofalyi.com/cheikh-samba-diarra-mbaye/g%C3%A0nnaar</loc>
+        <changefreq>yearly</changefreq>
+        <priority>0.5</priority>
+    </url>
+    <url>
         <loc>https://wolofalyi.com/cheikh-samba-diarra-mbaye/jazboul-majzoob</loc>
         <changefreq>yearly</changefreq>
         <priority>0.5</priority>
