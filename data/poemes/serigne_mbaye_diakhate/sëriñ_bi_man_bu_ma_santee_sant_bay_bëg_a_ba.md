@@ -1,5 +1,6 @@
 Title: Sëriñ bi man bu ma santee sant bay bëg a ba
 Excerpt: Sëriñ bi man bu ma santee sant bay bëg a ba - Ngay jàppi yëf di ma jox yaw mii te doo xam a ba
+Audio: https://youtu.be/7JQMXEJEKiM
 StanzaSize: 3
 Theme: Ngëram ak Sant (Gratitude et reconnaissance)
 ---

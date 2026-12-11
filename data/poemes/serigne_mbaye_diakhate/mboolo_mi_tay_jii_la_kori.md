@@ -1,5 +1,6 @@
 Title: Mboolo mi tay jii la kori
 Excerpt: Mbooloo mi tay jii la kori - Nan sant Yàlla lu bari
+Audio: https://youtu.be/2ogolAYsbx8
 StanzaSize: 4
 Theme: Jaamu Yàlla (Adoration, zikr, julli, koor, sarax, gàmmu...)
 ---

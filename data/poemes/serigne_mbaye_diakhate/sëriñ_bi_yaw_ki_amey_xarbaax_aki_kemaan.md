@@ -1,5 +1,6 @@
 Title: Sëriñ bi yaw ki ame’y xarbaax aki kemaan
 Excerpt: Sëriñ bi yaw ki ame’y xarbaax aki kemaan - Sarax nu dëggati ay xarbaax aki kemaan
+Audio: https://youtu.be/ZygwifAbz_A
 StanzaSize: 3
 Theme: Sëriñ bi
 ---

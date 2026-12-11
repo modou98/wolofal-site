@@ -1,5 +1,6 @@
 Title: Xamal ni taalibe diineemay gëm ub sëriñam
 Excerpt: Xamal ni taalibe diineemay gëm ub sëriñam - Jox ko’g juram ak mbiram doyloo ko aw ndigalam
+Audio: https://youtu.be/7TJQ0b-K5A0
 StanzaSize: 3
 Theme: Diggante Sëriñ ak Taalibéem (Relation entre le taalibe et son Sëriñ)
 ---

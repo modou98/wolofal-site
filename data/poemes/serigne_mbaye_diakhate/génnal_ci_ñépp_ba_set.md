@@ -1,5 +1,6 @@
 Title: Génnal ci ñépp ba set
 Excerpt: Génnal ci ñépp ba set
+Audio: https://youtu.be/9uidTAkwHkE
 Theme: Jëflante ak nit ñi (Comportement envers les autres : amis, famille, voisins)
 ---
 Génnal ci ñépp ba set, nag, génne ñépp ci yaw

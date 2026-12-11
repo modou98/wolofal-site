@@ -1,5 +1,6 @@
 Title: Sëriñ bee matub sang
 Excerpt: Sëriñ bee matub sang
+Audio: https://youtu.be/TBsAaWGtXEI
 Theme: Sëriñ bi
 ---
 Sëriñ bee matub sang moo gën kune 

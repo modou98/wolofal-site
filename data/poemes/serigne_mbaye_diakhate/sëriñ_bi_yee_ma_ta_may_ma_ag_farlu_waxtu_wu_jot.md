@@ -1,5 +1,6 @@
 Title: Sëriñ bi yee ma ta may ma ag farlu waxtu wu jot
 Excerpt: Sëriñ bi yee ma ta may ma’g farlu waxtu wu jot - Musal ma ci’y nelaw ak càggan kobas ma ma wéy
+Audio: https://youtu.be/vf5LR7R_S0o
 Theme: Bakkan (Éducation de l'âme)
 ---
 Sëriñ bi yee ma ta may ma’g farlu waxtu wu jot

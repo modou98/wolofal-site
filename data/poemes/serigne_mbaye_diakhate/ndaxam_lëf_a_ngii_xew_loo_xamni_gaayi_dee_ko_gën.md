@@ -1,5 +1,6 @@
 Title: Ndaxam lëf a ngii xew loo xamni gaayi dee ko gën
 Excerpt: Ndaxam lëf a ngii xew loo xamni gaayi dee ko gën ! - Ta Yàlla na ñu loolee moy ta moy bépp taalibe
+Audio: https://youtu.be/Ag39UiOBy2Q
 Theme: Diggante Sëriñ ak Taalibéem (Relation entre le taalibe et son Sëriñ)
 ---
 Ndaxam lëf a ngii xew loo xamni gaayi dee ko gën !

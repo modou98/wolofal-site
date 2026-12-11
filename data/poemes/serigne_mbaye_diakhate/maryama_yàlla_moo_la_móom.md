@@ -1,5 +1,6 @@
 Title: Maryama Yàlla moo la móom
 Excerpt: Maryama Yàlla moo la móom - Teg naa la fàww ci’b loxoom
+Audio: https://youtu.be/ogExZwJCKQU
 StanzaSize: 4
 Theme: Tawhiid
 ---

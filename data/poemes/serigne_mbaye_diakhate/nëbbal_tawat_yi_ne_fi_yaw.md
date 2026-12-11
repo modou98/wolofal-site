@@ -1,5 +1,6 @@
 Title: Nëbbal tawat yi ne fi yaw
 Excerpt: Nëbbal tawat yi ne fi yaw - Te génne cant yi fi yaw
+Audio: https://youtu.be/ot1cXHkQC20
 StanzaSize: 4
 Theme: Muñ (Patience face aux épreuves)
 ---

@@ -1,5 +1,6 @@
 Title: Sëriñ bi sa digg ak Yàlla raw nam xel ak xalam
 Excerpt: Sëriñ bi sa digg ak Yàlla raw nam xel ak xalam - Te raw njort, man seenub diggante damaa ëlëm
+Audio: https://youtu.be/bZ8B2o-wOmg
 StanzaSize: 3
 Theme: Sëriñ bi
 ---

@@ -1,5 +1,6 @@
 Title: Mo jaa lu deefi defati
 Excerpt: Moo jaa lu deefi defati ? - Moo jaa lu deefi waxati ?
+Audio: https://youtu.be/7QBpDzpLbmE
 StanzaSize: 4
 Theme: Tawhiid
 ---

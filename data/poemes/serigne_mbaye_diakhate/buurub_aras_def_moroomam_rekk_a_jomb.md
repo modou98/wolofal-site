@@ -1,5 +1,6 @@
 Title: Buurub Aras def moroomam rekk a jomb
 Excerpt: Buurub Aras def moroomam rekk a jomb, ludul - Defub kemam loola man naa ñàkk a am, man a am
+Audio: https://youtu.be/OEhisHbc1ko
 StanzaSize: 3
 Theme: Tawhiid
 ---

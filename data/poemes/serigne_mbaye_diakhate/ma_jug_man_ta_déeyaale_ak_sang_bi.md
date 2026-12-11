@@ -1,5 +1,6 @@
 Title: Ma jug man ta déeyaale ak sang bi
 Excerpt: Ma jug man ta déeyaale ak sang bi - Ba dag yépp booloo ne xëndëŋ nelaw
+Audio: https://youtu.be/gKiKHMs7MUA
 Theme: Sëriñ bi
 ---
 Ma jug man ta déeyaale ak sang bi

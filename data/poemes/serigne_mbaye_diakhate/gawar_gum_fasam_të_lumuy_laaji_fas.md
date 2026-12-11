@@ -1,5 +1,6 @@
 Title: Gawar gum fasam të lumuy laaji fas
 Excerpt: Gawar gum fasam të lumuy laaji fas - Xanaa dof ne kon day defar aw fasam
+Audio: https://youtu.be/RZ8nqRS5GCI
 Theme: Diggante Sëriñ ak Taalibéem (Relation entre le taalibe et son Sëriñ)
 ---
 Gawar gum fasam të lumuy laaji fas

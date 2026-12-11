@@ -1,5 +1,6 @@
 Title: Damaa dem fi ay sëg
 Excerpt: Damaa dem fi ay sëg
+Audio: https://youtu.be/Gp0OCGMCJO4
 Theme: Dee ak bisu pénc (La mort et l'au-delà)
 ---
 Damaa dem fi ay sëg ma jis képp nit 

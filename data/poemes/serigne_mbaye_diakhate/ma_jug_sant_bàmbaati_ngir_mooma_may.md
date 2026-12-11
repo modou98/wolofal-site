@@ -1,5 +1,6 @@
 Title: Ma jug sant Bàmbaati ngir mooma may
 Excerpt: Ma jug sant Bàmbaati ngir mooma may - Lu saa xel dajoon ak lu saa xel dajul
+Audio: https://youtu.be/5SxgNSXGplk
 StanzaSize: 3
 Theme: Ngëram ak Sant (Gratitude et reconnaissance)
 ---

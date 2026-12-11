@@ -1,5 +1,6 @@
 Title: Da ngay maye rekk uw yiw ku ñuy dégg yaa ko may
 Excerpt: Da ngay maye rekk uw yiw ku ñuy dégg yaa ko may - Ta yaa may ku ñuy gis ndollen ak may gu sedd xol
+Audio: https://youtu.be/qjEkZUbzFCI
 StanzaSize: 5
 Theme: Sëriñ bi
 ---

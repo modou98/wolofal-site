@@ -1,5 +1,6 @@
 Title: Gaayaa ngi taax ak a jël soxnaa’ka jëndi wota
 Excerpt: Gaayaa ngi taax ak a jël soxnaa’ka jëndi wota - Xéewal gi tax na ñu far dof kenn xaml lu ko të
+Audio: https://youtu.be/Gvba3vtVrfw
 Theme: Àddina (La dunya et ses illusions)
 ---
 Gaayaa ngi taax ak a jël soxnaa’ka jëndi wota

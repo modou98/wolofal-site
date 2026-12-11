@@ -11,6 +11,7 @@ window.authorsData = [
         "poems": [
             {
                 "id": "gànnaar",
+                "added": "2026-12-11",
                 "title": "Gànnaar",
                 "excerpt": "Ba Seex kawee gaa ña cig mbaax ak ci diine ak it - Mu bëbëlug tabe fii muy yol ba Gànnaaraa",
                 "audio": [
@@ -104,6 +105,10 @@ window.authorsData = [
                 "added": "2026-07-09",
                 "title": "Bu tawhiid defoon aw naaru gòor",
                 "excerpt": "Bu tawhiid defoon aw naaru gòor gëm di wuddam ba Ragal Yàlla dib ñàddam, nangoo muñ di géttam ba",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/kgZl-nwGnqc"
+                },
                 "themes": [
                     "Tawhiid"
                 ],
@@ -620,6 +625,10 @@ window.authorsData = [
                 "added": "2026-07-09",
                 "title": "Buurub Aras def moroomam rekk a jomb",
                 "excerpt": "Buurub Aras def moroomam rekk a jomb, ludul - Defub kemam loola man naa ñàkk a am, man a am",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/OEhisHbc1ko"
+                },
                 "stanzaSize": 3,
                 "themes": [
                     "Tawhiid"
@@ -803,6 +812,10 @@ window.authorsData = [
                 "added": "2026-07-09",
                 "title": "Ci bunt bi laa xalseet a nekk ba dee fi man",
                 "excerpt": "Ci bunt bi laa xalseet a nekk ba dee fi man - Te loo wax wax ak loo noppi ma sax fi man",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/wBLgRrCAlIs"
+                },
                 "stanzaSize": 3,
                 "themes": [
                     "Diggante Sëriñ ak Taalibéem (Relation entre le taalibe et son Sëriñ)"
@@ -828,6 +841,10 @@ window.authorsData = [
                 "added": "2026-07-09",
                 "title": "Damaa dem fi ay sëg",
                 "excerpt": "Damaa dem fi ay sëg",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/Gp0OCGMCJO4"
+                },
                 "themes": [
                     "Dee ak bisu pénc (La mort et l'au-delà)"
                 ],
@@ -859,6 +876,10 @@ window.authorsData = [
                 "added": "2026-07-09",
                 "title": "Da ngay maye rekk uw yiw ku ñuy dégg yaa ko may",
                 "excerpt": "Da ngay maye rekk uw yiw ku ñuy dégg yaa ko may - Ta yaa may ku ñuy gis ndollen ak may gu sedd xol",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/qjEkZUbzFCI"
+                },
                 "stanzaSize": 5,
                 "themes": [
                     "Sëriñ bi"
@@ -948,6 +969,10 @@ window.authorsData = [
                 "added": "2026-07-09",
                 "title": "Di xutbay murid ta doo def ludul nelaw",
                 "excerpt": "Di xutbay murit te doo def lu dul, - Nelaw daal a kay lekk cëy lii ka bon.",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/uhgmvIzArSM"
+                },
                 "stanzaSize": 3,
                 "themes": [
                     "Bakkan (Éducation de l'âme)"
@@ -1013,6 +1038,10 @@ window.authorsData = [
                 "added": "2026-07-09",
                 "title": "Dëkkal ci xol yi",
                 "excerpt": "Dëkkal ci xol yi, - Dëkkal dëram yi",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/FiE2DMm9hko"
+                },
                 "stanzaSize": 4,
                 "themes": [
                     "Ngëram ak Sant (Gratitude et reconnaissance)"
@@ -1024,6 +1053,10 @@ window.authorsData = [
                 "added": "2026-07-09",
                 "title": "Ey yaw murid bile bul sol dàll ak mbaxana",
                 "excerpt": "Ey yaw murid bile bul sol dàll ak mbaxana - Fu sab sëriñ jekki, ngir màggal sëriñ ware na",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/8rEY5VwKCpA"
+                },
                 "stanzaSize": 3,
                 "themes": [
                     "Diggante Sëriñ ak Taalibéem (Relation entre le taalibe et son Sëriñ)"
@@ -1156,6 +1189,10 @@ window.authorsData = [
                 "added": "2026-07-09",
                 "title": "Gaayaa ngi taax ak a jël soxnaa’ka jëndi wota",
                 "excerpt": "Gaayaa ngi taax ak a jël soxnaa’ka jëndi wota - Xéewal gi tax na ñu far dof kenn xaml lu ko të",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/Gvba3vtVrfw"
+                },
                 "themes": [
                     "Àddina (La dunya et ses illusions)"
                 ],
@@ -1197,6 +1234,10 @@ window.authorsData = [
                 "added": "2026-07-09",
                 "title": "Gawar gum fasam të lumuy laaji fas",
                 "excerpt": "Gawar gum fasam të lumuy laaji fas - Xanaa dof ne kon day defar aw fasam",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/RZ8nqRS5GCI"
+                },
                 "themes": [
                     "Diggante Sëriñ ak Taalibéem (Relation entre le taalibe et son Sëriñ)"
                 ],
@@ -1229,6 +1270,10 @@ window.authorsData = [
                 "added": "2026-07-09",
                 "title": "Gis naa fi ndaw su ma nob",
                 "excerpt": "Gis naa fi ndaw su ma nob, gis naa fi ndaw su ma saf - Gis naa fi ndaw su rafet, Yàlla naa ko jël bu rafet",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/cbLMgNWcf0U"
+                },
                 "themes": [
                     "Diggante Sëriñ ak Taalibéem (Relation entre le taalibe et son Sëriñ)"
                 ],
@@ -1239,6 +1284,10 @@ window.authorsData = [
                 "added": "2026-07-09",
                 "title": "Gis naa lu rëy la nga def",
                 "excerpt": "Gis naa lu rëy la nga def, gis naa lu saf la nga def - Gis naa lu jub la nga def, Yàl naa gëram nga gëram",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/pMbNv3GJzG0"
+                },
                 "themes": [
                     "Ngëram ak Sant (Gratitude et reconnaissance)"
                 ],
@@ -1249,6 +1298,10 @@ window.authorsData = [
                 "added": "2026-07-09",
                 "title": "Génnal ci ñépp ba set",
                 "excerpt": "Génnal ci ñépp ba set",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/9uidTAkwHkE"
+                },
                 "themes": [
                     "Jëflante ak nit ñi (Comportement envers les autres : amis, famille, voisins)"
                 ],
@@ -1291,6 +1344,10 @@ window.authorsData = [
                 "added": "2026-07-09",
                 "title": "Jaaraama gaa yi Bàmba yi",
                 "excerpt": "Jaaraama gaa yi Bàmba yi - Bàmbaa di sangub sang yi",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/fmsijowb91k"
+                },
                 "stanzaSize": 4,
                 "themes": [
                     "Sëriñ bi"
@@ -1317,6 +1374,10 @@ window.authorsData = [
                 "added": "2026-07-09",
                 "title": "Jegeb dex xarit am na lor am njariñ",
                 "excerpt": "Jegeb dex xarit am na lor am njariñ - Ta lor jaa di sàggan ci cant ak ci duy",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/JhQ-IKyuIYA"
+                },
                 "themes": [
                     "Diggante Sëriñ ak Taalibéem (Relation entre le taalibe et son Sëriñ)"
                 ],
@@ -1772,6 +1833,10 @@ window.authorsData = [
                 "added": "2026-07-09",
                 "title": "Li tax man ma jaaxal samay kem",
                 "excerpt": "Li tax man ma jaaxal samay kem damaa - demul woon ba ñiy dem ta far jiitu léen",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/VrbiYFFMww8"
+                },
                 "themes": [
                     "Diggante Sëriñ ak Taalibéem (Relation entre le taalibe et son Sëriñ)"
                 ],
@@ -1970,6 +2035,10 @@ window.authorsData = [
                 "added": "2026-07-09",
                 "title": "Man jàpp naa sama xol bii teg fa Yàlla bu wér",
                 "excerpt": "Man jàpp naa sama xol bii teg fa Yàlla bu wér - Fàww ak fa mbooleem ña koy mokkooka jaamu bu wér",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/0YavdlnO0_M"
+                },
                 "stanzaSize": 3,
                 "themes": [
                     "Jaamu Yàlla (Adoration, zikr, julli, koor, sarax, gàmmu...)"
@@ -2017,6 +2086,10 @@ window.authorsData = [
                 "added": "2026-07-09",
                 "title": "Maryama Yàlla moo la móom",
                 "excerpt": "Maryama Yàlla moo la móom - Teg naa la fàww ci’b loxoom",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/ogExZwJCKQU"
+                },
                 "stanzaSize": 4,
                 "themes": [
                     "Tawhiid"
@@ -2077,6 +2150,10 @@ window.authorsData = [
                 "added": "2026-07-09",
                 "title": "Ma fab fi ay xalimaaki daa ta santati la",
                 "excerpt": "la - Ma fab fi ay xalimaaki daa ta santati la",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/Ku0x0RAjLOA"
+                },
                 "stanzaSize": 3,
                 "themes": [
                     "Ngëram ak Sant (Gratitude et reconnaissance)"
@@ -2152,6 +2229,10 @@ window.authorsData = [
                 "added": "2026-07-09",
                 "title": "Ma jug man ta déeyaale ak sang bi",
                 "excerpt": "Ma jug man ta déeyaale ak sang bi - Ba dag yépp booloo ne xëndëŋ nelaw",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/gKiKHMs7MUA"
+                },
                 "themes": [
                     "Sëriñ bi"
                 ],
@@ -2162,6 +2243,10 @@ window.authorsData = [
                 "added": "2026-07-09",
                 "title": "Ma jug sant Bàmbaati ngir mooma may",
                 "excerpt": "Ma jug sant Bàmbaati ngir mooma may - Lu saa xel dajoon ak lu saa xel dajul",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/5SxgNSXGplk"
+                },
                 "stanzaSize": 3,
                 "themes": [
                     "Ngëram ak Sant (Gratitude et reconnaissance)"
@@ -2218,6 +2303,10 @@ window.authorsData = [
                 "added": "2026-07-09",
                 "title": "Ma jóg te fàggul jullit ñi yóbbal",
                 "excerpt": "Ma jóg te fàggul - Jullit ñi yóbbal",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/LRMpo2kqEZ8"
+                },
                 "stanzaSize": 4,
                 "themes": [
                     "Diggante Sëriñ ak Taalibéem (Relation entre le taalibe et son Sëriñ)"
@@ -2432,6 +2521,10 @@ window.authorsData = [
                 "added": "2026-07-09",
                 "title": "Mboolo mi tay jii la kori",
                 "excerpt": "Mbooloo mi tay jii la kori - Nan sant Yàlla lu bari",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/2ogolAYsbx8"
+                },
                 "stanzaSize": 4,
                 "themes": [
                     "Jaamu Yàlla (Adoration, zikr, julli, koor, sarax, gàmmu...)"
@@ -2479,6 +2572,10 @@ window.authorsData = [
                 "added": "2026-07-09",
                 "title": "Mo jaa lu deefi defati",
                 "excerpt": "Moo jaa lu deefi defati ? - Moo jaa lu deefi waxati ?",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/7QBpDzpLbmE"
+                },
                 "stanzaSize": 4,
                 "themes": [
                     "Tawhiid"
@@ -2536,6 +2633,10 @@ window.authorsData = [
                 "added": "2026-07-09",
                 "title": "Murid bu nekkul fa sangam bay ligéey aka daw",
                 "excerpt": "Murid bu nekkul fa sangam bay ligéey aka daw - Demul àllarba joxeetul lëf, ku xam lumu doon",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/uO8IzoEuedc"
+                },
                 "themes": [
                     "Séytaane (Les ruses de Satan)"
                 ],
@@ -2629,6 +2730,10 @@ window.authorsData = [
                 "added": "2026-07-09",
                 "title": "Murit dëgg seeyal ci sab sang yaw",
                 "excerpt": "Murit dëgg seeyal ci sab sang yaw - Ndegam bëgg nga sab Sang xëy fab la naan",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/TqDz8TbQZq0"
+                },
                 "themes": [
                     "Diggante Sëriñ ak Taalibéem (Relation entre le taalibe et son Sëriñ)"
                 ],
@@ -2654,6 +2759,10 @@ window.authorsData = [
                 "added": "2026-07-09",
                 "title": "Murit moo di koo xam ne bëggul dara",
                 "excerpt": "Murit moo di koo xam ne bëggul dara - Sëriñ moo di koo xam ne ñàkkul dara",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/5VpZ_u3-RD8"
+                },
                 "themes": [
                     "Diggante Sëriñ ak Taalibéem (Relation entre le taalibe et son Sëriñ)"
                 ],
@@ -2727,6 +2836,10 @@ window.authorsData = [
                 "added": "2026-07-09",
                 "title": "Muñal ta def ndànk",
                 "excerpt": "Muñal te def ndànk bul yàkkamti lee nga doyal - Mësay mudul séwet ak waamee xaloo yami mbir",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/rSqfQUCu7Q0"
+                },
                 "themes": [
                     "Muñ (Patience face aux épreuves)"
                 ],
@@ -2901,6 +3014,10 @@ window.authorsData = [
                 "added": "2026-07-09",
                 "title": "Ndaxam lëf a ngii xew loo xamni gaayi dee ko gën",
                 "excerpt": "Ndaxam lëf a ngii xew loo xamni gaayi dee ko gën ! - Ta Yàlla na ñu loolee moy ta moy bépp taalibe",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/Ag39UiOBy2Q"
+                },
                 "themes": [
                     "Diggante Sëriñ ak Taalibéem (Relation entre le taalibe et son Sëriñ)"
                 ],
@@ -2942,6 +3059,10 @@ window.authorsData = [
                 "added": "2026-07-09",
                 "title": "Ndegam ndey ak murit ak soxnaa ngi xëy di tawat",
                 "excerpt": "Ndegam ndey ak murit ak soxnaa ngi xëy di tawat - Ta Bàmba mii di gëram, seen ub tawat du ma saf",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/ZIhKtfSxIsY"
+                },
                 "themes": [
                     "Diggante Sëriñ ak Taalibéem (Relation entre le taalibe et son Sëriñ)"
                 ],
@@ -2993,6 +3114,10 @@ window.authorsData = [
                 "added": "2026-07-09",
                 "title": "Ngëneeli Àdduna ak Alaaxira ngi fi yaw",
                 "excerpt": "Ngënéeli àdduna ak allaaxira ngi fi yaw - Ku bëgg a jituy moroomam te mu fekk sila",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/jiCW01r-SII"
+                },
                 "stanzaSize": 8,
                 "themes": [
                     "Sëriñ bi"
@@ -3077,6 +3202,10 @@ window.authorsData = [
                 "added": "2026-07-09",
                 "title": "Nëbbal tawat yi ne fi yaw",
                 "excerpt": "Nëbbal tawat yi ne fi yaw - Te génne cant yi fi yaw",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/ot1cXHkQC20"
+                },
                 "stanzaSize": 4,
                 "themes": [
                     "Muñ (Patience face aux épreuves)"
@@ -3098,6 +3227,10 @@ window.authorsData = [
                 "added": "2026-07-09",
                 "title": "Réeray waral nit a bon réer ay waral nit a bew",
                 "excerpt": "Réeray waral nit a bon réer ay waral nit a bew - Ku saw yaram maxe say gët suulu doo tala mer",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/KpvPZ-_jHdM"
+                },
                 "themes": [
                     "Dee ak bisu pénc (La mort et l'au-delà)"
                 ],
@@ -3166,6 +3299,10 @@ window.authorsData = [
                 "added": "2026-07-09",
                 "title": "Salamun hãlaykum Mbàkke",
                 "excerpt": "Salamun hãlaykum Mbàkke sab gewal lay nuyoo - Ku réere’w turam nag Baabakar moo di aw turam",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/ocKhX1ECrpI"
+                },
                 "themes": [
                     "Wolofal Mag ñi (S. Mustafaa, S. Abdu lahad…)"
                 ],
@@ -3414,6 +3551,10 @@ window.authorsData = [
                 "added": "2026-07-09",
                 "title": "Sëriñ baa ngi nii tay di tàllal loxoom",
                 "excerpt": "Sëriñ baa ngi nii tay di tàllal loxoom - Jugal jox ko ngir lee mu delloo loxoom",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/mbpSbdGMnaw"
+                },
                 "themes": [
                     "Sëriñ bi"
                 ],
@@ -3434,6 +3575,10 @@ window.authorsData = [
                 "added": "2026-07-09",
                 "title": "Sëriñ baa ngi ànd ak nun di xool aka sàmm daal",
                 "excerpt": "Sëriñ baa ngi ànd ak nun di xool aka sàmm daal - Ku jëm ci nun ak loo xamni neexul mu femm daal",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/xIIcoo2ReC4"
+                },
                 "stanzaSize": 3,
                 "themes": [
                     "Sëriñ bi"
@@ -3456,6 +3601,10 @@ window.authorsData = [
                 "added": "2026-07-09",
                 "title": "Sëriñ bee matub sang",
                 "excerpt": "Sëriñ bee matub sang",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/TBsAaWGtXEI"
+                },
                 "themes": [
                     "Sëriñ bi"
                 ],
@@ -3606,6 +3755,10 @@ window.authorsData = [
                 "added": "2026-07-09",
                 "title": "Sëriñ bi man bu ma santee sant bay bëg a ba",
                 "excerpt": "Sëriñ bi man bu ma santee sant bay bëg a ba - Ngay jàppi yëf di ma jox yaw mii te doo xam a ba",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/7JQMXEJEKiM"
+                },
                 "stanzaSize": 3,
                 "themes": [
                     "Ngëram ak Sant (Gratitude et reconnaissance)"
@@ -3617,6 +3770,10 @@ window.authorsData = [
                 "added": "2026-07-09",
                 "title": "Sëriñ bi man yaa ma gën",
                 "excerpt": "Sëriñ bi man yaa ma gën - Yaa gën ba gën ka ma gën",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/gDkDfrTGqsU"
+                },
                 "stanzaSize": 4,
                 "themes": [
                     "Sëriñ bi"
@@ -3642,6 +3799,10 @@ window.authorsData = [
                 "added": "2026-07-09",
                 "title": "Sëriñ bi may nga nu ñu baax",
                 "excerpt": "Sëriñ bi may nga nu ñu baax - Mbàkke ta may nga nu yu baax",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/_vOAF7bHFGA"
+                },
                 "stanzaSize": 4,
                 "themes": [
                     "Ngëram ak Sant (Gratitude et reconnaissance)"
@@ -3721,6 +3882,10 @@ window.authorsData = [
                 "added": "2026-07-09",
                 "title": "Sëriñ bi sa’b lar bu yakaarul ludul yaw a ngii",
                 "excerpt": "Sëriñ bi sa’b lar bu yakaarul ludul yaw a ngii - Amul xamul mënul it tay bëgg nag sa ngëram",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/ZFvwPLqXKz8"
+                },
                 "stanzaSize": 3,
                 "themes": [
                     "Diggante Sëriñ ak Taalibéem (Relation entre le taalibe et son Sëriñ)"
@@ -3742,6 +3907,10 @@ window.authorsData = [
                 "added": "2026-07-09",
                 "title": "Sëriñ bi sa digg ak Yàlla raw nam xel ak xalam",
                 "excerpt": "Sëriñ bi sa digg ak Yàlla raw nam xel ak xalam - Te raw njort, man seenub diggante damaa ëlëm",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/bZ8B2o-wOmg"
+                },
                 "stanzaSize": 3,
                 "themes": [
                     "Sëriñ bi"
@@ -3764,6 +3933,10 @@ window.authorsData = [
                 "added": "2026-07-09",
                 "title": "Sëriñ bi tay maa ngi nile",
                 "excerpt": "Sëriñ bi tay maa ngi nile - Samab xol it mingi nile",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/7BglxTNTf6A"
+                },
                 "stanzaSize": 4,
                 "themes": [
                     "Ngëram ak Sant (Gratitude et reconnaissance)"
@@ -3775,6 +3948,10 @@ window.authorsData = [
                 "added": "2026-07-09",
                 "title": "Sëriñ bi yaa baax",
                 "excerpt": "Sëriñ bi yaa baax - Yaa yeému yaa jeex",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/EGg0jgtfmQ0"
+                },
                 "stanzaSize": 4,
                 "themes": [
                     "Sëriñ bi"
@@ -3797,6 +3974,10 @@ window.authorsData = [
                 "added": "2026-07-09",
                 "title": "Sëriñ bi yaa mat a jubóol",
                 "excerpt": "Sëriñ bi yaa mat a jubóol - Yaa mat a sopp mat a yool",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/JIS46lNvXnw"
+                },
                 "stanzaSize": 4,
                 "themes": [
                     "Diggante Sëriñ ak Taalibéem (Relation entre le taalibe et son Sëriñ)"
@@ -3818,6 +3999,10 @@ window.authorsData = [
                 "added": "2026-07-09",
                 "title": "Sëriñ bi yaw ki ame’y xarbaax aki kemaan",
                 "excerpt": "Sëriñ bi yaw ki ame’y xarbaax aki kemaan - Sarax nu dëggati ay xarbaax aki kemaan",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/ZygwifAbz_A"
+                },
                 "stanzaSize": 3,
                 "themes": [
                     "Sëriñ bi"
@@ -3839,6 +4024,10 @@ window.authorsData = [
                 "added": "2026-07-09",
                 "title": "Sëriñ bi yaw mii",
                 "excerpt": "Sëriñ bi yaw mii - Sarax ma man mii",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/jcWTyWqrTd4"
+                },
                 "stanzaSize": 4,
                 "themes": [
                     "Diggante Sëriñ ak Taalibéem (Relation entre le taalibe et son Sëriñ)"
@@ -3872,6 +4061,10 @@ window.authorsData = [
                 "added": "2026-07-09",
                 "title": "Sëriñ bi yaw yaa war a sant Yàlla",
                 "excerpt": "Sëriñ bi yaw yaa war a sant Yàlla - Ta yaw li tax nga war a sant Yàlla",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/URNOJfJK5VU"
+                },
                 "themes": [
                     "Sëriñ bi"
                 ],
@@ -3882,6 +4075,10 @@ window.authorsData = [
                 "added": "2026-07-09",
                 "title": "Sëriñ bi yee ma ta may ma ag farlu waxtu wu jot",
                 "excerpt": "Sëriñ bi yee ma ta may ma’g farlu waxtu wu jot - Musal ma ci’y nelaw ak càggan kobas ma ma wéy",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/vf5LR7R_S0o"
+                },
                 "themes": [
                     "Bakkan (Éducation de l'âme)"
                 ],
@@ -4170,6 +4367,10 @@ window.authorsData = [
                 "added": "2026-07-09",
                 "title": "Xamal ni taalibe diineemay gëm ub sëriñam",
                 "excerpt": "Xamal ni taalibe diineemay gëm ub sëriñam - Jox ko’g juram ak mbiram doyloo ko aw ndigalam",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/7TJQ0b-K5A0"
+                },
                 "stanzaSize": 3,
                 "themes": [
                     "Diggante Sëriñ ak Taalibéem (Relation entre le taalibe et son Sëriñ)"
@@ -4332,6 +4533,10 @@ window.authorsData = [
                 "added": "2026-07-09",
                 "title": "Xastee fi xew aki fen",
                 "excerpt": "Xastee fi xew aki fen, ku mer di wax sa ayib, - Buy bég di wax lu la saf, loo xam ne lii gëmu ko",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/6lkVP_QqzrY"
+                },
                 "themes": [
                     "Jëflante ak nit ñi (Comportement envers les autres : amis, famille, voisins)"
                 ],
@@ -4478,6 +4683,10 @@ window.authorsData = [
                 "added": "2026-07-09",
                 "title": "Yaw ahmadul Xaali déglul nag ma wax la yaw it",
                 "excerpt": "Yaw ahmadul Xaali déglul nag ma wax la yaw it - Loo xamne lii boo ko toppee jub ta yëkkati ku",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/dMxvKzUGiR8"
+                },
                 "stanzaSize": 3,
                 "themes": [
                     "Diggante Sëriñ ak Taalibéem (Relation entre le taalibe et son Sëriñ)"
@@ -4571,6 +4780,10 @@ window.authorsData = [
                 "added": "2026-07-09",
                 "title": "Yaw mii fasoo jot ci Buur",
                 "excerpt": "Yaw mii fasoo jot ci Buur ak xol ba Yàl na nga am - Xel ak ngor ak wollaréekub yar bu baax aku fit",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/gTUHvIro8Q8"
+                },
                 "themes": [
                     "Yar (Éducation)"
                 ],
@@ -4674,6 +4887,10 @@ window.authorsData = [
                 "added": "2026-07-09",
                 "title": "Yaw yeete kat bile, yewwul yaa ngi yeete ba far",
                 "excerpt": "Yaw yeete kat bile, yewwul yaa ngi yeete ba far - Dolliy nelaw ngir da ngaa nar kenn dootu nelaw",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/zwmfUY6qtMs"
+                },
                 "themes": [
                     "Bakkan (Éducation de l'âme)"
                 ],
@@ -4719,6 +4936,10 @@ window.authorsData = [
                 "added": "2026-07-09",
                 "title": "Yàllaa la may dund akub wér may ko jaamu wér",
                 "excerpt": "Yàllaa la may dund akub wér may ko jaamu wér - Mbaa sax nga fay ko boram, boo dul may it war a fay",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/mNwZZlqU27I"
+                },
                 "themes": [
                     "Jaamu Yàlla (Adoration, zikr, julli, koor, sarax, gàmmu...)"
                 ],
@@ -4739,6 +4960,10 @@ window.authorsData = [
                 "added": "2026-07-09",
                 "title": "Yàllante may xaj su ànd ak xejji Yàlla ya ndax",
                 "excerpt": "Yàllante may xaj su ànd ak xejji Yàlla ya ndax - Bu ñiy desal woo ma naa ‘éy éy’ te naa ma ‘xuri’",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/ZivCbUUNlJE"
+                },
                 "stanzaSize": 3,
                 "themes": [
                     "Diggante Sëriñ ak Taalibéem (Relation entre le taalibe et son Sëriñ)"
@@ -4750,6 +4975,10 @@ window.authorsData = [
                 "added": "2026-07-09",
                 "title": "Yàllante tay jile may suukar, nga def ma kafe",
                 "excerpt": "Yàllante tay jile may suukar, nga def ma kafe - Mbaa sax ma nekk di sag ruu fàww tay sa yaram",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/IiMTE1fuM60"
+                },
                 "themes": [
                     "Diggante Sëriñ ak Taalibéem (Relation entre le taalibe et son Sëriñ)"
                 ],
@@ -4782,6 +5011,10 @@ window.authorsData = [
                 "added": "2026-07-09",
                 "title": "Yàlla nii cas yermandeem ak xewalam ni ma am",
                 "excerpt": "Yàllaa ni cas yërmandeem ak xéewalam ni ma am - Yàl naani cas mbégam ak cantam gu rëy ni ko am !",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/O4yCWUIbqBE"
+                },
                 "themes": [
                     "Ngëram ak Sant (Gratitude et reconnaissance)"
                 ],
@@ -4814,6 +5047,10 @@ window.authorsData = [
                 "added": "2026-07-09",
                 "title": "Yàl na nu waxtuy juróom daaldi waxal suñu Borooom",
                 "excerpt": "Yàl na nu waxtuy juróom daaldi waxal suñu Borooom - Mu may nu ci’g baaxam juróom yoo xamne sedd nanu xol",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/4YWpoFmOHRY"
+                },
                 "stanzaSize": 3,
                 "themes": [
                     "Jaamu Yàlla (Adoration, zikr, julli, koor, sarax, gàmmu...)"

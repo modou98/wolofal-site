@@ -1,5 +1,6 @@
 Title: Yàllaa la may dund akub wér may ko jaamu wér
 Excerpt: Yàllaa la may dund akub wér may ko jaamu wér - Mbaa sax nga fay ko boram, boo dul may it war a fay
+Audio: https://youtu.be/mNwZZlqU27I
 Theme: Jaamu Yàlla (Adoration, zikr, julli, koor, sarax, gàmmu...)
 ---
 Yàllaa la may dund akub wér may ko jaamu wér

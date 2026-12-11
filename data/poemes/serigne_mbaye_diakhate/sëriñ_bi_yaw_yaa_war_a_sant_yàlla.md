@@ -1,5 +1,6 @@
 Title: Sëriñ bi yaw yaa war a sant Yàlla
 Excerpt: Sëriñ bi yaw yaa war a sant Yàlla - Ta yaw li tax nga war a sant Yàlla
+Audio: https://youtu.be/URNOJfJK5VU
 Theme: Sëriñ bi
 ---
 Sëriñ bi yaw yaa war a sant Yàlla

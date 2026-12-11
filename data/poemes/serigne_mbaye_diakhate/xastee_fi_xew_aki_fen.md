@@ -1,5 +1,6 @@
 Title: Xastee fi xew aki fen
 Excerpt: Xastee fi xew aki fen, ku mer di wax sa ayib, - Buy bég di wax lu la saf, loo xam ne lii gëmu ko
+Audio: https://youtu.be/6lkVP_QqzrY
 Theme: Jëflante ak nit ñi (Comportement envers les autres : amis, famille, voisins)
 ---
 Xastee fi xew aki fen, ku mer di wax sa ayib,

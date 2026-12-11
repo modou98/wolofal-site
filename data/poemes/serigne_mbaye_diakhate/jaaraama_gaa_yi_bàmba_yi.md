@@ -1,5 +1,6 @@
 Title: Jaaraama gaa yi Bàmba yi
 Excerpt: Jaaraama gaa yi Bàmba yi - Bàmbaa di sangub sang yi
+Audio: https://youtu.be/fmsijowb91k
 StanzaSize: 4
 Theme: Sëriñ bi
 ---

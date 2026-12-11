@@ -1,5 +1,6 @@
 Title: Ngëneeli Àdduna ak Alaaxira ngi fi yaw
 Excerpt: Ngënéeli àdduna ak allaaxira ngi fi yaw - Ku bëgg a jituy moroomam te mu fekk sila
+Audio: https://youtu.be/jiCW01r-SII
 StanzaSize: 8
 Theme: Sëriñ bi
 ---

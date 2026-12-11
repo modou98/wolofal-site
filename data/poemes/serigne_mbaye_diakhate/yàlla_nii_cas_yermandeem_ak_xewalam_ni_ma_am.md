@@ -1,5 +1,6 @@
 Title: Yàlla nii cas yermandeem ak xewalam ni ma am
 Excerpt: Yàllaa ni cas yërmandeem ak xéewalam ni ma am - Yàl naani cas mbégam ak cantam gu rëy ni ko am !
+Audio: https://youtu.be/O4yCWUIbqBE
 Theme: Ngëram ak Sant (Gratitude et reconnaissance)
 ---
 Yàllaa ni cas yërmandeem ak xéewalam ni ma am

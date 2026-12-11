@@ -1,5 +1,6 @@
 Title: Man jàpp naa sama xol bii teg fa Yàlla bu wér
 Excerpt: Man jàpp naa sama xol bii teg fa Yàlla bu wér - Fàww ak fa mbooleem ña koy mokkooka jaamu bu wér
+Audio: https://youtu.be/0YavdlnO0_M
 StanzaSize: 3
 Theme: Jaamu Yàlla (Adoration, zikr, julli, koor, sarax, gàmmu...)
 ---

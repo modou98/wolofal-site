@@ -1,5 +1,6 @@
 Title: Murit moo di koo xam ne bëggul dara
 Excerpt: Murit moo di koo xam ne bëggul dara - Sëriñ moo di koo xam ne ñàkkul dara
+Audio: https://youtu.be/5VpZ_u3-RD8
 Theme: Diggante Sëriñ ak Taalibéem (Relation entre le taalibe et son Sëriñ)
 ---
 Murit moo di koo xam ne bëggul dara

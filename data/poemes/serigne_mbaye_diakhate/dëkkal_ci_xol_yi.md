@@ -1,5 +1,6 @@
 Title: Dëkkal ci xol yi
 Excerpt: Dëkkal ci xol yi, - Dëkkal dëram yi
+Audio: https://youtu.be/FiE2DMm9hko
 StanzaSize: 4
 Theme: Ngëram ak Sant (Gratitude et reconnaissance)
 ---

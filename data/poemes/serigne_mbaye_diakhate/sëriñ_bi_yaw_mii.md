@@ -1,5 +1,6 @@
 Title: Sëriñ bi yaw mii
 Excerpt: Sëriñ bi yaw mii - Sarax ma man mii
+Audio: https://youtu.be/jcWTyWqrTd4
 StanzaSize: 4
 Theme: Diggante Sëriñ ak Taalibéem (Relation entre le taalibe et son Sëriñ)
 ---

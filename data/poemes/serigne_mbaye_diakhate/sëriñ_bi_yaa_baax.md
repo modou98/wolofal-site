@@ -1,5 +1,6 @@
 Title: Sëriñ bi yaa baax
 Excerpt: Sëriñ bi yaa baax - Yaa yeému yaa jeex
+Audio: https://youtu.be/EGg0jgtfmQ0
 StanzaSize: 4
 Theme: Sëriñ bi
 ---

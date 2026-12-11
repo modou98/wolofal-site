@@ -1,5 +1,6 @@
 Title: Ey yaw murid bile bul sol dàll ak mbaxana
 Excerpt: Ey yaw murid bile bul sol dàll ak mbaxana - Fu sab sëriñ jekki, ngir màggal sëriñ ware na
+Audio: https://youtu.be/8rEY5VwKCpA
 StanzaSize: 3
 Theme: Diggante Sëriñ ak Taalibéem (Relation entre le taalibe et son Sëriñ)
 ---

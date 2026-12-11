@@ -1,5 +1,6 @@
 Title: Sëriñ baa ngi ànd ak nun di xool aka sàmm daal
 Excerpt: Sëriñ baa ngi ànd ak nun di xool aka sàmm daal - Ku jëm ci nun ak loo xamni neexul mu femm daal
+Audio: https://youtu.be/xIIcoo2ReC4
 StanzaSize: 3
 Theme: Sëriñ bi
 ---

@@ -1,5 +1,6 @@
 Title: Ma fab fi ay xalimaaki daa ta santati la
 Excerpt: la - Ma fab fi ay xalimaaki daa ta santati la
+Audio: https://youtu.be/Ku0x0RAjLOA
 StanzaSize: 3
 Theme: Ngëram ak Sant (Gratitude et reconnaissance)
 ---

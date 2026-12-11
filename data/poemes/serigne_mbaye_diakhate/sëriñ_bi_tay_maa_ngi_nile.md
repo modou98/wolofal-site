@@ -1,5 +1,6 @@
 Title: Sëriñ bi tay maa ngi nile
 Excerpt: Sëriñ bi tay maa ngi nile - Samab xol it mingi nile
+Audio: https://youtu.be/7BglxTNTf6A
 StanzaSize: 4
 Theme: Ngëram ak Sant (Gratitude et reconnaissance)
 ---

@@ -1,5 +1,6 @@
 Title: Li tax man ma jaaxal samay kem
 Excerpt: Li tax man ma jaaxal samay kem damaa - demul woon ba ñiy dem ta far jiitu léen
+Audio: https://youtu.be/VrbiYFFMww8
 Theme: Diggante Sëriñ ak Taalibéem (Relation entre le taalibe et son Sëriñ)
 ---
 Li tax man ma jaaxal samay kem damaa
