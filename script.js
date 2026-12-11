@@ -91,15 +91,22 @@ const app = {
         }
     },
 
-    // Bouton "Installer l'appli" dans le pied de page (PWA).
+    // Invitation a installer l'appli (PWA) : bandeau fixe en bas de l'ecran
+    // (visible sans defiler, fermable, reaffiche au bout de 14 jours) + bouton
+    // dans le pied de page.
     // Android/Chrome : declenche l'invite d'installation native.
     // iPhone/iPad (Safari) : pas d'invite possible, on affiche la marche a suivre.
     // Rien n'est affiche si l'appli est deja installee (mode standalone).
     setupInstallButton: () => {
         const footer = document.querySelector('footer');
-        if (!footer) return;
         const standalone = window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
-        if (standalone) return;
+        if (!footer || standalone) return;
+
+        const KEY = 'wolofal-install-dismissed';
+        const DELAY = 14 * 24 * 3600 * 1000;
+        const dismissedRecently = () => {
+            try { return Date.now() - Number(localStorage.getItem(KEY) || 0) < DELAY; } catch (e) { return false; }
+        };
 
         const btn = document.createElement('button');
         btn.type = 'button';
@@ -108,27 +115,47 @@ const app = {
         btn.textContent = '📲 Installer l\'appli';
         footer.appendChild(btn);
 
+        const bar = document.createElement('div');
+        bar.className = 'install-bar';
+        bar.hidden = true;
+        bar.innerHTML = '<span class="install-bar-text">📲 Installer <strong>Wolofal yi</strong> sur votre téléphone</span>' +
+            '<button type="button" class="install-bar-go">Installer</button>' +
+            '<button type="button" class="install-bar-close" aria-label="Fermer">✕</button>';
+        document.body.appendChild(bar);
+
         let deferredPrompt = null;
-        window.addEventListener('beforeinstallprompt', (e) => {
-            e.preventDefault();
-            deferredPrompt = e;
+        const hideAll = () => { btn.hidden = true; bar.hidden = true; };
+        const showAll = () => {
             btn.hidden = false;
-        });
-        btn.addEventListener('click', async () => {
+            if (!dismissedRecently()) setTimeout(() => { if (!btn.hidden) bar.hidden = false; }, 2500);
+        };
+        const install = async () => {
             if (deferredPrompt) {
                 deferredPrompt.prompt();
                 await deferredPrompt.userChoice;
                 deferredPrompt = null;
-                btn.hidden = true;
+                hideAll();
             } else {
                 alert('Pour installer l\'appli : touchez le bouton Partager de Safari, puis « Sur l\'écran d\'accueil ».');
             }
+        };
+
+        window.addEventListener('beforeinstallprompt', (e) => {
+            e.preventDefault();
+            deferredPrompt = e;
+            showAll();
         });
-        window.addEventListener('appinstalled', () => { btn.hidden = true; });
+        window.addEventListener('appinstalled', hideAll);
+        btn.addEventListener('click', install);
+        bar.querySelector('.install-bar-go').addEventListener('click', install);
+        bar.querySelector('.install-bar-close').addEventListener('click', () => {
+            bar.hidden = true;
+            try { localStorage.setItem(KEY, String(Date.now())); } catch (e) {}
+        });
 
         const ua = navigator.userAgent;
         const isIOS = /iPad|iPhone|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-        if (isIOS) btn.hidden = false;
+        if (isIOS) showAll();
     },
 
     // Charge le texte des poèmes en arrière-plan et le fusionne dans authorsData.
