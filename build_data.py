@@ -496,7 +496,8 @@ def generate_prerender(authors, poem_contents, themes=(), manuscripts=()):
     # accentues on ecrit la forme brute ET la forme encodee (selon ce que Netlify compare).
     lines = ['# Genere par build_data.py : pages pre-rendues (_pre/) puis repli SPA.']
     # Anciennes adresses (titre corrige) : redirection permanente vers la nouvelle
-    LEGACY_REDIRECTS = [('/serigne-mor-kayre/saadikh-dafay-nangoo-xalam', '/serigne-mor-kayre/saadix-dafay-nangoo-xalam')]
+    LEGACY_REDIRECTS = [('/serigne-mor-kayre/saadikh-dafay-nangoo-xalam', '/serigne-mor-kayre/saadix-dafay-nangoo-xalam'),
+                        ('/serigne-moussa-ka/wolofal-maggal-yi', '/serigne-moussa-ka')]
     for old, new in LEGACY_REDIRECTS:
         lines.append(f'{old}  {new}  301!')
     for raw, enc, target in rules:

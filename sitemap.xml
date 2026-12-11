@@ -2301,6 +2301,11 @@
         <priority>0.5</priority>
     </url>
     <url>
+        <loc>https://wolofalyi.com/serigne-moussa-ka/d%C3%A9glul-ma-wax-la-la-waral-m%C3%A0ggal-ya</loc>
+        <changefreq>yearly</changefreq>
+        <priority>0.5</priority>
+    </url>
+    <url>
         <loc>https://wolofalyi.com/serigne-moussa-ka/b%C3%A0kk-s%C3%AB%C3%B1-m%C3%B2odu-mustafaa</loc>
         <changefreq>yearly</changefreq>
         <priority>0.5</priority>
@@ -2331,12 +2336,17 @@
         <priority>0.5</priority>
     </url>
     <url>
-        <loc>https://wolofalyi.com/serigne-moussa-ka/maam-soxna-jaara-buso</loc>
+        <loc>https://wolofalyi.com/serigne-moussa-ka/laylatul-mihraaji</loc>
         <changefreq>yearly</changefreq>
         <priority>0.5</priority>
     </url>
     <url>
-        <loc>https://wolofalyi.com/serigne-moussa-ka/wolofal-maggal-yi</loc>
+        <loc>https://wolofalyi.com/serigne-moussa-ka/laylatul-xadr</loc>
+        <changefreq>yearly</changefreq>
+        <priority>0.5</priority>
+    </url>
+    <url>
+        <loc>https://wolofalyi.com/serigne-moussa-ka/maam-soxna-jaara-buso</loc>
         <changefreq>yearly</changefreq>
         <priority>0.5</priority>
     </url>
@@ -2366,6 +2376,21 @@
         <priority>0.5</priority>
     </url>
     <url>
+        <loc>https://wolofalyi.com/serigne-moussa-ka/mawlid</loc>
+        <changefreq>yearly</changefreq>
+        <priority>0.5</priority>
+    </url>
+    <url>
+        <loc>https://wolofalyi.com/serigne-moussa-ka/ma-wax-la-l%C3%ABf-nag-ci-mbirum-laaxira</loc>
+        <changefreq>yearly</changefreq>
+        <priority>0.5</priority>
+    </url>
+    <url>
+        <loc>https://wolofalyi.com/serigne-moussa-ka/ma-wax-la-wax-ja-b%C3%A0mba-wax-waa-naari</loc>
+        <changefreq>yearly</changefreq>
+        <priority>0.5</priority>
+    </url>
+    <url>
         <loc>https://wolofalyi.com/serigne-moussa-ka/baarzan</loc>
         <changefreq>yearly</changefreq>
         <priority>0.5</priority>
@@ -2386,6 +2411,36 @@
         <priority>0.5</priority>
     </url>
     <url>
+        <loc>https://wolofalyi.com/serigne-moussa-ka/m%C3%A0ggalug-daaru-salaam</loc>
+        <changefreq>yearly</changefreq>
+        <priority>0.5</priority>
+    </url>
+    <url>
+        <loc>https://wolofalyi.com/serigne-moussa-ka/m%C3%A0ggalug-guddi-%C3%A0jjuma</loc>
+        <changefreq>yearly</changefreq>
+        <priority>0.5</priority>
+    </url>
+    <url>
+        <loc>https://wolofalyi.com/serigne-moussa-ka/m%C3%A0ggalug-muharram</loc>
+        <changefreq>yearly</changefreq>
+        <priority>0.5</priority>
+    </url>
+    <url>
+        <loc>https://wolofalyi.com/serigne-moussa-ka/m%C3%A0ggalug-seex-m%C3%B3odu-l%C3%B3o-dagana</loc>
+        <changefreq>yearly</changefreq>
+        <priority>0.5</priority>
+    </url>
+    <url>
+        <loc>https://wolofalyi.com/serigne-moussa-ka/m%C3%A0ggal-tuubaa</loc>
+        <changefreq>yearly</changefreq>
+        <priority>0.5</priority>
+    </url>
+    <url>
+        <loc>https://wolofalyi.com/serigne-moussa-ka/nisfu-shahbaan</loc>
+        <changefreq>yearly</changefreq>
+        <priority>0.5</priority>
+    </url>
+    <url>
         <loc>https://wolofalyi.com/serigne-moussa-ka/njuuj-njaaj</loc>
         <changefreq>yearly</changefreq>
         <priority>0.5</priority>
@@ -2402,6 +2457,11 @@
     </url>
     <url>
         <loc>https://wolofalyi.com/serigne-moussa-ka/waa-ji-muusaa-bul-f%C3%A0tte-waa-ja-fa-tuubaa</loc>
+        <changefreq>yearly</changefreq>
+        <priority>0.5</priority>
+    </url>
+    <url>
+        <loc>https://wolofalyi.com/serigne-moussa-ka/waxi-seex-b%C3%A0mba-ca-mustafaa-bisub-dekkal-bi</loc>
         <changefreq>yearly</changefreq>
         <priority>0.5</priority>
     </url>

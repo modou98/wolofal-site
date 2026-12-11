@@ -5209,6 +5209,16 @@ window.authorsData = [
                 "slug": "bàkk-wi-sëriñ-fàllu"
             },
             {
+                "id": "déglul_ma_wax_la_la_waral_màggal_ya",
+                "title": "Déglul ma wax la la waral màggal ya",
+                "excerpt": "Déglul ma wax la la waral màggal ya - Mbooleem murit yiy dajjaloo di màggal",
+                "themes": [
+                    "Jaamu Yàlla (Adoration, zikr, julli, koor, sarax, gàmmu...)"
+                ],
+                "manuscript": "https://pub-8c50500363d84824b0f739aae7519786.r2.dev/wolofal-maggal-yi-ajami.pdf",
+                "slug": "déglul-ma-wax-la-la-waral-màggal-ya"
+            },
+            {
                 "id": "faahilun",
                 "added": "2026-08-08",
                 "title": "Bàkk Sëñ Mòodu Mustafaa",
@@ -5303,6 +5313,31 @@ window.authorsData = [
                 "slug": "jooyi-wolof"
             },
             {
+                "id": "laylatul_mihraaji",
+                "title": "Laylatul Mihraaji",
+                "excerpt": "Déglul ma wax la laylatul mihraaji - Moo di guddig rañaan gi lil xaraaji",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/hN02rRPk0Kk"
+                },
+                "themes": [
+                    "Yonnen bi (PSL)",
+                    "Jaamu Yàlla (Adoration, zikr, julli, koor, sarax, gàmmu...)"
+                ],
+                "manuscript": "https://pub-8c50500363d84824b0f739aae7519786.r2.dev/wolofal-maggal-yi-ajami.pdf",
+                "slug": "laylatul-mihraaji"
+            },
+            {
+                "id": "laylatul_xadr",
+                "title": "Laylatul Xadr",
+                "excerpt": "Déglul ma wax la bóoti Laylatu Xadar - Nga fàtte guddi ya wéyoon fàtte jabar",
+                "themes": [
+                    "Jaamu Yàlla (Adoration, zikr, julli, koor, sarax, gàmmu...)"
+                ],
+                "manuscript": "https://pub-8c50500363d84824b0f739aae7519786.r2.dev/wolofal-maggal-yi-ajami.pdf",
+                "slug": "laylatul-xadr"
+            },
+            {
                 "id": "maam_soxna_jaara_buso",
                 "added": "2026-12-11",
                 "title": "Maam Soxna Jaara Buso",
@@ -5316,21 +5351,6 @@ window.authorsData = [
                     "Ngëram ak Sant (Gratitude et reconnaissance)"
                 ],
                 "slug": "maam-soxna-jaara-buso"
-            },
-            {
-                "id": "magal_yi",
-                "added": "2026-07-09",
-                "title": "Wolofal Maggal yi",
-                "excerpt": "Un recueil hagiographique d'envergure majeure structuré en chapitres, dédié à la sacralisation des temps forts de l'Islam et de l'histoire du mouridisme.",
-                "audio": {
-                    "type": "youtube",
-                    "url": "https://youtube.com/playlist?list=PLrYQY_QVCG1xuPbQOmKxUVmBx_tjJPzfB&si=m4aevulp5yTIuSvr"
-                },
-                "themes": [
-                    "Jaamu Yàlla (Adoration, zikr, julli, koor, sarax, gàmmu...)"
-                ],
-                "manuscript": "https://pub-8c50500363d84824b0f739aae7519786.r2.dev/wolofal-maggal-yi-ajami.pdf",
-                "slug": "wolofal-maggal-yi"
             },
             {
                 "id": "manatumaa_jekki_ta_nekkumay_jooy",
@@ -5401,6 +5421,46 @@ window.authorsData = [
                 "slug": "matlabul-haajaati"
             },
             {
+                "id": "mawlid",
+                "title": "Mawlid",
+                "excerpt": "Déglul ma wax la Mawlidur'rasuuli - Màggal gudig gàmmu ga jar ra suuli",
+                "themes": [
+                    "Yonnen bi (PSL)",
+                    "Ngëram ak Sant (Gratitude et reconnaissance)"
+                ],
+                "manuscript": "https://pub-8c50500363d84824b0f739aae7519786.r2.dev/wolofal-maggal-yi-ajami.pdf",
+                "slug": "mawlid"
+            },
+            {
+                "id": "ma_wax_la_lëf_nag_ci_mbirum_laaxira",
+                "title": "Ma wax la lëf nag ci mbirum laaxira",
+                "excerpt": "Ma wax la lëf nag ci mbirum laaxira - Ndax te nga dollee farlu fii mafaaxira",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/w6TFOSiUdy4"
+                },
+                "themes": [
+                    "Dee ak bisu pénc (La mort et l'au-delà)"
+                ],
+                "manuscript": "https://pub-8c50500363d84824b0f739aae7519786.r2.dev/wolofal-maggal-yi-ajami.pdf",
+                "slug": "ma-wax-la-lëf-nag-ci-mbirum-laaxira"
+            },
+            {
+                "id": "ma_wax_la_wax_ja_bàmba_wax_waa_naari",
+                "title": "Ma wax la wax ja Bàmba wax waa naari",
+                "excerpt": "Ma wax la wax ja Bàmba wax waa naari - Ca booba téereek kër ya lil kuffaari",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/pax9bfTJd6M"
+                },
+                "themes": [
+                    "Taarix",
+                    "Sëriñ bi"
+                ],
+                "manuscript": "https://pub-8c50500363d84824b0f739aae7519786.r2.dev/wolofal-maggal-yi-ajami.pdf",
+                "slug": "ma-wax-la-wax-ja-bàmba-wax-waa-naari"
+            },
+            {
                 "id": "mk_baarzan",
                 "added": "2026-07-09",
                 "title": "Baarzan",
@@ -5458,6 +5518,93 @@ window.authorsData = [
                 "slug": "murit-ngalla-deel-muurook-a-waaru"
             },
             {
+                "id": "màggalug_daaru_salaam",
+                "title": "Màggalug Daaru Salaam",
+                "excerpt": "Déglul ma wax la màggalug Daaru Salaam - Nga xamni mooy màggal gu wer doona malaam",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/JX7WeetZcMI"
+                },
+                "themes": [
+                    "Taarix",
+                    "Sëriñ bi"
+                ],
+                "manuscript": "https://pub-8c50500363d84824b0f739aae7519786.r2.dev/wolofal-maggal-yi-ajami.pdf",
+                "slug": "màggalug-daaru-salaam"
+            },
+            {
+                "id": "màggalug_guddi_àjjuma",
+                "title": "Màggalug Guddi Àjjuma",
+                "excerpt": "Ma dellu wax màggal gu màgg a màgg - Koo xamni gii waa ju ko màggal màgg",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/ldYTz3tPJt8"
+                },
+                "themes": [
+                    "Jaamu Yàlla (Adoration, zikr, julli, koor, sarax, gàmmu...)"
+                ],
+                "manuscript": "https://pub-8c50500363d84824b0f739aae7519786.r2.dev/wolofal-maggal-yi-ajami.pdf",
+                "slug": "màggalug-guddi-àjjuma"
+            },
+            {
+                "id": "màggalug_muharram",
+                "title": "Màggalug Muharram",
+                "excerpt": "Jiimu Muharramin bisub màggal la - Mooy ñatti fan ci weeru tamxarit la",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/znV7iXt9M7I"
+                },
+                "themes": [
+                    "Jaamu Yàlla (Adoration, zikr, julli, koor, sarax, gàmmu...)"
+                ],
+                "manuscript": "https://pub-8c50500363d84824b0f739aae7519786.r2.dev/wolofal-maggal-yi-ajami.pdf",
+                "slug": "màggalug-muharram"
+            },
+            {
+                "id": "màggalug_seex_móodu_lóo_dagana",
+                "title": "Màggalug Seex Móodu Lóo Dagana",
+                "excerpt": "Màggal Sheex Móodu Lóo Dagana - Ma dellu woote màggalug Seex Móodu Lóo",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/MQOMrgfXBWo"
+                },
+                "themes": [
+                    "Taarix",
+                    "Wolofal Mag ñi (S. Mustafaa, S. Abdu lahad…)"
+                ],
+                "manuscript": "https://pub-8c50500363d84824b0f739aae7519786.r2.dev/wolofal-maggal-yi-ajami.pdf",
+                "slug": "màggalug-seex-móodu-lóo-dagana"
+            },
+            {
+                "id": "màggal_tuubaa",
+                "title": "Màggal Tuubaa",
+                "excerpt": "Ma wax la Màggal gu yayoo miraasu - Ba desewoo dara ni kuy faraasu",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/1Dbjnhrd3wM"
+                },
+                "themes": [
+                    "Taarix",
+                    "Sëriñ bi"
+                ],
+                "manuscript": "https://pub-8c50500363d84824b0f739aae7519786.r2.dev/wolofal-maggal-yi-ajami.pdf",
+                "slug": "màggal-tuubaa"
+            },
+            {
+                "id": "nisfu_shahbaan",
+                "title": "Nisfu Shahbaan",
+                "excerpt": "Déglul ma dellu wax la nisfu shuhbaan - Waa ju ko màggal woor ko làkk ridwaan",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/mUdemP89qmM"
+                },
+                "themes": [
+                    "Jaamu Yàlla (Adoration, zikr, julli, koor, sarax, gàmmu...)"
+                ],
+                "manuscript": "https://pub-8c50500363d84824b0f739aae7519786.r2.dev/wolofal-maggal-yi-ajami.pdf",
+                "slug": "nisfu-shahbaan"
+            },
+            {
                 "id": "njuuj_njaaj",
                 "added": "2026-07-09",
                 "title": "Njuuj Njaaj",
@@ -5506,6 +5653,17 @@ window.authorsData = [
                     "Diggante Sëriñ ak Taalibéem (Relation entre le taalibe et son Sëriñ)"
                 ],
                 "slug": "waa-ji-muusaa-bul-fàtte-waa-ja-fa-tuubaa"
+            },
+            {
+                "id": "waxi_seex_bàmba_ca_mustafaa_bisub_dekkal_bi",
+                "title": "Waxi Seex Bàmba ca Mustafaa bisub dekkal bi",
+                "excerpt": "Ma dellu wax la waxi Seexi Bamba - La mu xibaar ca Mustafaa Yonnen ba",
+                "themes": [
+                    "Taarix",
+                    "Sëriñ bi"
+                ],
+                "manuscript": "https://pub-8c50500363d84824b0f739aae7519786.r2.dev/wolofal-maggal-yi-ajami.pdf",
+                "slug": "waxi-seex-bàmba-ca-mustafaa-bisub-dekkal-bi"
             },
             {
                 "id": "wolofal_jumaa_ji",
