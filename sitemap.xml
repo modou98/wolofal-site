@@ -126,6 +126,11 @@
         <priority>0.5</priority>
     </url>
     <url>
+        <loc>https://wolofalyi.com/cheikh-samba-diarra-mbaye/xasida-hikaaya</loc>
+        <changefreq>yearly</changefreq>
+        <priority>0.5</priority>
+    </url>
+    <url>
         <loc>https://wolofalyi.com/cheikh-samba-diarra-mbaye/yaaram-bi-naam-faal</loc>
         <changefreq>yearly</changefreq>
         <priority>0.5</priority>
@@ -2436,6 +2441,11 @@
         <priority>0.5</priority>
     </url>
     <url>
+        <loc>https://wolofalyi.com/serigne-moussa-ka/muhaddamaatu-wolofal</loc>
+        <changefreq>yearly</changefreq>
+        <priority>0.5</priority>
+    </url>
+    <url>
         <loc>https://wolofalyi.com/serigne-moussa-ka/murit-ngalla-deel-muurook-a-waaru</loc>
         <changefreq>yearly</changefreq>
         <priority>0.5</priority>
@@ -2486,6 +2496,11 @@
         <priority>0.5</priority>
     </url>
     <url>
+        <loc>https://wolofalyi.com/serigne-moussa-ka/taxmis-su-ngeen-d%C3%A9glu-woon</loc>
+        <changefreq>yearly</changefreq>
+        <priority>0.5</priority>
+    </url>
+    <url>
         <loc>https://wolofalyi.com/serigne-moussa-ka/waa-ji-muusaa-bul-f%C3%A0tte-waa-ja-fa-tuubaa</loc>
         <changefreq>yearly</changefreq>
         <priority>0.5</priority>
@@ -2507,6 +2522,11 @@
     </url>
     <url>
         <loc>https://wolofalyi.com/serigne-moussa-ka/yaasin</loc>
+        <changefreq>yearly</changefreq>
+        <priority>0.5</priority>
+    </url>
+    <url>
+        <loc>https://wolofalyi.com/serigne-moussa-ka/yaw-soxna-maymuunatu</loc>
         <changefreq>yearly</changefreq>
         <priority>0.5</priority>
     </url>
@@ -2537,6 +2557,11 @@
     </url>
     <url>
         <loc>https://wolofalyi.com/kubra/ramadaan</loc>
+        <changefreq>yearly</changefreq>
+        <priority>0.5</priority>
+    </url>
+    <url>
+        <loc>https://wolofalyi.com/kubra/sa-xaritub-xol-bi-di-sh%C3%ABhru-ramadaan</loc>
         <changefreq>yearly</changefreq>
         <priority>0.5</priority>
     </url>

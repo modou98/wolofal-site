@@ -79,6 +79,16 @@ window.authorsData = [
                 "slug": "man-joxnaa-samay-aajo"
             },
             {
+                "id": "xasida_hikaaya",
+                "title": "Xasida Hikaaya",
+                "excerpt": "Hikaayab meloy taar ya mooy dundi cër - Hikaayab meloy gaa ya mooy toj xëtar",
+                "themes": [
+                    "Sëriñ bi",
+                    "Ngëram ak Sant (Gratitude et reconnaissance)"
+                ],
+                "slug": "xasida-hikaaya"
+            },
+            {
                 "id": "yaaram_bi_naam_faal",
                 "added": "2026-07-10",
                 "title": "YAARAM BI NAAM FAAL",
@@ -5242,6 +5252,7 @@ window.authorsData = [
             },
             {
                 "id": "céy_yaw_atum_wamsashin",
+                "added": "2026-12-11",
                 "title": "Céy yaw atum wamsashin",
                 "excerpt": "Céy yaw atum wamsashin yaa ka ma yéem - Te yéem nga ko xamni taxaw na njaaréem",
                 "audio": {
@@ -5267,6 +5278,7 @@ window.authorsData = [
             },
             {
                 "id": "déglul_ma_wax_la_màggalub_seex_mustafaa",
+                "added": "2026-12-11",
                 "title": "Déglul ma wax la màggalub Seex Mustafaa",
                 "excerpt": "Gam woote woon Tuuba te baayam jugge fa - Mooy nitti fan ciw tamxarit bis boobe",
                 "audio": {
@@ -5644,6 +5656,20 @@ window.authorsData = [
                 "slug": "ndenkaane-sëriñ-fàllu"
             },
             {
+                "id": "muhaddamaatu_wolofal",
+                "title": "Muhaddamaatu Wolofal",
+                "excerpt": "Ma jóg man te fas yéenee liggéeyal Sëriñ Tuubaa - Ku xam Yàlla gëm Yonnen liggéeyal Sëriñ Tuubaa",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/C9zW0TKuDzk"
+                },
+                "themes": [
+                    "Sëriñ bi",
+                    "Ngëram ak Sant (Gratitude et reconnaissance)"
+                ],
+                "slug": "muhaddamaatu-wolofal"
+            },
+            {
                 "id": "murit_ngalla_deel_muurook_a_waaru",
                 "added": "2026-12-09",
                 "title": "Murit ngalla deel muurook a waaru",
@@ -5791,6 +5817,20 @@ window.authorsData = [
                 "slug": "ma-def-bëyit-yii-soxna-may"
             },
             {
+                "id": "taxmis_su_ngeen_déglu_woon",
+                "title": "Taxmis (Su ngeen déglu woon)",
+                "excerpt": "Su ngéen déglu woon tay jii nu laabiire gaa yu baax - Yi naa ay wolof baaxul te rëy day sewal ku baax",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/TgSbAGujG1k"
+                },
+                "themes": [
+                    "Sëriñ bi",
+                    "Ngëram ak Sant (Gratitude et reconnaissance)"
+                ],
+                "slug": "taxmis-su-ngeen-déglu-woon"
+            },
+            {
                 "id": "waa_ji_muusaa_bul_fàtte_waa_ja_fa_tuubaa",
                 "added": "2026-12-10",
                 "title": "Waa ji Muusaa bul fàtte waa ja fa Tuubaa",
@@ -5851,6 +5891,20 @@ window.authorsData = [
                     "Yonnen bi (PSL)"
                 ],
                 "slug": "yaasin"
+            },
+            {
+                "id": "yaw_soxna_maymuunatu",
+                "title": "Yaw Soxna Maymuunatu",
+                "excerpt": "Yaw Soxna Maymuunatu man Muusal kaliim -Tay maa ngi ñaan nga tiim sa maas gii bil xadiim",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/PZ610zYlkKY"
+                },
+                "themes": [
+                    "Jaamu Yàlla (Adoration, zikr, julli, koor, sarax, gàmmu...)",
+                    "Ngëram ak Sant (Gratitude et reconnaissance)"
+                ],
+                "slug": "yaw-soxna-maymuunatu"
             }
         ]
     },
@@ -5931,6 +5985,20 @@ window.authorsData = [
                     "Jaamu Yàlla (Adoration, zikr, julli, koor, sarax, gàmmu...)"
                 ],
                 "slug": "ramadaan"
+            },
+            {
+                "id": "sa_xaritub_xol_bi_di_shëhru_ramadaan",
+                "title": "Sa xaritub xol bi di shëhru ramadaan",
+                "excerpt": "Bismi ilaahi ya lëzii laa rabbaa - Siwaahuwal muhtaaril abdul xibba",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/PZ610zYlkKY"
+                },
+                "themes": [
+                    "Jaamu Yàlla (Adoration, zikr, julli, koor, sarax, gàmmu...)",
+                    "Ngëram ak Sant (Gratitude et reconnaissance)"
+                ],
+                "slug": "sa-xaritub-xol-bi-di-shëhru-ramadaan"
             },
             {
                 "id": "siyaare_naawel_ak_poroxaan",
