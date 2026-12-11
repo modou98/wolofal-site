@@ -5185,6 +5185,7 @@ window.authorsData = [
             },
             {
                 "id": "alhamdulillaahil_xadiimil_baaqi_marsiya_sëriñ_modu_mustafaa",
+                "added": "2026-12-11",
                 "title": "Alhamdulillaahil xadiimil baaqi (Marsiya Sëriñ Modu Mustafaa)",
                 "excerpt": "Zil aradiina sabxi wat tibaaqi - Wa huwa hayun laa yamuutu abada",
                 "audio": [
@@ -5240,6 +5241,20 @@ window.authorsData = [
                 "slug": "bàkk-wi-sëriñ-fàllu"
             },
             {
+                "id": "céy_yaw_atum_wamsashin",
+                "title": "Céy yaw atum wamsashin",
+                "excerpt": "Céy yaw atum wamsashin yaa ka ma yéem - Te yéem nga ko xamni taxaw na njaaréem",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/Ku-Dt9ZnNI4"
+                },
+                "themes": [
+                    "Àddina",
+                    "Taarix"
+                ],
+                "slug": "céy-yaw-atum-wamsashin"
+            },
+            {
                 "id": "déglul_ma_wax_la_la_waral_màggal_ya",
                 "added": "2026-12-11",
                 "title": "Déglul ma wax la la waral màggal ya",
@@ -5249,6 +5264,20 @@ window.authorsData = [
                 ],
                 "manuscript": "https://pub-8c50500363d84824b0f739aae7519786.r2.dev/wolofal-maggal-yi-ajami.pdf",
                 "slug": "déglul-ma-wax-la-la-waral-màggal-ya"
+            },
+            {
+                "id": "déglul_ma_wax_la_màggalub_seex_mustafaa",
+                "title": "Déglul ma wax la màggalub Seex Mustafaa",
+                "excerpt": "Gam woote woon Tuuba te baayam jugge fa - Mooy nitti fan ciw tamxarit bis boobe",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/Ku-Dt9ZnNI4"
+                },
+                "themes": [
+                    "Taarix",
+                    "Wolofal Mag ñi (S. Mustafaa, S. Abdu lahad…)"
+                ],
+                "slug": "déglul-ma-wax-la-màggalub-seex-mustafaa"
             },
             {
                 "id": "faahilun",
@@ -5416,6 +5445,7 @@ window.authorsData = [
             },
             {
                 "id": "marsiya_seex_ma_ndumbe",
+                "added": "2026-12-11",
                 "title": "Marsiya Seex Ma Ndumbe",
                 "excerpt": "Murit yi noo ngi deeti jooy - Àdduna dellu na noo juuy",
                 "audio": [
@@ -5451,6 +5481,7 @@ window.authorsData = [
             },
             {
                 "id": "marsiya_sëriñ_àlliyu_juuf_làmbaay",
+                "added": "2026-12-11",
                 "title": "Marsiya Sëriñ Àlliyu Juuf Làmbaay",
                 "excerpt": "Bismil ilaahi xaa izil wujoodi -Wa xudamin baqaa i zil mawjoodi",
                 "audio": [
@@ -5525,6 +5556,7 @@ window.authorsData = [
             },
             {
                 "id": "ma_dénk_fi_taalibe_yi_ak_moor_siise",
+                "added": "2026-12-11",
                 "title": "Ma dénk fi taalibe yi ak Moor Siise",
                 "excerpt": "Ma dénk fi taalibe yi ak Moor Siise - Ñu am fi lol kenn du leen ko siise",
                 "audio": {
