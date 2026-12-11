@@ -2291,6 +2291,11 @@
         <priority>0.5</priority>
     </url>
     <url>
+        <loc>https://wolofalyi.com/serigne-moussa-ka/alhamdulillaahil-xadiimil-baaqi-marsiya-s%C3%ABri%C3%B1-modu-mustafaa</loc>
+        <changefreq>yearly</changefreq>
+        <priority>0.5</priority>
+    </url>
+    <url>
         <loc>https://wolofalyi.com/serigne-moussa-ka/boroomam</loc>
         <changefreq>yearly</changefreq>
         <priority>0.5</priority>
@@ -2361,7 +2366,17 @@
         <priority>0.5</priority>
     </url>
     <url>
+        <loc>https://wolofalyi.com/serigne-moussa-ka/marsiya-seex-ma-ndumbe</loc>
+        <changefreq>yearly</changefreq>
+        <priority>0.5</priority>
+    </url>
+    <url>
         <loc>https://wolofalyi.com/serigne-moussa-ka/maarsiya-seex-ndaam</loc>
+        <changefreq>yearly</changefreq>
+        <priority>0.5</priority>
+    </url>
+    <url>
+        <loc>https://wolofalyi.com/serigne-moussa-ka/marsiya-s%C3%ABri%C3%B1-%C3%A0lliyu-juuf-l%C3%A0mbaay</loc>
         <changefreq>yearly</changefreq>
         <priority>0.5</priority>
     </url>
@@ -2377,6 +2392,11 @@
     </url>
     <url>
         <loc>https://wolofalyi.com/serigne-moussa-ka/mawlid</loc>
+        <changefreq>yearly</changefreq>
+        <priority>0.5</priority>
+    </url>
+    <url>
+        <loc>https://wolofalyi.com/serigne-moussa-ka/ma-d%C3%A9nk-fi-taalibe-yi-ak-moor-siise</loc>
         <changefreq>yearly</changefreq>
         <priority>0.5</priority>
     </url>
