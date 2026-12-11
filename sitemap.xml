@@ -386,6 +386,11 @@
         <priority>0.5</priority>
     </url>
     <url>
+        <loc>https://wolofalyi.com/serigne-mbaye-diakhate/bu-l%C3%ABf-desul-lu-dul-di-wax</loc>
+        <changefreq>yearly</changefreq>
+        <priority>0.5</priority>
+    </url>
+    <url>
         <loc>https://wolofalyi.com/serigne-mbaye-diakhate/bu-nuy-dem-bu-nu-jekkee-y%C3%A0lla-yaa-ngi-fi-yaw</loc>
         <changefreq>yearly</changefreq>
         <priority>0.5</priority>
@@ -667,6 +672,11 @@
     </url>
     <url>
         <loc>https://wolofalyi.com/serigne-mbaye-diakhate/jegeb-dex-xarit-am-na-lor-am-njari%C3%B1</loc>
+        <changefreq>yearly</changefreq>
+        <priority>0.5</priority>
+    </url>
+    <url>
+        <loc>https://wolofalyi.com/serigne-mbaye-diakhate/jigeen-balaa-baax-nangoo-dem-d%C3%A0gga</loc>
         <changefreq>yearly</changefreq>
         <priority>0.5</priority>
     </url>
@@ -1086,6 +1096,11 @@
         <priority>0.5</priority>
     </url>
     <url>
+        <loc>https://wolofalyi.com/serigne-mbaye-diakhate/ma-tagg-b%C3%A0mba-ak-waxi-b%C3%A0mba-ak-j%C3%ABfi-b%C3%A0mba</loc>
+        <changefreq>yearly</changefreq>
+        <priority>0.5</priority>
+    </url>
+    <url>
         <loc>https://wolofalyi.com/serigne-mbaye-diakhate/ma-tagg-sangu-sang-yi</loc>
         <changefreq>yearly</changefreq>
         <priority>0.5</priority>
@@ -1236,6 +1251,11 @@
         <priority>0.5</priority>
     </url>
     <url>
+        <loc>https://wolofalyi.com/serigne-mbaye-diakhate/murit-lu-ko-war</loc>
+        <changefreq>yearly</changefreq>
+        <priority>0.5</priority>
+    </url>
+    <url>
         <loc>https://wolofalyi.com/serigne-mbaye-diakhate/murit-moo-di-koo-xam-ne-b%C3%ABggul-dara</loc>
         <changefreq>yearly</changefreq>
         <priority>0.5</priority>
@@ -1371,6 +1391,11 @@
         <priority>0.5</priority>
     </url>
     <url>
+        <loc>https://wolofalyi.com/serigne-mbaye-diakhate/ndenkaane-muhammadu-gueye</loc>
+        <changefreq>yearly</changefreq>
+        <priority>0.5</priority>
+    </url>
+    <url>
         <loc>https://wolofalyi.com/serigne-mbaye-diakhate/ndigal-ak-ng%C3%ABram</loc>
         <changefreq>yearly</changefreq>
         <priority>0.5</priority>
@@ -1491,6 +1516,11 @@
         <priority>0.5</priority>
     </url>
     <url>
+        <loc>https://wolofalyi.com/serigne-mbaye-diakhate/sa-baaya-ngay-b%C3%A9g-ci-yaw-mustafaa</loc>
+        <changefreq>yearly</changefreq>
+        <priority>0.5</priority>
+    </url>
+    <url>
         <loc>https://wolofalyi.com/serigne-mbaye-diakhate/sa-benn-kaasub-kafe-daa-d%C3%A0kk-ab-komiseer</loc>
         <changefreq>yearly</changefreq>
         <priority>0.5</priority>
@@ -1517,6 +1547,11 @@
     </url>
     <url>
         <loc>https://wolofalyi.com/serigne-mbaye-diakhate/sa-xol-bi-g%C3%A9nn%C3%A9-ci-soxnaaki-murid-aki-k%C3%ABr</loc>
+        <changefreq>yearly</changefreq>
+        <priority>0.5</priority>
+    </url>
+    <url>
+        <loc>https://wolofalyi.com/serigne-mbaye-diakhate/seereel-fasoo-namaa-jub</loc>
         <changefreq>yearly</changefreq>
         <priority>0.5</priority>
     </url>
@@ -2287,6 +2322,11 @@
     </url>
     <url>
         <loc>https://wolofalyi.com/serigne-moussa-ka/jooyi-wolof</loc>
+        <changefreq>yearly</changefreq>
+        <priority>0.5</priority>
+    </url>
+    <url>
+        <loc>https://wolofalyi.com/serigne-moussa-ka/maam-soxna-jaara-buso</loc>
         <changefreq>yearly</changefreq>
         <priority>0.5</priority>
     </url>

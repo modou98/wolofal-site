@@ -642,6 +642,20 @@ window.authorsData = [
                 "slug": "bu-gaayi-dee-war-i-fas-tay-kaalawooka-tëbal"
             },
             {
+                "id": "bu_lëf_desul_lu_dul_di_wax",
+                "title": "Bu lëf desul lu dul di wax",
+                "excerpt": "Bu lëf desul lu dul di wax - ñépp di waj wajee ka wax",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/cFoV0e7CAXM"
+                },
+                "themes": [
+                    "Diggante jëf ak wax (Les actes et les paroles)",
+                    "Yar (Éducation)"
+                ],
+                "slug": "bu-lëf-desul-lu-dul-di-wax"
+            },
+            {
                 "id": "bu_nuy_dem_bu_nu_jekkee_yàlla_yaa_ngi_fi_yaw",
                 "added": "2026-07-09",
                 "title": "Bu nuy dem, bu nu jekkee, Yàlla yaa ngi fi yaw",
@@ -1264,6 +1278,20 @@ window.authorsData = [
                     "Diggante Sëriñ ak Taalibéem (Relation entre le taalibe et son Sëriñ)"
                 ],
                 "slug": "jegeb-dex-xarit-am-na-lor-am-njariñ"
+            },
+            {
+                "id": "jigeen_balaa_baax_nangoo_dem_dàgga",
+                "title": "Jigeen balaa baax nangoo dem dàgga",
+                "excerpt": "Jigeen balaa baax nangoo dem dàgga tey rooti - Tey togg jox sëriñam balaa tilim foooti",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/23mJ9qwVYwQ"
+                },
+                "themes": [
+                    "Yar (Éducation)",
+                    "Jëflante ak nit ñi (Comportement envers les autres : amis, famille, voisins)"
+                ],
+                "slug": "jigeen-balaa-baax-nangoo-dem-dàgga"
             },
             {
                 "id": "jigéen_bu_dee_sëy_ci_kër_tey_bëgg_sëy_ba_di_neex",
@@ -2196,6 +2224,21 @@ window.authorsData = [
                 "slug": "ma-tagg-bàmba"
             },
             {
+                "id": "ma_tagg_bàmba_ak_waxi_bàmba_ak_jëfi_bàmba",
+                "title": "Ma tagg Bàmba ak waxi Bàmba ak jëfi Bàmba",
+                "excerpt": "Ma tag Bàmba - Ak wax i Bàmba",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/bVOsITeoBv4"
+                },
+                "stanzaSize": 4,
+                "themes": [
+                    "Sëriñ bi",
+                    "Ngëram ak Sant (Gratitude et reconnaissance)"
+                ],
+                "slug": "ma-tagg-bàmba-ak-waxi-bàmba-ak-jëfi-bàmba"
+            },
+            {
                 "id": "ma_tagg_sangu_sang_yi",
                 "added": "2026-07-09",
                 "title": "Ma tagg sangu sang yi",
@@ -2547,6 +2590,20 @@ window.authorsData = [
                 "slug": "murit-dëgg-seeyal-ci-sab-sang-yaw"
             },
             {
+                "id": "murit_lu_ko_war",
+                "title": "Murit lu ko war",
+                "excerpt": "Murit luko war, tuubuk moyam, sant ag mayam - Rafet njort, sax cik njub lu dul lii warul murit !",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/tYBOum1_c2s"
+                },
+                "themes": [
+                    "Diggante Sëriñ ak Taalibéem (Relation entre le taalibe et son Sëriñ)",
+                    "Yar (Éducation)"
+                ],
+                "slug": "murit-lu-ko-war"
+            },
+            {
                 "id": "murit_moo_di_koo_xam_ne_bëggul_dara",
                 "added": "2026-07-09",
                 "title": "Murit moo di koo xam ne bëggul dara",
@@ -2845,6 +2902,20 @@ window.authorsData = [
                 "slug": "ndegam-ndey-ak-murit-ak-soxnaa-ngi-xëy-di-tawat"
             },
             {
+                "id": "ndenkaane_muhammadu_gueye",
+                "title": "Ndenkaane Muhammadu Gueye",
+                "excerpt": "ma jog defal saa xarit bii nak lu ñépp di gis - ngir ab xarit ku ko am war ko defal lu ñu gis",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/0A6sgunLWIM"
+                },
+                "themes": [
+                    "Yar (Éducation)",
+                    "Bakkan (Éducation de l'âme)"
+                ],
+                "slug": "ndenkaane-muhammadu-gueye"
+            },
+            {
                 "id": "ndigal_ak_ngëram",
                 "added": "2026-12-09",
                 "title": "Ndigal ak ngëram",
@@ -3106,6 +3177,21 @@ window.authorsData = [
                 "slug": "saxal-nu-ci-péeyib-yàlla-xejjal-nu-fàww-nag"
             },
             {
+                "id": "sa_baaya_ngay_bég_ci_yaw_mustafaa",
+                "title": "Sa baaya ngay bég ci yaw Mustafaa",
+                "excerpt": "\"Rafet nga jëf, rafetub xol, Yàlla yal na la fay - Te may la, wis la ba ndab loo am ni dell'aku yiw",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/9cOiWERWfsg"
+                },
+                "stanzaSize": 1,
+                "themes": [
+                    "Wolofal Mag ñi (S. Mustafaa, S. Abdu lahad…)",
+                    "Ngëram ak Sant (Gratitude et reconnaissance)"
+                ],
+                "slug": "sa-baaya-ngay-bég-ci-yaw-mustafaa"
+            },
+            {
                 "id": "sa_benn_kaasub_kafe_daa_dàkk_ab_komiseer",
                 "added": "2026-07-09",
                 "title": "Sa benn kaasub kafe daa dàkk ab komiseer",
@@ -3170,6 +3256,20 @@ window.authorsData = [
                     "Àddina (La dunya et ses illusions)"
                 ],
                 "slug": "sa-xol-bi-génné-ci-soxnaaki-murid-aki-kër"
+            },
+            {
+                "id": "seereel_fasoo_namaa_jub",
+                "title": "Seereel ! Fasoo namaa jub",
+                "excerpt": "Seereel ! - fasoo nama jub",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/8-_ULpnMiNE"
+                },
+                "themes": [
+                    "Jaamu Yàlla (Adoration, zikr, julli, koor, sarax, gàmmu...)",
+                    "Bakkan (Éducation de l'âme)"
+                ],
+                "slug": "seereel-fasoo-namaa-jub"
             },
             {
                 "id": "sheex_i_gànnaar_ak_i_kajoor",
@@ -4915,6 +5015,20 @@ window.authorsData = [
                 ],
                 "stanzaSize": 4,
                 "slug": "jooyi-wolof"
+            },
+            {
+                "id": "maam_soxna_jaara_buso",
+                "title": "Maam Soxna Jaara Buso",
+                "excerpt": "Xerawlu leen nu sant Soxna Jaara - Ngir moo nu may li tax nu sampi daara",
+                "audio": {
+                    "type": "youtube",
+                    "url": "https://youtu.be/Ag3M2lTijE4"
+                },
+                "themes": [
+                    "Taarix",
+                    "Ngëram ak Sant (Gratitude et reconnaissance)"
+                ],
+                "slug": "maam-soxna-jaara-buso"
             },
             {
                 "id": "magal_yi",
