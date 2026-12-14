@@ -854,9 +854,10 @@ const app = {
         return out;
     },
 
-    // Dessine la carte 1080x1350 (fond papier, logo, vers, titre, auteur) et renvoie un Blob PNG
+    // Dessine la carte 1080x1350 (papier crème, photo en fondu à droite, logo, vers, titre, auteur)
+    // et renvoie un Blob PNG
     renderVerseCard: async (lines, title, authorName) => {
-        const W = 1080, H = 1350, MAXW = 840;
+        const W = 1080, H = 1350, CX = 410, MAXW = 660;
         try {
             await Promise.all([
                 document.fonts.load('400 60px "Playfair Display"'),
@@ -864,7 +865,8 @@ const app = {
                 document.fonts.load('400 28px "Cinzel"'),
             ]);
         } catch (e) { /* polices de secours */ }
-        const logo = await new Promise(res => { const i = new Image(); i.onload = () => res(i); i.onerror = () => res(null); i.src = '/assets/logo_3d.png'; });
+        const loadImg = (src) => new Promise(res => { const i = new Image(); i.onload = () => res(i); i.onerror = () => res(null); i.src = src; });
+        const [logo, photo] = await Promise.all([loadImg('/assets/logo_3d.png'), loadImg('/assets/verse_bg.jpg')]);
         const c = document.createElement('canvas');
         c.width = W; c.height = H;
         const g = c.getContext('2d');
@@ -873,28 +875,29 @@ const app = {
         g.textAlign = 'center';
         g.textBaseline = 'alphabetic';
 
-        // Fond papier
-        const bg = g.createRadialGradient(W / 2, H * 0.42, 120, W / 2, H / 2, H * 0.85);
-        bg.addColorStop(0, '#fbf6ea'); bg.addColorStop(1, '#e9dec8');
-        g.fillStyle = bg; g.fillRect(0, 0, W, H);
-        g.strokeStyle = '#b8893a'; g.lineWidth = 3; g.strokeRect(36, 36, W - 72, H - 72);
-        g.globalAlpha = 0.45; g.lineWidth = 1.5; g.strokeRect(52, 52, W - 104, H - 104); g.globalAlpha = 1;
+        // Fond papier + photo (déjà fondue dans le papier sur son bord gauche)
+        g.fillStyle = '#f6efe5';
+        g.fillRect(0, 0, W, H);
+        if (photo) {
+            const ph = H, pw = photo.width * H / photo.height;
+            g.drawImage(photo, W - pw, 0, pw, ph);
+        }
 
-        // Logo 3D dore (PNG transparent) + filets dores de chaque cote
+        // Logo 3D doré + filets dorés de chaque côté
         if (logo) {
-            const lw = 300, lh = lw * logo.height / logo.width, ly0 = 70;
+            const lw = 280, lh = lw * logo.height / logo.width, ly0 = 70;
             g.save();
             g.shadowColor = 'rgba(90, 60, 10, 0.35)'; g.shadowBlur = 18; g.shadowOffsetY = 8;
-            g.drawImage(logo, (W - lw) / 2, ly0, lw, lh);
+            g.drawImage(logo, CX - lw / 2, ly0, lw, lh);
             g.restore();
             const ly = ly0 + lh / 2;
             g.strokeStyle = '#b8893a'; g.lineWidth = 2;
-            g.beginPath(); g.moveTo(110, ly); g.lineTo((W - lw) / 2 - 20, ly); g.moveTo((W + lw) / 2 + 20, ly); g.lineTo(W - 110, ly); g.stroke();
+            g.beginPath(); g.moveTo(CX - 345, ly); g.lineTo(CX - lw / 2 - 20, ly); g.moveTo(CX + lw / 2 + 20, ly); g.lineTo(CX + 290, ly); g.stroke();
         }
 
         // Vers : on réduit la taille jusqu'à ce que tout tienne dans la zone centrale
-        const top = 360, bottom = 1040;
-        let size = 74, rows = [];
+        const top = 350, bottom = 1030;
+        let size = 64, rows = [];
         for (; size >= 30; size -= 2) {
             g.font = `400 ${size}px ${SERIF}`;
             rows = lines.flatMap(l => app.wrapCanvasText(g, l, MAXW));
@@ -902,26 +905,26 @@ const app = {
         }
         const lh = size * 1.38;
         let y = top + ((bottom - top) - rows.length * lh) / 2 + size * 0.95;
-        g.fillStyle = '#1b1914';
-        rows.forEach(r => { g.fillText(r, W / 2, y); y += lh; });
+        g.fillStyle = '#16140f';
+        rows.forEach(r => { g.fillText(r, CX, y); y += lh; });
 
         // Séparateur, titre, auteur, site
         g.strokeStyle = '#b8893a'; g.lineWidth = 2;
-        g.beginPath(); g.moveTo(W / 2 - 70, 1085); g.lineTo(W / 2 + 70, 1085); g.stroke();
+        g.beginPath(); g.moveTo(CX - 60, 1085); g.lineTo(CX + 60, 1085); g.stroke();
         let tsize = 34;
         g.font = `italic 400 ${tsize}px ${SERIF}`;
         while (g.measureText(title).width > MAXW && tsize > 20) { tsize -= 2; g.font = `italic 400 ${tsize}px ${SERIF}`; }
         let t = title;
         while (g.measureText(t).width > MAXW && t.length > 4) t = t.slice(0, -2);
         if (t !== title) t = t.trimEnd() + '…';
-        g.fillStyle = '#5b4d36';
-        g.fillText(t, W / 2, 1140);
-        g.font = `400 28px ${CAPS}`;
+        g.fillStyle = '#4f4330';
+        g.fillText(t, CX, 1140);
+        g.font = `400 27px ${CAPS}`;
         g.fillStyle = '#a9782a';
-        g.fillText('— ' + authorName.toUpperCase() + ' —', W / 2, 1195);
+        g.fillText('— ' + authorName.toUpperCase() + ' —', CX, 1195);
         g.font = `400 24px ${CAPS}`;
         g.fillStyle = '#8a7a5c';
-        g.fillText('wolofalyi.com', W / 2, 1262);
+        g.fillText('wolofalyi.com', CX, 1262);
 
         return new Promise(res => c.toBlob(res, 'image/png'));
     },
