@@ -882,11 +882,12 @@ const app = {
 
         // Logo 3D dore (PNG transparent) + filets dores de chaque cote
         if (logo) {
-            const sx = 125, sy = 200, sw = 1040, sh = 850, lw = 300, lh = lw * sh / sw;
-            g.save(); g.globalCompositeOperation = 'multiply';
-            g.drawImage(logo, sx, sy, sw, sh, (W - lw) / 2, 85, lw, lh);
+            const lw = 300, lh = lw * logo.height / logo.width, ly0 = 70;
+            g.save();
+            g.shadowColor = 'rgba(90, 60, 10, 0.35)'; g.shadowBlur = 18; g.shadowOffsetY = 8;
+            g.drawImage(logo, (W - lw) / 2, ly0, lw, lh);
             g.restore();
-            const ly = 85 + lh / 2;
+            const ly = ly0 + lh / 2;
             g.strokeStyle = '#b8893a'; g.lineWidth = 2;
             g.beginPath(); g.moveTo(110, ly); g.lineTo((W - lw) / 2 - 20, ly); g.moveTo((W + lw) / 2 + 20, ly); g.lineTo(W - 110, ly); g.stroke();
         }
