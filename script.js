@@ -864,7 +864,7 @@ const app = {
                 document.fonts.load('400 28px "Cinzel"'),
             ]);
         } catch (e) { /* polices de secours */ }
-        const logo = await new Promise(res => { const i = new Image(); i.onload = () => res(i); i.onerror = () => res(null); i.src = '/assets/logo_wolofal.png'; });
+        const logo = await new Promise(res => { const i = new Image(); i.onload = () => res(i); i.onerror = () => res(null); i.src = '/assets/logo_3d.png'; });
         const c = document.createElement('canvas');
         c.width = W; c.height = H;
         const g = c.getContext('2d');
@@ -880,7 +880,7 @@ const app = {
         g.strokeStyle = '#b8893a'; g.lineWidth = 3; g.strokeRect(36, 36, W - 72, H - 72);
         g.globalAlpha = 0.45; g.lineWidth = 1.5; g.strokeRect(52, 52, W - 104, H - 104); g.globalAlpha = 1;
 
-        // Logo (le fond blanc du PNG disparait en mode multiply) + filets dores
+        // Logo 3D dore (PNG transparent) + filets dores de chaque cote
         if (logo) {
             const sx = 125, sy = 200, sw = 1040, sh = 850, lw = 300, lh = lw * sh / sw;
             g.save(); g.globalCompositeOperation = 'multiply';
