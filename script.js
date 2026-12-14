@@ -612,7 +612,7 @@ const app = {
             container.innerHTML = `
                 <div class="gallery-header">
                     <h1>Résultats de recherche</h1>
-                    <p>${matchingPoems.length} poème(s) trouvé(s) pour "${query}"</p>
+                    <p>${matchingPoems.length} poème(s) trouvé(s) pour "${app.videosEsc(query)}"</p>
                 </div>
                 <div class="search-results" style="max-width: 800px; margin: 0 auto; display: flex; flex-direction: column; width: 100%;">
                     ${poemsHtml || `
@@ -624,7 +624,7 @@ const app = {
                             <line x1="8" y1="11" x2="14" y2="11"></line>
                         </svg>
                         <h3>Aucun poème trouvé</h3>
-                        <p>Nous n'avons trouvé aucun poème correspondant à "${query}". Vérifiez l'orthographe ou essayez un autre mot-clé.</p>
+                        <p>Nous n'avons trouvé aucun poème correspondant à "${app.videosEsc(query)}". Vérifiez l'orthographe ou essayez un autre mot-clé.</p>
                         <button class="ctrl-btn" onclick="app.clearSearch()" style="margin-top: 1rem; font-weight: 600;">Réinitialiser la recherche</button>
                     </div>
                     `}
