@@ -1,4 +1,7 @@
 # Genere par build_data.py : pages pre-rendues (_pre/) puis repli SPA.
+/admin  /404.html  404!
+/admin.html  /404.html  404!
+/admin/*  /404.html  404!
 /serigne-mor-kayre/saadikh-dafay-nangoo-xalam  /serigne-mor-kayre/saadix-dafay-nangoo-xalam  301!
 /serigne-moussa-ka/wolofal-maggal-yi  /serigne-moussa-ka  301!
 /cheikh-samba-diarra-mbaye  /_pre/d90bb2e447.html  200

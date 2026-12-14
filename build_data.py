@@ -509,6 +509,11 @@ def generate_prerender(authors, poem_contents, themes=(), manuscripts=()):
     with open('_redirects', 'w', encoding='utf-8', newline='\n') as f:
         f.write('\n'.join(lines) + '\n')
     print(f"{len(rules)} pages pre-rendues ({count_poems} poemes) dans _pre/.")
+    # Tableau d'administration : outil LOCAL (server.py). On ne l'expose pas en ligne
+    # (404 forces, car admin.html existe comme vrai fichier et passerait sinon avant les rewrites).
+    lines.append('/admin  /404.html  404!')
+    lines.append('/admin.html  /404.html  404!')
+    lines.append('/admin/*  /404.html  404!')
 
 
 # 5. Récupère les vidéos et playlists de la chaîne YouTube : flux RSS public pour
