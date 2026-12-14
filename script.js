@@ -821,15 +821,147 @@ const app = {
             <div class="home-verse-src">— ${esc(v.poem.title)}, ${esc(v.author.name)}</div>
             <div class="home-verse-actions">
                 <a class="verse-btn" href="${app.routeToPath('reader', v.poem.id)}" onclick="app.navigate('reader', '${v.poem.id}'); return false;">Lire le poème &rarr;</a>
-                <button class="verse-btn verse-wa" onclick="app.shareVerseOfDay()">${app.waIcon} Partager</button>
+                <button class="verse-btn verse-img" onclick="app.shareVerseOfDay()">${app.imgIcon} Partager en image</button>
+                <button class="verse-btn verse-wa" onclick="app.shareVerseText()">${app.waIcon} Texte</button>
             </div>
         </section>`;
         app.initReveal(slot);
     },
 
-    shareVerseOfDay: () => {
+    shareVerseText: () => {
         const v = app.state.verseOfDay;
         if (v) app.shareOnWhatsApp(v.poem.id, v.lines.join('\n'));
+    },
+
+    // Vers du jour : ouvre un aperçu de la carte-image (à partager ou télécharger)
+    shareVerseOfDay: () => {
+        const v = app.state.verseOfDay;
+        if (v) app.openShareCard(v.poem.id, v.lines);
+    },
+
+    imgIcon: '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>',
+
+    // Découpe un texte en lignes qui tiennent dans maxW (canvas)
+    wrapCanvasText: (g, text, maxW) => {
+        const words = text.split(/\s+/).filter(Boolean);
+        const out = [];
+        let cur = '';
+        words.forEach(w => {
+            const test = cur ? cur + ' ' + w : w;
+            if (cur && g.measureText(test).width > maxW) { out.push(cur); cur = w; } else { cur = test; }
+        });
+        if (cur) out.push(cur);
+        return out;
+    },
+
+    // Dessine la carte 1080x1350 (fond papier, logo, vers, titre, auteur) et renvoie un Blob PNG
+    renderVerseCard: async (lines, title, authorName) => {
+        const W = 1080, H = 1350, MAXW = 840;
+        try {
+            await Promise.all([
+                document.fonts.load('400 60px "Playfair Display"'),
+                document.fonts.load('italic 400 30px "Playfair Display"'),
+                document.fonts.load('400 28px "Cinzel"'),
+            ]);
+        } catch (e) { /* polices de secours */ }
+        const logo = await new Promise(res => { const i = new Image(); i.onload = () => res(i); i.onerror = () => res(null); i.src = '/assets/logo_wolofal.png'; });
+        const c = document.createElement('canvas');
+        c.width = W; c.height = H;
+        const g = c.getContext('2d');
+        const SERIF = '"Playfair Display", Georgia, "Times New Roman", serif';
+        const CAPS = '"Cinzel", Georgia, serif';
+        g.textAlign = 'center';
+        g.textBaseline = 'alphabetic';
+
+        // Fond papier
+        const bg = g.createRadialGradient(W / 2, H * 0.42, 120, W / 2, H / 2, H * 0.85);
+        bg.addColorStop(0, '#fbf6ea'); bg.addColorStop(1, '#e9dec8');
+        g.fillStyle = bg; g.fillRect(0, 0, W, H);
+        g.strokeStyle = '#b8893a'; g.lineWidth = 3; g.strokeRect(36, 36, W - 72, H - 72);
+        g.globalAlpha = 0.45; g.lineWidth = 1.5; g.strokeRect(52, 52, W - 104, H - 104); g.globalAlpha = 1;
+
+        // Logo (le fond blanc du PNG disparait en mode multiply) + filets dores
+        if (logo) {
+            const sx = 125, sy = 200, sw = 1040, sh = 850, lw = 300, lh = lw * sh / sw;
+            g.save(); g.globalCompositeOperation = 'multiply';
+            g.drawImage(logo, sx, sy, sw, sh, (W - lw) / 2, 85, lw, lh);
+            g.restore();
+            const ly = 85 + lh / 2;
+            g.strokeStyle = '#b8893a'; g.lineWidth = 2;
+            g.beginPath(); g.moveTo(110, ly); g.lineTo((W - lw) / 2 - 20, ly); g.moveTo((W + lw) / 2 + 20, ly); g.lineTo(W - 110, ly); g.stroke();
+        }
+
+        // Vers : on réduit la taille jusqu'à ce que tout tienne dans la zone centrale
+        const top = 360, bottom = 1040;
+        let size = 74, rows = [];
+        for (; size >= 30; size -= 2) {
+            g.font = `400 ${size}px ${SERIF}`;
+            rows = lines.flatMap(l => app.wrapCanvasText(g, l, MAXW));
+            if (rows.length * size * 1.38 <= bottom - top) break;
+        }
+        const lh = size * 1.38;
+        let y = top + ((bottom - top) - rows.length * lh) / 2 + size * 0.95;
+        g.fillStyle = '#1b1914';
+        rows.forEach(r => { g.fillText(r, W / 2, y); y += lh; });
+
+        // Séparateur, titre, auteur, site
+        g.strokeStyle = '#b8893a'; g.lineWidth = 2;
+        g.beginPath(); g.moveTo(W / 2 - 70, 1085); g.lineTo(W / 2 + 70, 1085); g.stroke();
+        let tsize = 34;
+        g.font = `italic 400 ${tsize}px ${SERIF}`;
+        while (g.measureText(title).width > MAXW && tsize > 20) { tsize -= 2; g.font = `italic 400 ${tsize}px ${SERIF}`; }
+        let t = title;
+        while (g.measureText(t).width > MAXW && t.length > 4) t = t.slice(0, -2);
+        if (t !== title) t = t.trimEnd() + '…';
+        g.fillStyle = '#5b4d36';
+        g.fillText(t, W / 2, 1140);
+        g.font = `400 28px ${CAPS}`;
+        g.fillStyle = '#a9782a';
+        g.fillText('— ' + authorName.toUpperCase() + ' —', W / 2, 1195);
+        g.font = `400 24px ${CAPS}`;
+        g.fillStyle = '#8a7a5c';
+        g.fillText('wolofalyi.com', W / 2, 1262);
+
+        return new Promise(res => c.toBlob(res, 'image/png'));
+    },
+
+    // Fenêtre d'aperçu : Partager (feuille de partage du téléphone) / Télécharger
+    openShareCard: async (poemId, lines) => {
+        const { author, poem } = app.findAuthorAndPoemById(poemId);
+        if (!poem) return;
+        document.querySelector('.share-modal')?.remove();
+        const modal = document.createElement('div');
+        modal.className = 'share-modal';
+        modal.setAttribute('role', 'dialog');
+        modal.setAttribute('aria-modal', 'true');
+        modal.setAttribute('aria-label', 'Partager le vers en image');
+        modal.innerHTML = '<div class="share-modal-box"><p class="share-modal-wait">Création de l\'image…</p></div>';
+        document.body.appendChild(modal);
+        let url = null;
+        const close = () => { modal.remove(); if (url) URL.revokeObjectURL(url); document.removeEventListener('keydown', onKey); };
+        const onKey = (e) => { if (e.key === 'Escape') close(); };
+        document.addEventListener('keydown', onKey);
+        modal.addEventListener('click', (e) => { if (e.target === modal) close(); });
+
+        const blob = await app.renderVerseCard(lines, poem.title, author.name);
+        if (!blob) { modal.querySelector('.share-modal-box').innerHTML = '<p>Impossible de créer l\'image.</p><button class="verse-btn share-close">Fermer</button>'; modal.querySelector('.share-close').onclick = close; return; }
+        url = URL.createObjectURL(blob);
+        const file = new File([blob], 'vers-wolofal-yi.png', { type: 'image/png' });
+        const link = app.poemUrl(poemId);
+        const canShareFile = !!(navigator.canShare && navigator.canShare({ files: [file] }));
+        const box = modal.querySelector('.share-modal-box');
+        box.innerHTML = `<img src="${url}" alt="Carte du vers : ${app.videosEsc(poem.title)}">
+            <div class="share-modal-actions">
+                ${canShareFile ? `<button class="verse-btn share-go">${app.imgIcon} Partager</button>` : ''}
+                <a class="verse-btn" href="${url}" download="vers-wolofal-yi.png">Télécharger</a>
+                <button class="verse-btn share-close">Fermer</button>
+            </div>`;
+        box.querySelector('.share-close').onclick = close;
+        const go = box.querySelector('.share-go');
+        if (go) go.onclick = async () => {
+            try { await navigator.share({ files: [file], text: `${poem.title} — ${author.name}\n${link}` }); close(); }
+            catch (e) { /* annulé par l'utilisateur */ }
+        };
     },
 
     homeThemesHtml: () => {
